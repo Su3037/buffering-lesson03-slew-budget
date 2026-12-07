@@ -1,0 +1,666 @@
+{
+ "nets": {
+  "teacher": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 2.2,
+    "limit": 8
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 4
+    },
+    {
+     "id": "S0",
+     "x": 5,
+     "y": 4
+    },
+    {
+     "id": "S1",
+     "x": 9,
+     "y": 2
+    },
+    {
+     "id": "S2",
+     "x": 9,
+     "y": 6
+    }
+   ],
+   "edges": [
+    {
+     "id": "e0",
+     "a": "D",
+     "b": "S0",
+     "cload": 1
+    },
+    {
+     "id": "e1",
+     "a": "S0",
+     "b": "S1",
+     "cload": 1.5
+    },
+    {
+     "id": "e2",
+     "a": "S0",
+     "b": "S2",
+     "cload": 1.2
+    }
+   ]
+  },
+  "unit": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 2.2,
+    "limit": 8
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 1
+    },
+    {
+     "id": "S",
+     "x": 2,
+     "y": 1
+    }
+   ],
+   "edges": [
+    {
+     "id": "w",
+     "a": "D",
+     "b": "S",
+     "cload": 1
+    }
+   ]
+  },
+  "double": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 2.2,
+    "limit": 8
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 1
+    },
+    {
+     "id": "S",
+     "x": 3,
+     "y": 1
+    }
+   ],
+   "edges": [
+    {
+     "id": "w",
+     "a": "D",
+     "b": "S",
+     "cload": 1
+    }
+   ]
+  },
+  "equal": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 2.2,
+    "limit": 13.2
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 1
+    },
+    {
+     "id": "S",
+     "x": 3,
+     "y": 1
+    }
+   ],
+   "edges": [
+    {
+     "id": "w",
+     "a": "D",
+     "b": "S",
+     "cload": 1
+    }
+   ]
+  },
+  "loads": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 2.2,
+    "limit": 40
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 2.5
+    },
+    {
+     "id": "A",
+     "x": 4,
+     "y": 3.5
+    },
+    {
+     "id": "B",
+     "x": 4,
+     "y": 1.5
+    }
+   ],
+   "edges": [
+    {
+     "id": "ea",
+     "a": "D",
+     "b": "A",
+     "cload": 0.5
+    },
+    {
+     "id": "eb",
+     "a": "D",
+     "b": "B",
+     "cload": 2
+    }
+   ]
+  },
+  "lenload": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 2.2,
+    "limit": 40
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 2.5
+    },
+    {
+     "id": "A",
+     "x": 1,
+     "y": 4.5
+    },
+    {
+     "id": "B",
+     "x": 4,
+     "y": 2.5
+    }
+   ],
+   "edges": [
+    {
+     "id": "short",
+     "a": "D",
+     "b": "A",
+     "cload": 3
+    },
+    {
+     "id": "long",
+     "a": "D",
+     "b": "B",
+     "cload": 0
+    }
+   ]
+  },
+  "diagnose": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 2.2,
+    "limit": 12
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 1
+    },
+    {
+     "id": "S",
+     "x": 3,
+     "y": 1
+    }
+   ],
+   "edges": [
+    {
+     "id": "w",
+     "a": "D",
+     "b": "S",
+     "cload": 1
+    }
+   ]
+  },
+  "transfer": {
+   "params": {
+    "r": 0.2,
+    "c": 2,
+    "k": 2.2,
+    "limit": 30
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 1.5
+    },
+    {
+     "id": "S",
+     "x": 6,
+     "y": 1.5
+    }
+   ],
+   "edges": [
+    {
+     "id": "w",
+     "a": "D",
+     "b": "S",
+     "cload": 4
+    }
+   ]
+  },
+  "badLoad": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 2.2,
+    "limit": 8
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 1
+    },
+    {
+     "id": "S",
+     "x": 2,
+     "y": 1
+    }
+   ],
+   "edges": [
+    {
+     "id": "w",
+     "a": "D",
+     "b": "S",
+     "cload": -1
+    }
+   ]
+  },
+  "dangling": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 2.2,
+    "limit": 8
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 1
+    },
+    {
+     "id": "S",
+     "x": 2,
+     "y": 1
+    }
+   ],
+   "edges": [
+    {
+     "id": "w",
+     "a": "D",
+     "b": "Z",
+     "cload": 1
+    }
+   ]
+  },
+  "badK": {
+   "params": {
+    "r": 1,
+    "c": 1,
+    "k": 0,
+    "limit": 8
+   },
+   "nodes": [
+    {
+     "id": "D",
+     "x": 1,
+     "y": 1
+    },
+    {
+     "id": "S",
+     "x": 2,
+     "y": 1
+    }
+   ],
+   "edges": [
+    {
+     "id": "w",
+     "a": "D",
+     "b": "S",
+     "cload": 1
+    }
+   ]
+  }
+ },
+ "cases": [
+  {
+   "name": "manhattan · D to S1 of the teacher net",
+   "fn": "manhattan",
+   "expect": 6,
+   "args": [
+    {
+     "x": 5,
+     "y": 4
+    },
+    {
+     "x": 9,
+     "y": 2
+    }
+   ]
+  },
+  {
+   "name": "manhattan · negative direction",
+   "fn": "manhattan",
+   "expect": 3.5,
+   "args": [
+    {
+     "x": 3,
+     "y": 1
+    },
+    {
+     "x": 1,
+     "y": 2.5
+    }
+   ]
+  },
+  {
+   "name": "wire_rc · L 5, r 0.2, c 2",
+   "fn": "wire_rc",
+   "expect": [
+    1,
+    10
+   ],
+   "args": [
+    5,
+    0.2,
+    2
+   ]
+  },
+  {
+   "name": "wire_rc · zero length",
+   "fn": "wire_rc",
+   "expect": [
+    0,
+    0
+   ],
+   "args": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "name": "estimate_slew · e0 (R 4, C_total 5)",
+   "fn": "estimate_slew",
+   "expect": 44,
+   "args": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "estimate_slew · explicit k",
+   "fn": "estimate_slew",
+   "expect": 13.183347464017316,
+   "args": [
+    2,
+    3,
+    2.1972245773362196
+   ]
+  },
+  {
+   "name": "slew_ok · well under",
+   "fn": "slew_ok",
+   "expect": true,
+   "args": [
+    4.4,
+    8
+   ]
+  },
+  {
+   "name": "slew_ok · exactly equal passes",
+   "fn": "slew_ok",
+   "expect": true,
+   "args": [
+    13.2,
+    13.2
+   ]
+  },
+  {
+   "name": "slew_ok · rounding noise passes",
+   "fn": "slew_ok",
+   "expect": true,
+   "args": [
+    13.200000000000001,
+    13.2
+   ]
+  },
+  {
+   "name": "slew_ok · 1e-6 over fails",
+   "fn": "slew_ok",
+   "expect": false,
+   "args": [
+    13.200000999999999,
+    13.2
+   ]
+  },
+  {
+   "name": "analyse · teacher",
+   "fn": "analyse",
+   "expect": [
+    {
+     "id": "e0",
+     "L": 4,
+     "R": 4,
+     "C_wire": 4,
+     "C_total": 5,
+     "slew": 44,
+     "margin": -36,
+     "pass": false
+    },
+    {
+     "id": "e1",
+     "L": 6,
+     "R": 6,
+     "C_wire": 6,
+     "C_total": 7.5,
+     "slew": 99.00000000000001,
+     "margin": -91.00000000000001,
+     "pass": false
+    },
+    {
+     "id": "e2",
+     "L": 6,
+     "R": 6,
+     "C_wire": 6,
+     "C_total": 7.2,
+     "slew": 95.04,
+     "margin": -87.04,
+     "pass": false
+    }
+   ],
+   "net": "teacher"
+  },
+  {
+   "name": "analyse · unit",
+   "fn": "analyse",
+   "expect": [
+    {
+     "id": "w",
+     "L": 1,
+     "R": 1,
+     "C_wire": 1,
+     "C_total": 2,
+     "slew": 4.4,
+     "margin": 3.5999999999999996,
+     "pass": true
+    }
+   ],
+   "net": "unit"
+  },
+  {
+   "name": "analyse · double",
+   "fn": "analyse",
+   "expect": [
+    {
+     "id": "w",
+     "L": 2,
+     "R": 2,
+     "C_wire": 2,
+     "C_total": 3,
+     "slew": 13.200000000000001,
+     "margin": -5.200000000000001,
+     "pass": false
+    }
+   ],
+   "net": "double"
+  },
+  {
+   "name": "analyse · equal",
+   "fn": "analyse",
+   "expect": [
+    {
+     "id": "w",
+     "L": 2,
+     "R": 2,
+     "C_wire": 2,
+     "C_total": 3,
+     "slew": 13.200000000000001,
+     "margin": -1.7763568394002505e-15,
+     "pass": true
+    }
+   ],
+   "net": "equal"
+  },
+  {
+   "name": "analyse · loads",
+   "fn": "analyse",
+   "expect": [
+    {
+     "id": "ea",
+     "L": 4,
+     "R": 4,
+     "C_wire": 4,
+     "C_total": 4.5,
+     "slew": 39.6,
+     "margin": 0.3999999999999986,
+     "pass": true
+    },
+    {
+     "id": "eb",
+     "L": 4,
+     "R": 4,
+     "C_wire": 4,
+     "C_total": 6,
+     "slew": 52.800000000000004,
+     "margin": -12.800000000000004,
+     "pass": false
+    }
+   ],
+   "net": "loads"
+  },
+  {
+   "name": "analyse · lenload",
+   "fn": "analyse",
+   "expect": [
+    {
+     "id": "short",
+     "L": 2,
+     "R": 2,
+     "C_wire": 2,
+     "C_total": 5,
+     "slew": 22,
+     "margin": 18,
+     "pass": true
+    },
+    {
+     "id": "long",
+     "L": 3,
+     "R": 3,
+     "C_wire": 3,
+     "C_total": 3,
+     "slew": 19.8,
+     "margin": 20.2,
+     "pass": true
+    }
+   ],
+   "net": "lenload"
+  },
+  {
+   "name": "analyse · diagnose",
+   "fn": "analyse",
+   "expect": [
+    {
+     "id": "w",
+     "L": 2,
+     "R": 2,
+     "C_wire": 2,
+     "C_total": 3,
+     "slew": 13.200000000000001,
+     "margin": -1.200000000000001,
+     "pass": false
+    }
+   ],
+   "net": "diagnose"
+  },
+  {
+   "name": "analyse · transfer",
+   "fn": "analyse",
+   "expect": [
+    {
+     "id": "w",
+     "L": 5,
+     "R": 1,
+     "C_wire": 10,
+     "C_total": 14,
+     "slew": 30.800000000000004,
+     "margin": -0.8000000000000043,
+     "pass": false
+    }
+   ],
+   "net": "transfer"
+  },
+  {
+   "name": "analyse rejects badLoad",
+   "fn": "analyse",
+   "expect": null,
+   "net": "badLoad",
+   "raises": true
+  },
+  {
+   "name": "analyse rejects dangling",
+   "fn": "analyse",
+   "expect": null,
+   "net": "dangling",
+   "raises": true
+  },
+  {
+   "name": "analyse rejects badK",
+   "fn": "analyse",
+   "expect": null,
+   "net": "badK",
+   "raises": true
+  }
+ ]
+}

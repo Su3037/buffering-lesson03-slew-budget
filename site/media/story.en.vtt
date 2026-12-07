@@ -1,0 +1,130 @@
+WEBVTT
+
+s01-1
+00:00:00.400 --> 00:00:04.756
+A signal jumps from 0 to 1, seemingly at once.
+
+s01-2
+00:00:04.756 --> 00:00:09.333
+At the far end of the wire, it climbs slowly.
+
+s02-1
+00:00:11.050 --> 00:00:14.739
+Because a wire has resistance and capacitance.
+
+s03-1
+00:00:17.710 --> 00:00:21.843
+Two wires of equal length: whose edge is slower?
+
+s03-2
+00:00:21.843 --> 00:00:24.866
+The one driving the heavier load.
+
+s03-3
+00:00:24.866 --> 00:00:28.554
+The receiver needs an edge that is fast enough.
+
+s05-1
+00:00:40.900 --> 00:00:43.922
+Measure: D to S0, length 4.
+
+s05-2
+00:00:43.922 --> 00:00:46.500
+R = 4, C = 4 + load 1.
+
+s06-1
+00:00:49.360 --> 00:00:52.360
+2.2 × 4 × 5 = 44.
+
+s07-1
+00:00:53.600 --> 00:00:58.178
+Rising from 10% to 90%: that time is the transition time.
+
+s07-2
+00:00:58.178 --> 00:01:01.178
+The 2.2 comes from ln 9.
+
+s08-1
+00:01:03.450 --> 00:01:06.450
+Limit 8: 44 is far over.
+
+s09-1
+00:01:08.500 --> 00:01:12.522
+The teacher's three wires: 44, 99, 95.04.
+
+s09-2
+00:01:12.522 --> 00:01:15.522
+All over the limit.
+
+s09-3
+00:01:15.522 --> 00:01:18.522
+By how much? Read the margin.
+
+s10-1
+00:01:20.460 --> 00:01:24.593
+To be faster: a shorter wire, a lighter load.
+
+s10-2
+00:01:24.593 --> 00:01:28.327
+Relax the limit? That only changes the requirement.
+
+s10-3
+00:01:28.327 --> 00:01:31.827
+The signal is not one bit faster.
+
+s11-1
+00:01:37.490 --> 00:01:41.068
+Past about 1.47 in length, it exceeds 8.
+
+s12-1
+00:01:42.800 --> 00:01:46.300
+Exactly at the limit counts as a pass.
+
+s12-2
+00:01:46.300 --> 00:01:50.800
+The code also allows a 1e-9 tolerance.
+
+s12-3
+00:01:50.800 --> 00:01:55.156
+Grade the raw number, not the displayed one.
+
+s13-1
+00:01:59.570 --> 00:02:04.592
+Transition time is not delay: delay asks when it passes half way.
+
+s13-2
+00:02:04.592 --> 00:02:08.592
+One wire, two different questions.
+
+s14-1
+00:02:14.460 --> 00:02:19.482
+On a real chip, many thousands of wires are checked this way.
+
+s14-2
+00:02:19.482 --> 00:02:24.060
+If over: shorten, lighten the load, or insert a buffer.
+
+s14-3
+00:02:24.060 --> 00:02:27.749
+Where to insert is for later lessons.
+
+s14-4
+00:02:27.749 --> 00:02:32.327
+This model is simple: one pole, lumped RC.
+
+s14-5
+00:02:32.327 --> 00:02:37.349
+This lesson does one thing: estimate, then compare with the limit.
+
+s14-6
+00:02:37.349 --> 00:02:41.349
+Is the edge fast enough? Work it out.
+
+s15-1
+00:02:50.900 --> 00:02:54.589
+Go to the lab and drag a sink yourself.
+
+s15-2
+00:02:54.589 --> 00:03:00.389
+Music: We Never (Remix) · Hi Noise / Qiucheng
+

@@ -1,0 +1,252 @@
+{
+ "viewport": {
+  "w": 1440,
+  "h": 810
+ },
+ "lang": "zh",
+ "shots": {
+  "w01": [
+   {
+    "img": "data/walk/zh-w01-0.jpg",
+    "at": 0,
+    "cursor": [
+     1022,
+     230
+    ],
+    "click": false
+   }
+  ],
+  "w02": [
+   {
+    "img": "data/walk/zh-w02-0.jpg",
+    "at": 0.1,
+    "cursor": [
+     790,
+     372
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w02-1.jpg",
+    "at": 0.55,
+    "cursor": [
+     433,
+     525
+    ],
+    "click": false
+   }
+  ],
+  "w03": [
+   {
+    "img": "data/walk/zh-w03-0.jpg",
+    "at": 0.05,
+    "cursor": [
+     956,
+     484
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w03-1.jpg",
+    "at": 0.22,
+    "cursor": [
+     799,
+     484
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w03-2.jpg",
+    "at": 0.42000000000000004,
+    "cursor": [
+     799,
+     484
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w03-3.jpg",
+    "at": 0.62,
+    "cursor": [
+     799,
+     484
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w03-4.jpg",
+    "at": 0.85,
+    "cursor": [
+     881,
+     484
+    ],
+    "click": true
+   }
+  ],
+  "w04": [
+   {
+    "img": "data/walk/zh-w04-0.jpg",
+    "at": 0.06,
+    "cursor": [
+     553,
+     493
+    ],
+    "click": false
+   },
+   {
+    "img": "data/walk/zh-w04-1.jpg",
+    "at": 0.3,
+    "cursor": [
+     513,
+     473
+    ],
+    "click": false
+   },
+   {
+    "img": "data/walk/zh-w04-2.jpg",
+    "at": 0.62,
+    "cursor": [
+     473,
+     453
+    ],
+    "click": false
+   }
+  ],
+  "w05": [
+   {
+    "img": "data/walk/zh-w05-0.jpg",
+    "at": 0.1,
+    "cursor": [
+     975,
+     439
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w05-1.jpg",
+    "at": 0.45,
+    "cursor": [
+     1065,
+     439
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w05-2.jpg",
+    "at": 0.75,
+    "cursor": [
+     1022,
+     537
+    ],
+    "click": false
+   }
+  ],
+  "w06": [
+   {
+    "img": "data/walk/zh-w06-0.jpg",
+    "at": 0.06,
+    "cursor": [
+     472,
+     153
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w06-1.jpg",
+    "at": 0.4,
+    "cursor": [
+     997,
+     148
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w06-2.jpg",
+    "at": 0.7,
+    "cursor": [
+     1022,
+     247
+    ],
+    "click": false
+   }
+  ],
+  "w07": [
+   {
+    "img": "data/walk/zh-w07-0.jpg",
+    "at": 0.06,
+    "cursor": [
+     1003,
+     439
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w07-1.jpg",
+    "at": 0.35,
+    "cursor": [
+     1022,
+     622
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w07-2.jpg",
+    "at": 0.7,
+    "cursor": [
+     785,
+     439
+    ],
+    "click": true
+   }
+  ],
+  "w08": [
+   {
+    "img": "data/walk/zh-w08-0.jpg",
+    "at": 0.06,
+    "cursor": [
+     224,
+     305
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w08-1.jpg",
+    "at": 0.35,
+    "cursor": [
+     987,
+     671
+    ],
+    "click": true
+   },
+   {
+    "img": "data/walk/zh-w08-2.jpg",
+    "at": 0.65,
+    "cursor": [
+     1063,
+     671
+    ],
+    "click": true
+   }
+  ],
+  "w09": [
+   {
+    "img": "data/walk/zh-w09-0.jpg",
+    "at": 0.05,
+    "cursor": [
+     336,
+     537
+    ],
+    "click": false
+   },
+   {
+    "img": "data/walk/zh-w09-1.jpg",
+    "at": 0.5,
+    "cursor": [
+     720,
+     333
+    ],
+    "click": false
+   }
+  ]
+ }
+}

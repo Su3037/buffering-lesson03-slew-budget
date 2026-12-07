@@ -1,0 +1,288 @@
+{
+ "id": "concise.en",
+ "film": "concise",
+ "lang": "en",
+ "provisional": false,
+ "scriptSha256": "242e0565c7ec64b59585ca21de344ee7ff11d25c41c1bb142e04978716cee1c1",
+ "kind": "voice",
+ "rule": {
+  "pause": 0.55,
+  "offset": 0.2,
+  "minLine": 1.6,
+  "lead": 0.6,
+  "tail": 0.8,
+  "lastTail": 2.5
+ },
+ "duration": 171.7,
+ "segments": [
+  {
+   "id": "k01",
+   "chapter": "01",
+   "start": 0,
+   "end": 13.4,
+   "sceneEnd": 14.2,
+   "lines": [
+    {
+     "start": 0.6,
+     "end": 6.55,
+     "voice": "media-source/voice/concise-k01-1-en.m4a",
+     "voiceAt": 0.8,
+     "voiceDuration": 5.4
+    },
+    {
+     "start": 6.55,
+     "end": 13.4,
+     "voice": "media-source/voice/concise-k01-2-en.m4a",
+     "voiceAt": 6.75,
+     "voiceDuration": 6.3
+    }
+   ]
+  },
+  {
+   "id": "k02",
+   "chapter": "01",
+   "start": 14.2,
+   "end": 30.95,
+   "sceneEnd": 31.75,
+   "lines": [
+    {
+     "start": 14.2,
+     "end": 19.85,
+     "voice": "media-source/voice/concise-k02-1-en.m4a",
+     "voiceAt": 14.4,
+     "voiceDuration": 5.1
+    },
+    {
+     "start": 19.85,
+     "end": 26.5,
+     "voice": "media-source/voice/concise-k02-2-en.m4a",
+     "voiceAt": 20.05,
+     "voiceDuration": 6.1
+    },
+    {
+     "start": 26.5,
+     "end": 30.95,
+     "voice": "media-source/voice/concise-k02-3-en.m4a",
+     "voiceAt": 26.7,
+     "voiceDuration": 3.9
+    }
+   ]
+  },
+  {
+   "id": "k03",
+   "chapter": "02",
+   "start": 31.75,
+   "end": 49.7,
+   "sceneEnd": 50.5,
+   "lines": [
+    {
+     "start": 31.75,
+     "end": 37.2,
+     "voice": "media-source/voice/concise-k03-1-en.m4a",
+     "voiceAt": 31.95,
+     "voiceDuration": 4.9
+    },
+    {
+     "start": 37.2,
+     "end": 44.45,
+     "voice": "media-source/voice/concise-k03-2-en.m4a",
+     "voiceAt": 37.4,
+     "voiceDuration": 6.7
+    },
+    {
+     "start": 44.45,
+     "end": 49.7,
+     "voice": "media-source/voice/concise-k03-3-en.m4a",
+     "voiceAt": 44.65,
+     "voiceDuration": 4.7
+    }
+   ]
+  },
+  {
+   "id": "k04",
+   "chapter": "02",
+   "start": 50.5,
+   "end": 69.05,
+   "sceneEnd": 69.85,
+   "lines": [
+    {
+     "start": 50.5,
+     "end": 55.05,
+     "voice": "media-source/voice/concise-k04-1-en.m4a",
+     "voiceAt": 50.7,
+     "voiceDuration": 4
+    },
+    {
+     "start": 55.05,
+     "end": 63.3,
+     "voice": "media-source/voice/concise-k04-2-en.m4a",
+     "voiceAt": 55.25,
+     "voiceDuration": 7.7
+    },
+    {
+     "start": 63.3,
+     "end": 69.05,
+     "voice": "media-source/voice/concise-k04-3-en.m4a",
+     "voiceAt": 63.5,
+     "voiceDuration": 5.2
+    }
+   ]
+  },
+  {
+   "id": "k05",
+   "chapter": "03",
+   "start": 69.85,
+   "end": 88.7,
+   "sceneEnd": 89.5,
+   "lines": [
+    {
+     "start": 69.85,
+     "end": 77.9,
+     "voice": "media-source/voice/concise-k05-1-en.m4a",
+     "voiceAt": 70.05,
+     "voiceDuration": 7.5
+    },
+    {
+     "start": 77.9,
+     "end": 84.85,
+     "voice": "media-source/voice/concise-k05-2-en.m4a",
+     "voiceAt": 78.1,
+     "voiceDuration": 6.4
+    },
+    {
+     "start": 84.85,
+     "end": 88.7,
+     "voice": "media-source/voice/concise-k05-3-en.m4a",
+     "voiceAt": 85.05,
+     "voiceDuration": 3.3
+    }
+   ]
+  },
+  {
+   "id": "k06",
+   "chapter": "03",
+   "start": 89.5,
+   "end": 110.95,
+   "sceneEnd": 111.75,
+   "lines": [
+    {
+     "start": 89.5,
+     "end": 97.95,
+     "voice": "media-source/voice/concise-k06-1-en.m4a",
+     "voiceAt": 89.7,
+     "voiceDuration": 7.9
+    },
+    {
+     "start": 97.95,
+     "end": 106,
+     "voice": "media-source/voice/concise-k06-2-en.m4a",
+     "voiceAt": 98.15,
+     "voiceDuration": 7.5
+    },
+    {
+     "start": 106,
+     "end": 110.95,
+     "voice": "media-source/voice/concise-k06-3-en.m4a",
+     "voiceAt": 106.2,
+     "voiceDuration": 4.4
+    }
+   ]
+  },
+  {
+   "id": "k07",
+   "chapter": "04",
+   "start": 111.75,
+   "end": 131.1,
+   "sceneEnd": 131.9,
+   "lines": [
+    {
+     "start": 111.75,
+     "end": 117.1,
+     "voice": "media-source/voice/concise-k07-1-en.m4a",
+     "voiceAt": 111.95,
+     "voiceDuration": 4.8
+    },
+    {
+     "start": 117.1,
+     "end": 125.25,
+     "voice": "media-source/voice/concise-k07-2-en.m4a",
+     "voiceAt": 117.3,
+     "voiceDuration": 7.6
+    },
+    {
+     "start": 125.25,
+     "end": 131.1,
+     "voice": "media-source/voice/concise-k07-3-en.m4a",
+     "voiceAt": 125.45,
+     "voiceDuration": 5.3
+    }
+   ]
+  },
+  {
+   "id": "k08",
+   "chapter": "04",
+   "start": 131.9,
+   "end": 152.15,
+   "sceneEnd": 152.95,
+   "lines": [
+    {
+     "start": 131.9,
+     "end": 138.25,
+     "voice": "media-source/voice/concise-k08-1-en.m4a",
+     "voiceAt": 132.1,
+     "voiceDuration": 5.8
+    },
+    {
+     "start": 138.25,
+     "end": 144.8,
+     "voice": "media-source/voice/concise-k08-2-en.m4a",
+     "voiceAt": 138.45,
+     "voiceDuration": 6
+    },
+    {
+     "start": 144.8,
+     "end": 152.15,
+     "voice": "media-source/voice/concise-k08-3-en.m4a",
+     "voiceAt": 145,
+     "voiceDuration": 6.8
+    }
+   ]
+  },
+  {
+   "id": "k09",
+   "chapter": "05",
+   "start": 152.95,
+   "end": 169.2,
+   "sceneEnd": 171.7,
+   "lines": [
+    {
+     "start": 152.95,
+     "end": 157.2,
+     "voice": "media-source/voice/concise-k09-1-en.m4a",
+     "voiceAt": 153.15,
+     "voiceDuration": 3.7
+    },
+    {
+     "start": 157.2,
+     "end": 163.15,
+     "voice": "media-source/voice/concise-k09-2-en.m4a",
+     "voiceAt": 157.4,
+     "voiceDuration": 5.4
+    },
+    {
+     "start": 163.15,
+     "end": 169.2,
+     "voice": "media-source/voice/concise-k09-3-en.m4a",
+     "voiceAt": 163.35,
+     "voiceDuration": 5.5
+    }
+   ]
+  }
+ ],
+ "violations": [],
+ "voices": {
+  "engine": "offline neural TTS (synthetic narration)",
+  "zh": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。",
+  "en": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ }
+}

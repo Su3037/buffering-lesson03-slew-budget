@@ -1,0 +1,283 @@
+{
+ "id": "advanced",
+ "kind": "reading",
+ "title": {
+  "zh": "进阶 · 约定与边界",
+  "en": "Advanced · Conventions and limits"
+ },
+ "chapters": {
+  "01": {
+   "zh": "阈值",
+   "en": "Thresholds"
+  },
+  "02": {
+   "zh": "缩放与边界",
+   "en": "Scaling and boundaries"
+  },
+  "03": {
+   "zh": "不是延迟",
+   "en": "Not delay"
+  },
+  "04": {
+   "zh": "单位与局限",
+   "en": "Units and limits"
+  }
+ },
+ "cues": [
+  {
+   "id": "a01",
+   "scene": "title",
+   "chapter": "01",
+   "layout": "title",
+   "title": {
+    "zh": "进阶",
+    "en": "Advanced"
+   },
+   "lines": [
+    {
+     "zh": "精讲片给出了公式。这一片问：它从哪里来，在哪里会用错？",
+     "en": "The concise film gave the formula. This one asks: where does it come from, and where is it misused?",
+     "hold": 4
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "scene": "thresholds",
+   "chapter": "01",
+   "layout": "wave",
+   "title": {
+    "zh": "为什么是 2.2",
+    "en": "Why 2.2"
+   },
+   "lines": [
+    {
+     "zh": "单极点阶跃响应 v(t) = 1 − e^(−t/τ)，τ = R·C。",
+     "en": "Single-pole step response v(t) = 1 − e^(−t/τ), with τ = R·C.",
+     "hold": 4.5
+    },
+    {
+     "zh": "到 10% 用 τ·ln(10/9)，到 90% 用 τ·ln 10；相减得 τ·ln 9 ≈ 2.197 τ。",
+     "en": "10% at τ·ln(10/9), 90% at τ·ln 10; the difference is τ·ln 9 ≈ 2.197 τ.",
+     "hold": 5
+    },
+    {
+     "zh": "换了阈值（例如 20%–80%），系数就不是 2.2。",
+     "en": "With other thresholds (say 20%–80%) the factor is no longer 2.2.",
+     "hold": 4
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "scene": "scaling",
+   "chapter": "02",
+   "layout": "split",
+   "title": {
+    "zh": "翻倍会怎样",
+    "en": "What doubling does"
+   },
+   "lines": [
+    {
+     "zh": "只把 R 翻倍：估算翻倍。只把总电容翻倍：估算也翻倍。",
+     "en": "Double R alone: the estimate doubles. Double the total C alone: it doubles too.",
+     "hold": 4.5
+    },
+    {
+     "zh": "把长度翻倍：R 和导线电容一起变，估算 = k·r·(c·L² + C_load·L)。",
+     "en": "Double the length: R and the wire C change together; estimate = k·r·(c·L² + C_load·L).",
+     "hold": 5
+    },
+    {
+     "zh": "长 1 → 4.4，长 2 → 13.2：是 3 倍，既不是 2 倍也不是 4 倍。",
+     "en": "Length 1 → 4.4, length 2 → 13.2: three times, neither two nor four.",
+     "hold": 4.5
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "scene": "boundary",
+   "chapter": "02",
+   "layout": "split",
+   "title": {
+    "zh": "长度边界",
+    "en": "The length boundary"
+   },
+   "lines": [
+    {
+     "zh": "解 2.2·(L² + L) = 8：L = (−1 + √(1 + 4·8/2.2)) / 2。",
+     "en": "Solve 2.2·(L² + L) = 8: L = (−1 + √(1 + 4·8/2.2)) / 2.",
+     "hold": 5
+    },
+    {
+     "zh": "L ≈ 1.4713862220：再长一点就超限。",
+     "en": "L ≈ 1.4713862220: any longer and it fails.",
+     "hold": 4
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "scene": "tolerance",
+   "chapter": "02",
+   "layout": "split",
+   "title": {
+    "zh": "等号与容差",
+    "en": "Equality and tolerance"
+   },
+   "lines": [
+    {
+     "zh": "R = 2、总电容 3：估算 13.2，限值 13.2，算通过。",
+     "en": "R = 2, total C = 3: estimate 13.2, limit 13.2: a pass.",
+     "hold": 4.5
+    },
+    {
+     "zh": "浮点结果其实是 13.200000000000001：只靠 1e-9 的容差通过。",
+     "en": "In floating point it is 13.200000000000001: it passes only by the 1e-9 tolerance.",
+     "hold": 5
+    },
+    {
+     "zh": "所以判分比较原始数字，显示保留几位小数不影响结论。",
+     "en": "So grading compares raw numbers; how many decimals are shown never changes a verdict.",
+     "hold": 4.5
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "scene": "delay",
+   "chapter": "03",
+   "layout": "wave",
+   "title": {
+    "zh": "转换时间不是延迟",
+    "en": "Transition time is not delay"
+   },
+   "lines": [
+    {
+     "zh": "e0：τ = 4 × 5 = 20。转换时间 ≈ 2.2 × 20 = 44。",
+     "en": "e0: τ = 4 × 5 = 20. Transition ≈ 2.2 × 20 = 44.",
+     "hold": 4.5
+    },
+    {
+     "zh": "单极点 50% 延迟 = ln 2 × 20 ≈ 13.9；集总 Elmore 延迟 R·(C_wire/2 + C_load) = 12。",
+     "en": "Single-pole 50% delay = ln 2 × 20 ≈ 13.9; lumped Elmore delay R·(C_wire/2 + C_load) = 12.",
+     "hold": 5.5
+    },
+    {
+     "zh": "同一根线，三个数，回答的是不同的问题。",
+     "en": "One wire, three numbers, three different questions.",
+     "hold": 4
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "scene": "units",
+   "chapter": "04",
+   "layout": "split",
+   "title": {
+    "zh": "单位",
+    "en": "Units"
+   },
+   "lines": [
+    {
+     "zh": "老师的数字是教学单位：44 不能直接写成 44 ps。",
+     "en": "The teacher's numbers are teaching units: 44 is not 44 ps.",
+     "hold": 4.5
+    },
+    {
+     "zh": "物理例子：1 kΩ × 10 fF = 10 ps，所以估算 = 22 ps。",
+     "en": "A physical example: 1 kΩ × 10 fF = 10 ps, so the estimate is 22 ps.",
+     "hold": 4.5
+    },
+    {
+     "zh": "迁移题：0.2 kΩ/单位、2 fF/单位，长 5，负载 4 fF：30.8 ps。",
+     "en": "Transfer: 0.2 kΩ/unit, 2 fF/unit, length 5, load 4 fF: 30.8 ps.",
+     "hold": 4.5
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "scene": "loadconv",
+   "chapter": "04",
+   "layout": "split",
+   "title": {
+    "zh": "负载的约定",
+    "en": "The load convention"
+   },
+   "lines": [
+    {
+     "zh": "老师的数据给每条边一个负载：e0 用 S0 的 1.0。",
+     "en": "The teacher's data gives each edge one load: e0 uses S0's 1.0.",
+     "hold": 4.5
+    },
+    {
+     "zh": "若把下游所有负载加起来（1.0 + 1.5 + 1.2 = 3.7），e0 会变成 67.76。",
+     "en": "Summing every downstream load (1.0 + 1.5 + 1.2 = 3.7) would make e0 67.76.",
+     "hold": 5
+    },
+    {
+     "zh": "那是另一个模型，本课不悄悄替换，只在这里标出差别。",
+     "en": "That is a different model; this lesson does not swap it in silently, only marks the difference here.",
+     "hold": 4.5
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "scene": "limits",
+   "chapter": "04",
+   "layout": "board",
+   "title": {
+    "zh": "模型的局限",
+    "en": "Limits of the model"
+   },
+   "lines": [
+    {
+     "zh": "集总、单极点：真实导线是分布的 RC，驱动器也不是理想阶跃。",
+     "en": "Lumped, single pole: real wires are distributed RC, and drivers are not ideal steps.",
+     "hold": 4.5
+    },
+    {
+     "zh": "零长度、零负载、理想导线（R = 0）都给出 0：那是模型的边界，不是好电路。",
+     "en": "Zero length, zero load or an ideal wire (R = 0) give 0: model limits, not good circuits.",
+     "hold": 5
+    },
+    {
+     "zh": "这里的波形是示意图，不是 SPICE 仿真。",
+     "en": "The waveform here is an illustration, not a SPICE simulation.",
+     "hold": 4
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "scene": "takeaway",
+   "chapter": "04",
+   "layout": "summary",
+   "title": {
+    "zh": "小结",
+    "en": "Summary"
+   },
+   "lines": [
+    {
+     "zh": "阈值决定系数；长度同时改变 R 和 C；等号算通过。",
+     "en": "Thresholds set the factor; length changes both R and C; equality passes.",
+     "hold": 4
+    },
+    {
+     "zh": "转换时间不是延迟；单位要先说清。",
+     "en": "Transition time is not delay; state the units first.",
+     "hold": 3.5
+    },
+    {
+     "zh": "下面的实验台可以从任意一帧接着操作。",
+     "en": "The lab below can continue from any frame.",
+     "hold": 3
+    }
+   ]
+  }
+ ]
+}

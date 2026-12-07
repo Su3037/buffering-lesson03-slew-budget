@@ -1,0 +1,136 @@
+{
+ "zh": [
+  {
+   "img": "slides/zh/slide-01.jpg",
+   "title": "转换时间预算",
+   "notes": "这一课讲转换时间预算：估算一段导线末端的边沿有多慢，再和限值比较。"
+  },
+  {
+   "img": "slides/zh/slide-02.jpg",
+   "title": "为什么要管边沿",
+   "notes": "驱动器发出的是陡峭的跳变，到了导线末端却变成了斜坡。斜坡太慢会带来功耗和噪声问题，所以要设上限。"
+  },
+  {
+   "img": "slides/zh/slide-03.jpg",
+   "title": "长度：曼哈顿距离",
+   "notes": "每条边的长度用曼哈顿距离。图上的折线只是画法。"
+  },
+  {
+   "img": "slides/zh/slide-04.jpg",
+   "title": "R 与 C 都随长度增长",
+   "notes": "电阻和电容都和长度成正比，所以它们的乘积随长度的平方增长。"
+  },
+  {
+   "img": "slides/zh/slide-05.jpg",
+   "title": "slew 与余量",
+   "notes": "课堂估算是 k 乘 R 乘 C_total。余量是限值减 slew，负数就是超限。"
+  },
+  {
+   "img": "slides/zh/slide-06.jpg",
+   "title": "算一条边：e0",
+   "notes": "老师的 e0 一步一步算：slew 44，比限值 8 大五倍多。"
+  },
+  {
+   "img": "slides/zh/slide-07.jpg",
+   "title": "老师的 tiny_buf",
+   "notes": "整张线网在限值 8 下全部超限，最差的是 e1。"
+  },
+  {
+   "img": "slides/zh/slide-08.jpg",
+   "title": "算法",
+   "notes": "算法就是对每条边做同样的计算，先校验数据，判定时不要四舍五入。"
+  },
+  {
+   "img": "slides/zh/slide-09.jpg",
+   "title": "三种改法",
+   "notes": "能改的只有三类：长度、负载和限值。前两种改信号，最后一种改要求。"
+  },
+  {
+   "img": "slides/zh/slide-10.jpg",
+   "title": "等于限值与容差",
+   "notes": "恰好等于限值算通过。浮点误差靠 1e-9 容差处理，真正的超限不受影响。"
+  },
+  {
+   "img": "slides/zh/slide-11.jpg",
+   "title": "slew 不是延迟",
+   "notes": "slew 量边沿的斜度，延迟量过半的时间。同一段线，三个数回答三个问题。"
+  },
+  {
+   "img": "slides/zh/slide-12.jpg",
+   "title": "写清单位",
+   "notes": "换成物理单位，公式不变：1 千欧乘 1 飞法是 1 皮秒。"
+  },
+  {
+   "img": "slides/zh/slide-13.jpg",
+   "title": "练习",
+   "notes": "最后到实验台、挑战和 Python 练习里，自己动手做一遍。"
+  }
+ ],
+ "en": [
+  {
+   "img": "slides/en/slide-01.jpg",
+   "title": "Slew budget",
+   "notes": "This lesson is about the slew budget: estimate how slow the edge at the end of a wire is, then compare it with a limit."
+  },
+  {
+   "img": "slides/en/slide-02.jpg",
+   "title": "Why the edge matters",
+   "notes": "The driver sends a sharp step, but at the end of the wire it arrives as a ramp. A slow ramp costs power and invites noise, so there is a limit."
+  },
+  {
+   "img": "slides/en/slide-03.jpg",
+   "title": "Length: Manhattan distance",
+   "notes": "Each edge length is the Manhattan distance. The bent line is only how we draw it."
+  },
+  {
+   "img": "slides/en/slide-04.jpg",
+   "title": "R and C both grow with length",
+   "notes": "Resistance and capacitance are both proportional to length, so their product grows with the square of the length."
+  },
+  {
+   "img": "slides/en/slide-05.jpg",
+   "title": "Slew and margin",
+   "notes": "The classroom estimate is k times R times C_total. The margin is the limit minus the slew; negative means over."
+  },
+  {
+   "img": "slides/en/slide-06.jpg",
+   "title": "One edge: e0",
+   "notes": "The teacher's e0 step by step: slew 44, more than five times the limit of 8."
+  },
+  {
+   "img": "slides/en/slide-07.jpg",
+   "title": "The teacher's tiny_buf",
+   "notes": "At limit 8 the whole net is over; the worst edge is e1."
+  },
+  {
+   "img": "slides/en/slide-08.jpg",
+   "title": "Algorithm",
+   "notes": "The algorithm is the same calculation on every edge, after validation, without rounding before the verdict."
+  },
+  {
+   "img": "slides/en/slide-09.jpg",
+   "title": "Three levers",
+   "notes": "Only three things can change: length, load and the limit. The first two change the signal; the last changes the requirement."
+  },
+  {
+   "img": "slides/en/slide-10.jpg",
+   "title": "Equality and tolerance",
+   "notes": "Exactly at the limit passes. Floating-point noise is absorbed by a 1e-9 tolerance; a real violation is not."
+  },
+  {
+   "img": "slides/en/slide-11.jpg",
+   "title": "Slew is not delay",
+   "notes": "Slew measures steepness; delay measures the half-way time. For one wire, three numbers answer three questions."
+  },
+  {
+   "img": "slides/en/slide-12.jpg",
+   "title": "Write the units",
+   "notes": "With physical units the formula is the same: one kilo-ohm times one femtofarad is one picosecond."
+  },
+  {
+   "img": "slides/en/slide-13.jpg",
+   "title": "Practice",
+   "notes": "Finally, work it yourself in the lab, the challenges and the Python practice."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+WEBVTT
+
+a01-1
+00:00:00.600 --> 00:00:07.400
+The concise film gave the formula. This one asks: where does it come from, and where is it misused?
+
+a02-1
+00:00:08.200 --> 00:00:13.222
+Single-pole step response v(t) = 1 − e^(−t/τ), with τ = R·C.
+
+a02-2
+00:00:13.222 --> 00:00:20.022
+10% at τ·ln(10/9), 90% at τ·ln 10; the difference is τ·ln 9 ≈ 2.197 τ.
+
+a02-3
+00:00:20.022 --> 00:00:25.267
+With other thresholds (say 20%–80%) the factor is no longer 2.2.
+
+a03-1
+00:00:26.067 --> 00:00:32.311
+Double R alone: the estimate doubles. Double the total C alone: it doubles too.
+
+a03-2
+00:00:32.311 --> 00:00:39.444
+Double the length: R and the wire C change together; estimate = k·r·(c·L² + C_load·L).
+
+a03-3
+00:00:39.444 --> 00:00:45.356
+Length 1 → 4.4, length 2 → 13.2: three times, neither two nor four.
+
+a04-1
+00:00:46.156 --> 00:00:51.289
+Solve 2.2·(L² + L) = 8: L = (−1 + √(1 + 4·8/2.2)) / 2.
+
+a04-2
+00:00:51.289 --> 00:00:55.644
+L ≈ 1.4713862220: any longer and it fails.
+
+a05-1
+00:00:56.444 --> 00:01:01.911
+R = 2, total C = 3: estimate 13.2, limit 13.2: a pass.
+
+a05-2
+00:01:01.911 --> 00:01:08.711
+In floating point it is 13.200000000000001: it passes only by the 1e-9 tolerance.
+
+a05-3
+00:01:08.711 --> 00:01:15.067
+So grading compares raw numbers; how many decimals are shown never changes a verdict.
+
+a06-1
+00:01:15.867 --> 00:01:20.444
+e0: τ = 4 × 5 = 20. Transition ≈ 2.2 × 20 = 44.
+
+a06-2
+00:01:20.444 --> 00:01:28.467
+Single-pole 50% delay = ln 2 × 20 ≈ 13.9; lumped Elmore delay R·(C_wire/2 + C_load) = 12.
+
+a06-3
+00:01:28.467 --> 00:01:33.489
+One wire, three numbers, three different questions.
+
+a07-1
+00:01:34.289 --> 00:01:39.756
+The teacher's numbers are teaching units: 44 is not 44 ps.
+
+a07-2
+00:01:39.756 --> 00:01:45.000
+A physical example: 1 kΩ × 10 fF = 10 ps, so the estimate is 22 ps.
+
+a07-3
+00:01:45.000 --> 00:01:51.578
+Transfer: 0.2 kΩ/unit, 2 fF/unit, length 5, load 4 fF: 30.8 ps.
+
+a08-1
+00:01:52.378 --> 00:01:57.733
+The teacher's data gives each edge one load: e0 uses S0's 1.0.
+
+a08-2
+00:01:57.733 --> 00:02:04.978
+Summing every downstream load (1.0 + 1.5 + 1.2 = 3.7) would make e0 67.76.
+
+a08-3
+00:02:04.978 --> 00:02:11.333
+That is a different model; this lesson does not swap it in silently, only marks the difference here.
+
+a09-1
+00:02:12.133 --> 00:02:19.156
+Lumped, single pole: real wires are distributed RC, and drivers are not ideal steps.
+
+a09-2
+00:02:19.156 --> 00:02:27.511
+Zero length, zero load or an ideal wire (R = 0) give 0: model limits, not good circuits.
+
+a09-3
+00:02:27.511 --> 00:02:32.200
+The waveform here is an illustration, not a SPICE simulation.
+
+a10-1
+00:02:33.000 --> 00:02:38.689
+Thresholds set the factor; length changes both R and C; equality passes.
+
+a10-2
+00:02:38.689 --> 00:02:43.044
+Transition time is not delay; state the units first.
+
+a10-3
+00:02:43.044 --> 00:02:47.844
+The lab below can continue from any frame.
+

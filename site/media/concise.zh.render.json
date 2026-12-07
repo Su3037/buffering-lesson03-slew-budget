@@ -1,0 +1,116 @@
+{
+ "output": "site/media/concise.zh.mp4",
+ "lang": "zh",
+ "start": 0,
+ "end": 194.555,
+ "fps": 30,
+ "frames": 5837,
+ "width": 1920,
+ "height": 1080,
+ "crf": 20,
+ "codec": "h264",
+ "pixFmt": "yuv420p",
+ "durationProbe": 194.566667,
+ "film": "concise",
+ "clockId": "concise.zh",
+ "clockKind": "voice",
+ "clockDuration": 194.555,
+ "clockSha256": "38a94677c3dd73956951e0328fe9ae5e99be81bcc8ea3415851370804f698f41",
+ "audio": {
+  "film": "concise",
+  "lang": "zh",
+  "duration": 194.555,
+  "audio": "voice+score",
+  "takes": 26,
+  "takesSha256": "0bdd419e87333ed2db1ba978fe6a2aa0c0cd4e0ce0ab70379e1b0615d09e3f9e",
+  "voices": {
+   "engine": "offline neural TTS (synthetic narration)",
+   "zh": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。",
+   "en": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+  },
+  "wavSha256": "c5254ce813353f3ce8fac0033ba717043c673865100afacc9869cb2f9070df29"
+ },
+ "timeOfFrame": "start + frameIndex / fps",
+ "cueFrames": [
+  {
+   "id": "k01",
+   "firstFrame": 0,
+   "lastFrame": 434
+  },
+  {
+   "id": "k02",
+   "firstFrame": 435,
+   "lastFrame": 1024
+  },
+  {
+   "id": "k03",
+   "firstFrame": 1025,
+   "lastFrame": 1622
+  },
+  {
+   "id": "k04",
+   "firstFrame": 1623,
+   "lastFrame": 2395
+  },
+  {
+   "id": "k05",
+   "firstFrame": 2396,
+   "lastFrame": 3079
+  },
+  {
+   "id": "k06",
+   "firstFrame": 3080,
+   "lastFrame": 3780
+  },
+  {
+   "id": "k07",
+   "firstFrame": 3781,
+   "lastFrame": 4381
+  },
+  {
+   "id": "k08",
+   "firstFrame": 4382,
+   "lastFrame": 5184
+  },
+  {
+   "id": "k09",
+   "firstFrame": 5185,
+   "lastFrame": 5836
+  }
+ ],
+ "sources": {
+  "site/css/film.css": "c60d8e18eec16fa9aef248607537e89d14c315c67116883a5f5664b031c0c19c",
+  "site/css/fonts.css": "4f54c21456413d07b1e91ab4218985dc58c6b8c838ea3003bbbbc77c444344a3",
+  "site/data/films/concise.clock.zh.json": "38a94677c3dd73956951e0328fe9ae5e99be81bcc8ea3415851370804f698f41",
+  "site/data/films/concise.json": "f3d0d2bee74806559021e577947f325bb3ad7f08a1f9efb7119cc7abd0a65f33",
+  "site/data/fixtures.json": "af416f87f834a20da3d7330d8b9f2d7f3efa012e4bca7039b538fa65a685657e",
+  "site/fonts/JetBrainsMono-Bold.woff2": "1b98d5dcef796bfb391c78b4afe82b1780d85e0e5b3e0e91a5b5f444dec6e725",
+  "site/fonts/JetBrainsMono-Regular.woff2": "c61ae78efd5344f2e7adcf686d7a7640cc595e6320e94a77d12d0f6eee649af1",
+  "site/fonts/Newsreader-Italic.woff2": "67a84221c778de1498d6f3a6b0571980eb4dc29ba2d2a4d9081d407d2dc52b54",
+  "site/fonts/Newsreader-Medium.woff2": "cb3e9eb516fb93bb07a3ba8a27dc5c179183f56b09db8fd23c994c37096e4fea",
+  "site/fonts/Newsreader-Regular.woff2": "f98f7cfa2d428a88201d6bbee007a68c2ee42e982bf89c3ede8533c6789a862c",
+  "site/fonts/NotoSans-Italic.woff2": "7718a95404b53ff28ace26ef0a47c22bf57f91a6bbb640720697debbeae97bb0",
+  "site/fonts/NotoSans-Regular.woff2": "f656792283472fa40c8bdb41eecc54bffb4f3cac8dc02fb09cb5cd1c2a791430",
+  "site/fonts/NotoSans-SemiBold.woff2": "4678e9eb1dc9b738714c6ee2e1dc64233d3ba7c06c468ad6a805e1041cde9028",
+  "site/fonts/NotoSansSC-Bold.woff2": "286f19010a867be63470c4782d557a84878d4803d82d74ed09d1e5dd2e1c348d",
+  "site/fonts/NotoSansSC-Regular.woff2": "7ddd62eba6b967caa4b54859bd73f5ff59212abf065fd9cc581d71c41e317a6b",
+  "site/fonts/NotoSerifSC-Regular.woff2": "2a34059ae7562d79d37305c873026d16bdf13c5f6fa8713d41503662cb9ae783",
+  "site/fonts/NotoSerifSC-SemiBold.woff2": "2cd07fd01d069dae065badb7c7edb525258b8014624db7d14825155b8c349b82",
+  "site/js/board.js": "6057b07d867bc73d1af1cce008548871ae1ae71bd8a42885a4d148295a737891",
+  "site/js/domain.js": "05521cf9f7dca53851286374c9ffab6200f1310d422a90ac85e9193020e19408",
+  "site/js/scene.js": "57ebed5854e987e59b60e937e126516b90c398afbbdf79d54bf4ca8b6e8d0be4",
+  "site/js/timeline.js": "a65a004b898cadc088ee3580a48867ee9cb7e62b4cee9612f5fb83675ebc6155",
+  "site/render.html": "6387651f9619c27d693114e973ba4c124380fb637a3833d422ba13135e9ac3c3"
+ },
+ "environment": {
+  "node": "v22.23.5",
+  "playwright": "1.63.0",
+  "chromium": "158.0.8127.88",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "platform": "linux-x64"
+ },
+ "mp4Sha256": "c9c9864479ddd7528b85dd7be42f7bfd879ad97d3ece9b0aa29c1a8b355641bc",
+ "bytes": 14015920,
+ "wallSeconds": 230,
+ "pageErrors": []
+}

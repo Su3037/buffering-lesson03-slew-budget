@@ -1,0 +1,272 @@
+{
+ "id": "concise",
+ "kind": "voice",
+ "title": {
+  "zh": "精讲 · 转换时间预算",
+  "en": "Concise · The slew budget"
+ },
+ "chapters": {
+  "01": {
+   "zh": "问题",
+   "en": "The problem"
+  },
+  "02": {
+   "zh": "电阻与电容",
+   "en": "R and C"
+  },
+  "03": {
+   "zh": "一个例子",
+   "en": "One example"
+  },
+  "04": {
+   "zh": "预算",
+   "en": "The budget"
+  },
+  "05": {
+   "zh": "小结",
+   "en": "Summary"
+  }
+ },
+ "cues": [
+  {
+   "id": "k01",
+   "scene": "title",
+   "chapter": "01",
+   "layout": "title",
+   "title": {
+    "zh": "开场",
+    "en": "Opening"
+   },
+   "lines": [
+    {
+     "zh": "这一讲：估算一根导线末端的转换时间，再和限值比较。",
+     "en": "This lesson: estimate the transition time at the end of a wire, then compare it with a limit.",
+     "hold": 3
+    },
+    {
+     "zh": "两根线可以送到同样的 0 和 1，但接收端还要问：边沿够不够快？",
+     "en": "Two wires may deliver the same zeros and ones, but the receiver also asks: is the edge fast enough?",
+     "hold": 3
+    }
+   ]
+  },
+  {
+   "id": "k02",
+   "scene": "edge",
+   "chapter": "01",
+   "layout": "wave",
+   "title": {
+    "zh": "什么是转换时间",
+    "en": "What transition time is"
+   },
+   "lines": [
+    {
+     "zh": "输入是一个陡峭的跳变；导线末端的电压却要慢慢爬上去。",
+     "en": "The input is a sharp step; the voltage at the end of the wire climbs slowly.",
+     "hold": 3
+    },
+    {
+     "zh": "从 10% 爬到 90% 所用的时间，叫转换时间，也叫 slew。",
+     "en": "The time to rise from 10% to 90% is the transition time, also called slew.",
+     "hold": 3
+    },
+    {
+     "zh": "它不是延迟：延迟问的是信号什么时候过半。",
+     "en": "It is not delay: delay asks when the signal passes half way.",
+     "hold": 3
+    }
+   ]
+  },
+  {
+   "id": "k03",
+   "scene": "rc",
+   "chapter": "02",
+   "layout": "board",
+   "title": {
+    "zh": "长度、电阻、电容",
+    "en": "Length, resistance, capacitance"
+   },
+   "lines": [
+    {
+     "zh": "先量长度：横向距离加纵向距离，叫曼哈顿长度。",
+     "en": "First the length: horizontal plus vertical distance, the Manhattan length.",
+     "hold": 3
+    },
+    {
+     "zh": "电阻 R 等于每单位电阻乘长度；导线电容也等于每单位电容乘长度。",
+     "en": "Resistance R is resistance per unit times length; wire capacitance is capacitance per unit times length.",
+     "hold": 3
+    },
+    {
+     "zh": "末端还接着一个负载电容，总电容是两者相加。",
+     "en": "The far end also drives a load capacitance; the total capacitance is the sum.",
+     "hold": 3
+    }
+   ]
+  },
+  {
+   "id": "k04",
+   "scene": "formula",
+   "chapter": "02",
+   "layout": "wave",
+   "title": {
+    "zh": "公式",
+    "en": "The formula"
+   },
+   "lines": [
+    {
+     "zh": "估算值等于 2.2 乘 R 乘总电容。",
+     "en": "The estimate is 2.2 times R times the total capacitance.",
+     "hold": 3
+    },
+    {
+     "zh": "2.2 约等于 ln 9：理想单极点电路从 10% 到 90% 恰好是 ln 9 倍的 RC。",
+     "en": "2.2 is about ln 9: an ideal single-pole circuit takes exactly ln 9 times RC from 10% to 90%.",
+     "hold": 3
+    },
+    {
+     "zh": "这是课堂上的简化模型，单位是教学单位，不是校准过的皮秒。",
+     "en": "This is a classroom simplification, in teaching units, not calibrated picoseconds.",
+     "hold": 3
+    }
+   ]
+  },
+  {
+   "id": "k05",
+   "scene": "worked",
+   "chapter": "03",
+   "layout": "board",
+   "title": {
+    "zh": "算一遍 e0",
+    "en": "Working e0"
+   },
+   "lines": [
+    {
+     "zh": "老师的例子：D 在 (1, 4)，S0 在 (5, 4)，长度是 4。",
+     "en": "The teacher's example: D at (1, 4), S0 at (5, 4); the length is 4.",
+     "hold": 3
+    },
+    {
+     "zh": "R 等于 4，导线电容等于 4，再加负载 1，总电容是 5。",
+     "en": "R is 4, wire capacitance is 4, plus a load of 1, so the total is 5.",
+     "hold": 3
+    },
+    {
+     "zh": "2.2 乘 4 乘 5，等于 44。",
+     "en": "2.2 times 4 times 5 is 44.",
+     "hold": 3
+    }
+   ]
+  },
+  {
+   "id": "k06",
+   "scene": "teacher",
+   "chapter": "03",
+   "layout": "split",
+   "title": {
+    "zh": "三段线都超限",
+    "en": "All three wires fail"
+   },
+   "lines": [
+    {
+     "zh": "限值是 8。e0 是 44，e1 是 99，e2 是 95.04。",
+     "en": "The limit is 8. e0 is 44, e1 is 99, e2 is 95.04.",
+     "hold": 3
+    },
+    {
+     "zh": "余量等于限值减估算值：负三十六、负九十一、负八十七点零四。",
+     "en": "The margin is the limit minus the estimate: minus 36, minus 91, minus 87.04.",
+     "hold": 3,
+     "speak_zh": "余量等于限值减估算值：负三十六、负九十一、负八十七点零四。",
+     "speak_en": "The margin is the limit minus the estimate: minus thirty-six, minus ninety-one, minus eighty-seven point zero four."
+    },
+    {
+     "zh": "三段全部超限。不能假装原样的例子会通过。",
+     "en": "All three fail. We do not pretend the unchanged example passes.",
+     "hold": 3
+    }
+   ]
+  },
+  {
+   "id": "k07",
+   "scene": "levers",
+   "chapter": "04",
+   "layout": "split",
+   "title": {
+    "zh": "改信号，还是改要求",
+    "en": "Change the signal, or the requirement"
+   },
+   "lines": [
+    {
+     "zh": "要让边沿变快，可以缩短导线，或者减轻负载：这改变的是信号。",
+     "en": "To make the edge faster, shorten the wire or lighten the load: that changes the signal.",
+     "hold": 3
+    },
+    {
+     "zh": "把限值调高也能让结论变成通过，但信号一点没变，改的只是要求。",
+     "en": "Raising the limit also turns the verdict into a pass, but the signal is unchanged; only the requirement moved.",
+     "hold": 3
+    },
+    {
+     "zh": "长度翻倍时，电阻和电容都变：估算值不是简单的两倍。",
+     "en": "When the length doubles, both R and C change: the estimate is not simply doubled.",
+     "hold": 3
+    }
+   ]
+  },
+  {
+   "id": "k08",
+   "scene": "pseudo",
+   "chapter": "04",
+   "layout": "split",
+   "title": {
+    "zh": "伪代码与边界",
+    "en": "Pseudocode and the boundary"
+   },
+   "lines": [
+    {
+     "zh": "每条边：量长度，算 R 和 C，加负载，估算，和限值比较，给出余量。",
+     "en": "For each edge: measure, compute R and C, add the load, estimate, compare, report the margin.",
+     "hold": 3
+    },
+    {
+     "zh": "当负载为 1、限值为 8 时，长度大约到 1.47 为止才能通过。",
+     "en": "With a load of 1 and a limit of 8, a wire passes only up to a length of about 1.47.",
+     "hold": 3
+    },
+    {
+     "zh": "恰好相等算通过；老师的代码还允许 10 的负 9 次方的误差。",
+     "en": "Exactly equal counts as a pass; the teacher's code also allows an error of ten to the minus nine.",
+     "hold": 3
+    }
+   ]
+  },
+  {
+   "id": "k09",
+   "scene": "takeaway",
+   "chapter": "05",
+   "layout": "summary",
+   "title": {
+    "zh": "小结",
+    "en": "Summary"
+   },
+   "lines": [
+    {
+     "zh": "先分清三样东西：估算值、限值、余量。",
+     "en": "Keep three things apart: the estimate, the limit and the margin.",
+     "hold": 3
+    },
+    {
+     "zh": "这个估算只适合单极点、集总的导线；真实电路要用更细的模型。",
+     "en": "The estimate suits a single-pole, lumped wire; real circuits need finer models.",
+     "hold": 3
+    },
+    {
+     "zh": "接下来到实验台，拖动 sink，改负载，看转换时间怎样变化。",
+     "en": "Next, in the lab, drag a sink, change a load, and watch the transition time change.",
+     "hold": 3
+    }
+   ]
+  }
+ ]
+}

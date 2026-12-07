@@ -1,0 +1,34 @@
+// Generate exercises/python/fixtures/cases.json from the lesson fixtures, with expected values from domain.js.
+import {readFileSync, writeFileSync} from 'node:fs';
+import {analyse, manhattan, wireRC, estimateSlew, slewOk} from '../site/js/domain.js';
+const raw = JSON.parse(readFileSync(new URL('../fixtures/buf-fixtures.json', import.meta.url)));
+const pick = ['teacher', 'unit', 'double', 'equal', 'loads', 'lenload', 'diagnose', 'transfer'];
+const strip = n => ({params: {...n.params}, nodes: n.nodes.map(({id, x, y}) => ({id, x, y})), edges: n.edges.map(({id, a, b, cload}) => ({id, a, b, cload}))});
+const nets = Object.fromEntries(pick.map(id => [id, strip(raw.nets[id])]));
+nets.badLoad = {...strip(raw.nets.unit), edges: [{id: 'w', a: 'D', b: 'S', cload: -1}]};
+nets.dangling = {...strip(raw.nets.unit), edges: [{id: 'w', a: 'D', b: 'Z', cload: 1}]};
+nets.badK = {...strip(raw.nets.unit), params: {...raw.nets.unit.params, k: 0}};
+const row = r => ({id: r.id, L: r.L, R: r.R, C_wire: r.Cw, C_total: r.Ct, slew: r.slew, margin: r.margin, pass: r.pass});
+const cases = [];
+const add = (name, fn, expect, extra) => cases.push({name, fn, expect, ...extra});
+add('manhattan · D to S1 of the teacher net', 'manhattan', manhattan({x: 5, y: 4}, {x: 9, y: 2}), {args: [{x: 5, y: 4}, {x: 9, y: 2}]});
+add('manhattan · negative direction', 'manhattan', manhattan({x: 3, y: 1}, {x: 1, y: 2.5}), {args: [{x: 3, y: 1}, {x: 1, y: 2.5}]});
+const rc = wireRC(5, 0.2, 2); add('wire_rc · L 5, r 0.2, c 2', 'wire_rc', [rc.R, rc.C], {args: [5, 0.2, 2]});
+const rc0 = wireRC(0, 1, 1); add('wire_rc · zero length', 'wire_rc', [rc0.R, rc0.C], {args: [0, 1, 1]});
+add('estimate_slew · e0 (R 4, C_total 5)', 'estimate_slew', estimateSlew(4, 5, 2.2), {args: [4, 5]});
+add('estimate_slew · explicit k', 'estimate_slew', estimateSlew(2, 3, Math.log(9)), {args: [2, 3, Math.log(9)]});
+add('slew_ok · well under', 'slew_ok', slewOk(4.4, 8), {args: [4.4, 8]});
+add('slew_ok · exactly equal passes', 'slew_ok', slewOk(13.2, 13.2), {args: [13.2, 13.2]});
+add('slew_ok · rounding noise passes', 'slew_ok', slewOk(2.2 * 2 * 3, 13.2), {args: [2.2 * 2 * 3, 13.2]});
+add('slew_ok · 1e-6 over fails', 'slew_ok', slewOk(13.2 + 1e-6, 13.2), {args: [13.2 + 1e-6, 13.2]});
+for (const id of pick) add(`analyse · ${id}`, 'analyse', analyse(raw.nets[id]).rows.map(row), {net: id});
+for (const id of ['badLoad', 'dangling', 'badK']) add(`analyse rejects ${id}`, 'analyse', null, {net: id, raises: true});
+// hand goldens: these must agree with the model, or generation fails
+const must = (c, f) => { if (!f(cases.find(x => x.name === c).expect)) throw new Error(`golden ${c}`); };
+must('analyse · teacher', e => e.map(r => r.slew).join() === [44, 99, 95.04].map(v => +v.toFixed(10)).join() || e.every((r, i) => Math.abs(r.slew - [44, 99, 95.04][i]) < 1e-9));
+must('analyse · teacher', e => e.every(r => r.pass === false));
+must('analyse · unit', e => Math.abs(e[0].slew - 4.4) < 1e-12 && e[0].pass);
+must('analyse · transfer', e => Math.abs(e[0].slew - 30.8) < 1e-9 && !e[0].pass);
+must('slew_ok · rounding noise passes', v => v === true);
+writeFileSync(new URL('../exercises/python/fixtures/cases.json', import.meta.url), JSON.stringify({nets, cases}, null, 1) + '\n');
+console.log(`${cases.length} cases`);

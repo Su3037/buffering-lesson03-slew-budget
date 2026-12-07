@@ -1,0 +1,172 @@
+{
+ "id": "lab",
+ "kind": "voice",
+ "title": {
+  "zh": "实验演示 · 转换时间实验台",
+  "en": "Lab walkthrough · The slew lab"
+ },
+ "chapters": {
+  "01": {
+   "zh": "实验台",
+   "en": "The lab"
+  },
+  "02": {
+   "zh": "改信号",
+   "en": "Changing the signal"
+  },
+  "03": {
+   "zh": "改要求",
+   "en": "Changing the requirement"
+  },
+  "04": {
+   "zh": "挑战",
+   "en": "Challenges"
+  }
+ },
+ "cues": [
+  {
+   "id": "w01",
+   "chapter": "01",
+   "title": {
+    "zh": "打开实验台",
+    "en": "Open the lab"
+   },
+   "lines": [
+    {
+     "zh": "这是实验台。左边是老师的小网络，右边是每条边的长度、电阻、电容、估算值和余量。",
+     "en": "This is the lab. On the left, the teacher's small net; on the right, every edge's length, resistance, capacitance, estimate and margin.",
+     "hold": 3
+    }
+   ],
+   "scene": "walk"
+  },
+  {
+   "id": "w02",
+   "chapter": "01",
+   "title": {
+    "zh": "选一条边",
+    "en": "Select an edge"
+   },
+   "lines": [
+    {
+     "zh": "点一条边，它会高亮，下面画出它的波形、10% 和 90% 两条阈值，以及限值。",
+     "en": "Click an edge: it lights up, and below it the waveform, the 10% and 90% thresholds and the limit are drawn.",
+     "hold": 3
+    }
+   ],
+   "scene": "walk"
+  },
+  {
+   "id": "w03",
+   "chapter": "01",
+   "title": {
+    "zh": "逐步计算",
+    "en": "Step through"
+   },
+   "lines": [
+    {
+     "zh": "按“单步计算”，伪代码一行一行走：量长度，算 R 和 C，加负载，估算，比较。",
+     "en": "Press Step and the pseudocode advances: measure, compute R and C, add the load, estimate, compare.",
+     "hold": 4
+    }
+   ],
+   "scene": "walk"
+  },
+  {
+   "id": "w04",
+   "chapter": "02",
+   "title": {
+    "zh": "拖动 sink",
+    "en": "Drag a sink"
+   },
+   "lines": [
+    {
+     "zh": "把 S1 拖近 S0：e1 变短，电阻和电容一起变小，它的估算值马上下降。",
+     "en": "Drag S1 towards S0: e1 gets shorter, R and C both drop, and its estimate falls at once.",
+     "hold": 4
+    }
+   ],
+   "scene": "walk"
+  },
+  {
+   "id": "w05",
+   "chapter": "02",
+   "title": {
+    "zh": "改负载",
+    "en": "Change a load"
+   },
+   "lines": [
+    {
+     "zh": "改 e1 的负载：导线没变，负载变大，总电容和转换时间都变大，说明里写得清清楚楚。",
+     "en": "Change e1's load: the wire is the same, the load is larger, so the total capacitance and the transition time grow, and the note says so.",
+     "hold": 4
+    }
+   ],
+   "scene": "walk"
+  },
+  {
+   "id": "w06",
+   "chapter": "03",
+   "title": {
+    "zh": "改要求",
+    "en": "Change the requirement"
+   },
+   "lines": [
+    {
+     "zh": "切到“更改要求”模式再调高限值：结论可能变成通过，但估算值一点没变。",
+     "en": "Switch to Change-the-requirement mode and raise the limit: the verdict may turn to pass, but the estimate does not move.",
+     "hold": 4
+    }
+   ],
+   "scene": "walk"
+  },
+  {
+   "id": "w07",
+   "chapter": "03",
+   "title": {
+    "zh": "比较前后",
+    "en": "Before and after"
+   },
+   "lines": [
+    {
+     "zh": "记下当前状态，再改一次，表格会并排给出前后两组数字；也可以撤销。",
+     "en": "Remember the current state, change something, and the table shows before and after side by side; you can also undo.",
+     "hold": 3.5
+    }
+   ],
+   "scene": "walk"
+  },
+  {
+   "id": "w08",
+   "chapter": "04",
+   "title": {
+    "zh": "修一段线",
+    "en": "Repair a wire"
+   },
+   "lines": [
+    {
+     "zh": "挑战里的修复题会锁定负载和限值，只让你在允许的区域里移动 S，任何满足条件的位置都算对。",
+     "en": "The repair challenge locks the load and the limit and lets you move S only inside an allowed region; every position that meets the limit counts.",
+     "hold": 4
+    }
+   ],
+   "scene": "walk"
+  },
+  {
+   "id": "w09",
+   "chapter": "04",
+   "title": {
+    "zh": "在线 Python",
+    "en": "Online Python"
+   },
+   "lines": [
+    {
+     "zh": "最后是在线 Python：你写的函数算出的估算值，会画成下面的小波形，并和参考值比较。",
+     "en": "Finally, online Python: the estimates your functions return are drawn as a small waveform and compared with the reference.",
+     "hold": 4
+    }
+   ],
+   "scene": "walk"
+  }
+ ]
+}

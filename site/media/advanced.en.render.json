@@ -1,0 +1,114 @@
+{
+ "output": "site/media/advanced.en.mp4",
+ "lang": "en",
+ "start": 0,
+ "end": 170.344,
+ "fps": 30,
+ "frames": 5110,
+ "width": 1920,
+ "height": 1080,
+ "crf": 20,
+ "codec": "h264",
+ "pixFmt": "yuv420p",
+ "durationProbe": 170.344,
+ "film": "advanced",
+ "clockId": "advanced.en",
+ "clockKind": "reading",
+ "clockDuration": 170.344,
+ "clockSha256": "ce3f7ed935674f485e9747300a78092f471be73e8f5a59f162db03f41dd10448",
+ "audio": {
+  "film": "advanced",
+  "lang": "en",
+  "duration": 170.344,
+  "audio": "score",
+  "wavSha256": "3003b749f0f55857d59a0785a4a7fb05b33e7bc7d8eac9ef9cb270430ca88afc"
+ },
+ "timeOfFrame": "start + frameIndex / fps",
+ "cueFrames": [
+  {
+   "id": "a01",
+   "firstFrame": 0,
+   "lastFrame": 245
+  },
+  {
+   "id": "a02",
+   "firstFrame": 246,
+   "lastFrame": 782
+  },
+  {
+   "id": "a03",
+   "firstFrame": 783,
+   "lastFrame": 1384
+  },
+  {
+   "id": "a04",
+   "firstFrame": 1385,
+   "lastFrame": 1693
+  },
+  {
+   "id": "a05",
+   "firstFrame": 1694,
+   "lastFrame": 2276
+  },
+  {
+   "id": "a06",
+   "firstFrame": 2277,
+   "lastFrame": 2828
+  },
+  {
+   "id": "a07",
+   "firstFrame": 2829,
+   "lastFrame": 3371
+  },
+  {
+   "id": "a08",
+   "firstFrame": 3372,
+   "lastFrame": 3963
+  },
+  {
+   "id": "a09",
+   "firstFrame": 3964,
+   "lastFrame": 4589
+  },
+  {
+   "id": "a10",
+   "firstFrame": 4590,
+   "lastFrame": 5109
+  }
+ ],
+ "sources": {
+  "site/css/film.css": "c60d8e18eec16fa9aef248607537e89d14c315c67116883a5f5664b031c0c19c",
+  "site/css/fonts.css": "4f54c21456413d07b1e91ab4218985dc58c6b8c838ea3003bbbbc77c444344a3",
+  "site/data/films/advanced.clock.en.json": "ce3f7ed935674f485e9747300a78092f471be73e8f5a59f162db03f41dd10448",
+  "site/data/films/advanced.json": "d4ae9772f401dd2ea14b4493563a2f6813d57cd95e33385920b312d945e84a9d",
+  "site/data/fixtures.json": "af416f87f834a20da3d7330d8b9f2d7f3efa012e4bca7039b538fa65a685657e",
+  "site/fonts/JetBrainsMono-Bold.woff2": "1b98d5dcef796bfb391c78b4afe82b1780d85e0e5b3e0e91a5b5f444dec6e725",
+  "site/fonts/JetBrainsMono-Regular.woff2": "c61ae78efd5344f2e7adcf686d7a7640cc595e6320e94a77d12d0f6eee649af1",
+  "site/fonts/Newsreader-Italic.woff2": "67a84221c778de1498d6f3a6b0571980eb4dc29ba2d2a4d9081d407d2dc52b54",
+  "site/fonts/Newsreader-Medium.woff2": "cb3e9eb516fb93bb07a3ba8a27dc5c179183f56b09db8fd23c994c37096e4fea",
+  "site/fonts/Newsreader-Regular.woff2": "f98f7cfa2d428a88201d6bbee007a68c2ee42e982bf89c3ede8533c6789a862c",
+  "site/fonts/NotoSans-Italic.woff2": "7718a95404b53ff28ace26ef0a47c22bf57f91a6bbb640720697debbeae97bb0",
+  "site/fonts/NotoSans-Regular.woff2": "f656792283472fa40c8bdb41eecc54bffb4f3cac8dc02fb09cb5cd1c2a791430",
+  "site/fonts/NotoSans-SemiBold.woff2": "4678e9eb1dc9b738714c6ee2e1dc64233d3ba7c06c468ad6a805e1041cde9028",
+  "site/fonts/NotoSansSC-Bold.woff2": "286f19010a867be63470c4782d557a84878d4803d82d74ed09d1e5dd2e1c348d",
+  "site/fonts/NotoSansSC-Regular.woff2": "7ddd62eba6b967caa4b54859bd73f5ff59212abf065fd9cc581d71c41e317a6b",
+  "site/fonts/NotoSerifSC-Regular.woff2": "2a34059ae7562d79d37305c873026d16bdf13c5f6fa8713d41503662cb9ae783",
+  "site/fonts/NotoSerifSC-SemiBold.woff2": "2cd07fd01d069dae065badb7c7edb525258b8014624db7d14825155b8c349b82",
+  "site/js/board.js": "6057b07d867bc73d1af1cce008548871ae1ae71bd8a42885a4d148295a737891",
+  "site/js/domain.js": "05521cf9f7dca53851286374c9ffab6200f1310d422a90ac85e9193020e19408",
+  "site/js/scene.js": "57ebed5854e987e59b60e937e126516b90c398afbbdf79d54bf4ca8b6e8d0be4",
+  "site/js/timeline.js": "a65a004b898cadc088ee3580a48867ee9cb7e62b4cee9612f5fb83675ebc6155",
+  "site/render.html": "6387651f9619c27d693114e973ba4c124380fb637a3833d422ba13135e9ac3c3"
+ },
+ "environment": {
+  "node": "v22.23.5",
+  "playwright": "1.63.0",
+  "chromium": "158.0.8127.88",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "platform": "linux-x64"
+ },
+ "mp4Sha256": "67ffa9515d518a15fd69882d541c3aef55e12963a7ac87aee7073ffa1d0b53a2",
+ "bytes": 12032975,
+ "wallSeconds": 196,
+ "pageErrors": []
+}

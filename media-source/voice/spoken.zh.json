@@ -1,0 +1,212 @@
+{
+ "concise-k01-1-zh": {
+  "text": "这一讲：估算一根导线末端的转换时间，再和限值比较。",
+  "sha256": "20d27459890df1ac82aa2b8222555faf3d83bda9f1a7f450b6fed3aeafc5964a",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k01-2-zh": {
+  "text": "两根线可以送到同样的 0 和 1，但接收端还要问：边沿够不够快？",
+  "sha256": "db10b58ed137cc56bf936042f0039148a0f68e9b89fcc03dcee726f82a564997",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k02-1-zh": {
+  "text": "输入是一个陡峭的跳变；导线末端的电压却要慢慢爬上去。",
+  "sha256": "6bc8ed5be980c39555701276ff98f8cc0e35e90babe61694f3fc80ee841055f2",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k02-2-zh": {
+  "text": "从 10% 爬到 90% 所用的时间，叫转换时间，也叫 slew。",
+  "sha256": "db489a7044fc5b2672f3509ef2ecd9685a52c14542d42f485ec0c71231ffc8e9",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k02-3-zh": {
+  "text": "它不是延迟：延迟问的是信号什么时候过半。",
+  "sha256": "57172f50ce1637d8b2e315dab9df01e565933acd8e3a5657734f7699940a1dec",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k03-1-zh": {
+  "text": "先量长度：横向距离加纵向距离，叫曼哈顿长度。",
+  "sha256": "dfcbab759d783c1e68cc213098ad4fafb04afe1bdf158e367feff39ff230293e",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k03-2-zh": {
+  "text": "电阻 R 等于每单位电阻乘长度；导线电容也等于每单位电容乘长度。",
+  "sha256": "cac096b4f08bd153c7b6ba23f45360f54e1d1730cc1961467a5fbe9af8175fe2",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k03-3-zh": {
+  "text": "末端还接着一个负载电容，总电容是两者相加。",
+  "sha256": "205ab1362c32c58ad1f137d379fdbca83dfe677f3fc61029d89ab3bd1ff5a19b",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k04-1-zh": {
+  "text": "估算值等于 2.2 乘 R 乘总电容。",
+  "sha256": "782befae8bce01e746f7de326dd24df24ff21def50a310614206af335008a7da",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k04-2-zh": {
+  "text": "2.2 约等于 ln 9：理想单极点电路从 10% 到 90% 恰好是 ln 9 倍的 RC。",
+  "sha256": "accb7952a175c6079c7182b2ea2b39d08f3e408d3dd19849ab82374e134519ef",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k04-3-zh": {
+  "text": "这是课堂上的简化模型，单位是教学单位，不是校准过的皮秒。",
+  "sha256": "3d7250f41634f28467897b70836b38343d31f8f1f11a42af7494f83c22ce4a18",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k05-1-zh": {
+  "text": "老师的例子：D 在 (1, 4)，S0 在 (5, 4)，长度是 4。",
+  "sha256": "3f7b3e66d2746aca77b289f005145c1e6022cc8c9da157273907b2995b46902e",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k05-2-zh": {
+  "text": "R 等于 4，导线电容等于 4，再加负载 1，总电容是 5。",
+  "sha256": "ee96e5652d462f8e4cce2b80aa46dcda46b0649abc775d276f648da272556f12",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k05-3-zh": {
+  "text": "2.2 乘 4 乘 5，等于 44。",
+  "sha256": "b6d19f96d389a9621500e090ef9582ea927f96e2ab8d155da0046d70a292ca98",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k06-1-zh": {
+  "text": "限值是 8。e0 是 44，e1 是 99，e2 是 95.04。",
+  "sha256": "f2147774b3ad49808af92b9a0d2330193ebd49ee96dcd969937aba42f3740834",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k06-2-zh": {
+  "text": "余量等于限值减估算值：负三十六、负九十一、负八十七点零四。",
+  "sha256": "7c945ad46f8781ec1f35a76ceeba09574ef1f252ddf7113e87c19d780ad47928",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k06-3-zh": {
+  "text": "三段全部超限。不能假装原样的例子会通过。",
+  "sha256": "a0b3bd70ddb44118fe5eed39efdd56610a8f9389e4c69ba41f9832ebc074aae6",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k07-1-zh": {
+  "text": "要让边沿变快，可以缩短导线，或者减轻负载：这改变的是信号。",
+  "sha256": "e77247e860c8642adf4ebc5434c1093284206d4606b91282d872a2b2604b7844",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k07-2-zh": {
+  "text": "把限值调高也能让结论变成通过，但信号一点没变，改的只是要求。",
+  "sha256": "a82cd2567b4972d9f02ab9f74579673b1931ec32ebd362d736b5f1415f5c47cc",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k07-3-zh": {
+  "text": "长度翻倍时，电阻和电容都变：估算值不是简单的两倍。",
+  "sha256": "e398dc4705c368f44fc87b081c3bddfc6f95ab252cf38e5917708681ca657040",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k08-1-zh": {
+  "text": "每条边：量长度，算 R 和 C，加负载，估算，和限值比较，给出余量。",
+  "sha256": "fb5056f42f89b579f8613066877bd5536f5cd32c0dbe5bce8ed3ee8a3d5c3fda",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k08-2-zh": {
+  "text": "当负载为 1、限值为 8 时，长度大约到 1.47 为止才能通过。",
+  "sha256": "1c155ffaa886e6ececcaebece302bee369b892db928caf103707e8f7b5c45328",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k08-3-zh": {
+  "text": "恰好相等算通过；老师的代码还允许 10 的负 9 次方的误差。",
+  "sha256": "4077f2accdf4b7ce4174c8a6ef50dd7ba02b6f0fec489406b2753ee5915f26a9",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k09-1-zh": {
+  "text": "先分清三样东西：估算值、限值、余量。",
+  "sha256": "d8ed9b6b8be6bbc8eea51226fcbb2d418fcdcb26e2fbd85d3c54cd02533e92ab",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k09-2-zh": {
+  "text": "这个估算只适合单极点、集总的导线；真实电路要用更细的模型。",
+  "sha256": "898bccdd8d6e3a1f64363087b1a28d04f76146e90f59af86ae5f3e6ac44e265d",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "concise-k09-3-zh": {
+  "text": "接下来到实验台，拖动 sink，改负载，看转换时间怎样变化。",
+  "sha256": "13c12fee19f68ac6079ae8d15a300493511e896add9807d5b863c00424b1c77f",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "lab-w01-1-zh": {
+  "text": "这是实验台。左边是老师的小网络，右边是每条边的长度、电阻、电容、估算值和余量。",
+  "sha256": "594a70516b0b38fd7cb996680a966c5a9022407c12a7e8992849d36e5bce4cf3",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "lab-w02-1-zh": {
+  "text": "点一条边，它会高亮，下面画出它的波形、10% 和 90% 两条阈值，以及限值。",
+  "sha256": "d4b9e19f4975536d6125275a0d3438d19fbcfce2cd9ccd112370c747d872053d",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "lab-w03-1-zh": {
+  "text": "按“单步计算”，伪代码一行一行走：量长度，算 R 和 C，加负载，估算，比较。",
+  "sha256": "2b214a97fc972fe04a055a87b8c08d1b260a2ff1dddd5c47e199bce8c8acbb59",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "lab-w04-1-zh": {
+  "text": "把 S1 拖近 S0：e1 变短，电阻和电容一起变小，它的估算值马上下降。",
+  "sha256": "ed040728c898fda127de40727ec4160eee013fc214f89b38cc70ce850f48f082",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "lab-w05-1-zh": {
+  "text": "改 e1 的负载：导线没变，负载变大，总电容和转换时间都变大，说明里写得清清楚楚。",
+  "sha256": "f78dc11a586224162f503d18a11a7fc22a85d128c70880d643a2d38ba80e9e6e",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "lab-w06-1-zh": {
+  "text": "切到“更改要求”模式再调高限值：结论可能变成通过，但估算值一点没变。",
+  "sha256": "dc8356135f106b6c18500b3d7260d53a623fc545c70b7b24cb193ad0c1060299",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "lab-w07-1-zh": {
+  "text": "记下当前状态，再改一次，表格会并排给出前后两组数字；也可以撤销。",
+  "sha256": "1c65655205ff9a9c52504b211605be6816b0f11e24314bf5c018617a7c9c6188",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "lab-w08-1-zh": {
+  "text": "挑战里的修复题会锁定负载和限值，只让你在允许的区域里移动 S，任何满足条件的位置都算对。",
+  "sha256": "f42e322d55cde8f2d7643c2f5f73ea5ed073d70b3f07dd42126e7535c669b406",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ },
+ "lab-w09-1-zh": {
+  "text": "最后是在线 Python：你写的函数算出的估算值，会画成下面的小波形，并和参考值比较。",
+  "sha256": "64c368c26549aedfac7d5a1ceb225502196084d114a5025a8082ebe834977947",
+  "seed": 7,
+  "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
+ }
+}

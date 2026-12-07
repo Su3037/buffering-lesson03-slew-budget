@@ -1,0 +1,212 @@
+{
+ "concise-k01-1-en": {
+  "text": "This lesson: estimate the transition time at the end of a wire, then compare it with a limit.",
+  "sha256": "37cd5720e3fc335adb4a1fce1575c638b4fc465cde10ced0f1b9937309115115",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k01-2-en": {
+  "text": "Two wires may deliver the same zeros and ones, but the receiver also asks: is the edge fast enough?",
+  "sha256": "f0a275b3e8eb1cebd95d7337a11b9ba49ba400822faedf5ee1834c2919202a20",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k02-1-en": {
+  "text": "The input is a sharp step; the voltage at the end of the wire climbs slowly.",
+  "sha256": "bd4c950af37f30dc44cb27c606dcbd351b4a4c1169ba1ed25d8d4a871bc908ec",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k02-2-en": {
+  "text": "The time to rise from 10% to 90% is the transition time, also called slew.",
+  "sha256": "38ae34a3221e435f9a3c50e68ffca946b41fdb15f0e0d25f2a54016c269a76dc",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k02-3-en": {
+  "text": "It is not delay: delay asks when the signal passes half way.",
+  "sha256": "9dc8807fb01439c9d114658f234c12440f2debb8ccbc335bfcbee46df4163316",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k03-1-en": {
+  "text": "First the length: horizontal plus vertical distance, the Manhattan length.",
+  "sha256": "930f003ac8d50d6816992b91d4cd0a642f409afacb60b499a56bb34cf6253ddc",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k03-2-en": {
+  "text": "Resistance R is resistance per unit times length; wire capacitance is capacitance per unit times length.",
+  "sha256": "1c8e97cee5f331cf13f8825c9bea9dac3cbe2f507c3c094af2677e1429f3c5c7",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k03-3-en": {
+  "text": "The far end also drives a load capacitance; the total capacitance is the sum.",
+  "sha256": "24a7eccd43e83753f54b633867fd244fe8d1b349291477cb31f2279090175d16",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k04-1-en": {
+  "text": "The estimate is 2.2 times R times the total capacitance.",
+  "sha256": "c125bcd5df093eb47604c8282ba4237bb3ee89eed574d39a05a742eb53857e77",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k04-2-en": {
+  "text": "2.2 is about ln 9: an ideal single-pole circuit takes exactly ln 9 times RC from 10% to 90%.",
+  "sha256": "b80617b62d6af9ba982199af74942e90694c7477493de894c239f164cf08bc1e",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k04-3-en": {
+  "text": "This is a classroom simplification, in teaching units, not calibrated picoseconds.",
+  "sha256": "2d77925e83d42621343fd47214487857371814fd571c8c3e391084dfa3e6ecf3",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k05-1-en": {
+  "text": "The teacher's example: D at (1, 4), S0 at (5, 4); the length is 4.",
+  "sha256": "2d10c85572e98d75699feef7a8c5346757b680ce4c66bdb133db55323d8defde",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k05-2-en": {
+  "text": "R is 4, wire capacitance is 4, plus a load of 1, so the total is 5.",
+  "sha256": "bf034a42eba192a82b0c01d2d3d33ee4bff637fe1e6983e31eef768279938628",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k05-3-en": {
+  "text": "2.2 times 4 times 5 is 44.",
+  "sha256": "ad7e3812b3716ae379d9763ec80deff78d15a5ede0ad4d556ae2343ec464186d",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k06-1-en": {
+  "text": "The limit is 8. e0 is 44, e1 is 99, e2 is 95.04.",
+  "sha256": "768a8904dfa8edeaffd61c6eb5f5348a400ac2353f3e2d1ee0672248cd0faf03",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k06-2-en": {
+  "text": "The margin is the limit minus the estimate: minus thirty-six, minus ninety-one, minus eighty-seven point zero four.",
+  "sha256": "fd3f9e2b43f438b12bc1acc2b7014cec488a8633e2fb8d6b500f68dbdad84b3e",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k06-3-en": {
+  "text": "All three fail. We do not pretend the unchanged example passes.",
+  "sha256": "7bd2834ee1864811f0c54132ae76c1e8684076b4e6d97c8ce1d34b7e1bf84abc",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k07-1-en": {
+  "text": "To make the edge faster, shorten the wire or lighten the load: that changes the signal.",
+  "sha256": "ea4ebd9c8867479e9206527e869f3ba156fa6045e6bfe88413f8b7dec6135997",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k07-2-en": {
+  "text": "Raising the limit also turns the verdict into a pass, but the signal is unchanged; only the requirement moved.",
+  "sha256": "3716e105b95d2d3049b20b54a848bbe2744e2e23fe7e02bed8fd10a3e12b4ab4",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k07-3-en": {
+  "text": "When the length doubles, both R and C change: the estimate is not simply doubled.",
+  "sha256": "8c75a2a7f319d474f295338ca988e1a089ba7659965fca057f03b08dcf85822f",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k08-1-en": {
+  "text": "For each edge: measure, compute R and C, add the load, estimate, compare, report the margin.",
+  "sha256": "9068579b3c298ff272f2485544f4c83511d88459f6606599e938784e8066a911",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k08-2-en": {
+  "text": "With a load of 1 and a limit of 8, a wire passes only up to a length of about 1.47.",
+  "sha256": "d7250e1fbf750f562434e02c2fdaf0b5fe25913fc8708b88c9db36d4ea29dec3",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k08-3-en": {
+  "text": "Exactly equal counts as a pass; the teacher's code also allows an error of ten to the minus nine.",
+  "sha256": "5e405d4ff30bf3e82ba150bc9830888fb6379a3c3f6fe39abb5d655d93717ef1",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k09-1-en": {
+  "text": "Keep three things apart: the estimate, the limit and the margin.",
+  "sha256": "88df03c1bcbcd6272ab254896262dd809e33d289d5573821fb63ceed4134d4be",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k09-2-en": {
+  "text": "The estimate suits a single-pole, lumped wire; real circuits need finer models.",
+  "sha256": "d63e618e70d1accb79d7b116615bd4f9d026339d405af0ca461d815990f92558",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "concise-k09-3-en": {
+  "text": "Next, in the lab, drag a sink, change a load, and watch the transition time change.",
+  "sha256": "4363b5308f2a0ab3005d432e44b959a25714337d3c94fc60a82a5ca1f63de47c",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "lab-w01-1-en": {
+  "text": "This is the lab. On the left, the teacher's small net; on the right, every edge's length, resistance, capacitance, estimate and margin.",
+  "sha256": "b1d49783ef93eb21217e609450f9bdbd327069bc0ee3956769cac1f9ee11e066",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "lab-w02-1-en": {
+  "text": "Click an edge: it lights up, and below it the waveform, the 10% and 90% thresholds and the limit are drawn.",
+  "sha256": "5eff5889daf01ff2f04c240b5b3552bcae2167eccf5a6576bbfb6a1039fdc06f",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "lab-w03-1-en": {
+  "text": "Press Step and the pseudocode advances: measure, compute R and C, add the load, estimate, compare.",
+  "sha256": "51c9d26f92e26f1f188964d2c9009c0afbb2d415627217f7b1141a40c4f4aa8a",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "lab-w04-1-en": {
+  "text": "Drag S1 towards S0: e1 gets shorter, R and C both drop, and its estimate falls at once.",
+  "sha256": "b1a9267b6110e7d8ae1b1cccfa055e9f85f04310a52db0dbc51c8b32e831b8a4",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "lab-w05-1-en": {
+  "text": "Change e1's load: the wire is the same, the load is larger, so the total capacitance and the transition time grow, and the note says so.",
+  "sha256": "0dc84bec6618ba41bf0128219d5e43a21dd4744ed0d54bd834907520b3be9a1d",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "lab-w06-1-en": {
+  "text": "Switch to Change-the-requirement mode and raise the limit: the verdict may turn to pass, but the estimate does not move.",
+  "sha256": "0b3aaeed652dde180c0d6e01a0e4cb56dc3eb681bb5166900b2728d852732c22",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "lab-w07-1-en": {
+  "text": "Remember the current state, change something, and the table shows before and after side by side; you can also undo.",
+  "sha256": "dd8d041c46ab797dcb788e2bdc0560700dd7ed4e2a6ac3e06c0bbaa7e4964f2a",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "lab-w08-1-en": {
+  "text": "The repair challenge locks the load and the limit and lets you move S only inside an allowed region; every position that meets the limit counts.",
+  "sha256": "4e038cf506ebe5925a1b466dfb77c27fbaba6104d5794a271ad6f98ae7b21fc0",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ },
+ "lab-w09-1-en": {
+  "text": "Finally, online Python: the estimates your functions return are drawn as a small waveform and compared with the reference.",
+  "sha256": "9f6f365f176a80d605bb2095ce3abee36da58d0f5d08d0d063eef7341009c45c",
+  "seed": 7,
+  "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
+ }
+}

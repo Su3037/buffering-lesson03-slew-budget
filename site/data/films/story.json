@@ -1,0 +1,407 @@
+{
+ "id": "story",
+ "kind": "music",
+ "music": "wenever",
+ "title": {
+  "zh": "科普 · 边沿够快吗",
+  "en": "Popular science · Is the edge fast enough?"
+ },
+ "chapters": {
+  "00": {
+   "zh": "边沿",
+   "en": "The edge"
+  },
+  "01": {
+   "zh": "一 · 量一量",
+   "en": "I · Measure"
+  },
+  "02": {
+   "zh": "二 · 和限值比",
+   "en": "II · Against the limit"
+  },
+  "03": {
+   "zh": "三 · 怎样变快",
+   "en": "III · Making it faster"
+  },
+  "04": {
+   "zh": "四 · 边界",
+   "en": "IV · Edges of the rule"
+  },
+  "05": {
+   "zh": "五 · 在芯片上",
+   "en": "V · On a chip"
+  }
+ },
+ "cues": [
+  {
+   "id": "s01",
+   "scene": "edge_story",
+   "chapter": "00",
+   "layout": "wave",
+   "title": {
+    "zh": "一个边沿",
+    "en": "One edge"
+   },
+   "lines": [
+    {
+     "zh": "信号从 0 跳到 1，看起来只要一瞬间。",
+     "en": "A signal jumps from 0 to 1, seemingly at once.",
+     "hold": 3.5
+    },
+    {
+     "zh": "可到了导线另一头，它要慢慢爬上去。",
+     "en": "At the far end of the wire, it climbs slowly.",
+     "hold": 3.5
+    }
+   ],
+   "at": 0
+  },
+  {
+   "id": "s02",
+   "scene": "wire_story",
+   "chapter": "00",
+   "layout": "board",
+   "title": {
+    "zh": "一根导线",
+    "en": "One wire"
+   },
+   "lines": [
+    {
+     "zh": "因为导线有电阻，也有电容。",
+     "en": "Because a wire has resistance and capacitance.",
+     "hold": 3
+    }
+   ],
+   "at": 10.75
+  },
+  {
+   "id": "s03",
+   "scene": "loads_story",
+   "chapter": "01",
+   "layout": "split",
+   "title": {
+    "zh": "两根线",
+    "en": "Two wires"
+   },
+   "lines": [
+    {
+     "zh": "两根一样长的线，谁的边沿更慢？",
+     "en": "Two wires of equal length: whose edge is slower?",
+     "hold": 3
+    },
+    {
+     "zh": "接的负载更重的那根。",
+     "en": "The one driving the heavier load.",
+     "hold": 3
+    },
+    {
+     "zh": "接收端要的，是够快的边沿。",
+     "en": "The receiver needs an edge that is fast enough.",
+     "hold": 3
+    }
+   ],
+   "at": 17.41
+  },
+  {
+   "id": "s04",
+   "scene": "title_story",
+   "chapter": "01",
+   "layout": "title",
+   "title": {
+    "zh": "转换时间",
+    "en": "Transition time"
+   },
+   "lines": [
+    {
+     "zh": "",
+     "en": "",
+     "hold": 6
+    }
+   ],
+   "at": 32.03
+  },
+  {
+   "id": "s05",
+   "scene": "measure_story",
+   "chapter": "01",
+   "layout": "board",
+   "title": {
+    "zh": "量一量",
+    "en": "Measure"
+   },
+   "lines": [
+    {
+     "zh": "量一量：D 到 S0，长 4。",
+     "en": "Measure: D to S0, length 4.",
+     "hold": 2.5
+    },
+    {
+     "zh": "R = 4，C = 4 + 负载 1。",
+     "en": "R = 4, C = 4 + load 1.",
+     "hold": 2.5
+    }
+   ],
+   "at": 40.6
+  },
+  {
+   "id": "s06",
+   "scene": "formula_story",
+   "chapter": "01",
+   "layout": "board",
+   "title": {
+    "zh": "公式",
+    "en": "The formula"
+   },
+   "lines": [
+    {
+     "zh": "2.2 × 4 × 5 = 44。",
+     "en": "2.2 × 4 × 5 = 44.",
+     "hold": 3
+    }
+   ],
+   "at": 49.06
+  },
+  {
+   "id": "s07",
+   "scene": "threshold_story",
+   "chapter": "02",
+   "layout": "wave",
+   "title": {
+    "zh": "10% 到 90%",
+    "en": "10% to 90%"
+   },
+   "lines": [
+    {
+     "zh": "从 10% 爬到 90%，这段时间叫转换时间。",
+     "en": "Rising from 10% to 90%: that time is the transition time.",
+     "hold": 4
+    },
+    {
+     "zh": "2.2 来自 ln 9。",
+     "en": "The 2.2 comes from ln 9.",
+     "hold": 3
+    },
+    {
+     "zh": "",
+     "en": "",
+     "hold": 0.5
+    }
+   ],
+   "at": 53.3
+  },
+  {
+   "id": "s08",
+   "scene": "budget_story",
+   "chapter": "02",
+   "layout": "wave",
+   "title": {
+    "zh": "限值",
+    "en": "The limit"
+   },
+   "lines": [
+    {
+     "zh": "限值 8：44 远远超出。",
+     "en": "Limit 8: 44 is far over.",
+     "hold": 3
+    }
+   ],
+   "at": 63.15
+  },
+  {
+   "id": "s09",
+   "scene": "teacher_story",
+   "chapter": "02",
+   "layout": "split",
+   "title": {
+    "zh": "老师的三段线",
+    "en": "The teacher's three wires"
+   },
+   "lines": [
+    {
+     "zh": "老师的三段线：44、99、95.04。",
+     "en": "The teacher's three wires: 44, 99, 95.04.",
+     "hold": 2.5
+    },
+    {
+     "zh": "全部超限。",
+     "en": "All over the limit.",
+     "hold": 3
+    },
+    {
+     "zh": "差多少？看 margin。",
+     "en": "By how much? Read the margin.",
+     "hold": 3
+    }
+   ],
+   "at": 68.2
+  },
+  {
+   "id": "s10",
+   "scene": "levers_story",
+   "chapter": "03",
+   "layout": "split",
+   "title": {
+    "zh": "怎样变快",
+    "en": "How to be faster"
+   },
+   "lines": [
+    {
+     "zh": "想变快：线短一点，负载轻一点。",
+     "en": "To be faster: a shorter wire, a lighter load.",
+     "hold": 2.5
+    },
+    {
+     "zh": "放宽限值？那只是改了要求。",
+     "en": "Relax the limit? That only changes the requirement.",
+     "hold": 3
+    },
+    {
+     "zh": "信号一点也没变快。",
+     "en": "The signal is not one bit faster.",
+     "hold": 3.5
+    }
+   ],
+   "at": 80.16
+  },
+  {
+   "id": "s11",
+   "scene": "boundary_story",
+   "chapter": "04",
+   "layout": "split",
+   "title": {
+    "zh": "长度的边界",
+    "en": "The length boundary"
+   },
+   "lines": [
+    {
+     "zh": "长度过了约 1.47，就超出 8。",
+     "en": "Past about 1.47 in length, it exceeds 8.",
+     "hold": 3
+    }
+   ],
+   "at": 97.19
+  },
+  {
+   "id": "s12",
+   "scene": "equal_story",
+   "chapter": "04",
+   "layout": "wave",
+   "title": {
+    "zh": "恰好等于",
+    "en": "Exactly equal"
+   },
+   "lines": [
+    {
+     "zh": "恰好等于限值，算通过。",
+     "en": "Exactly at the limit counts as a pass.",
+     "hold": 3.5
+    },
+    {
+     "zh": "代码里还有 1e-9 的容差。",
+     "en": "The code also allows a 1e-9 tolerance.",
+     "hold": 4.5
+    },
+    {
+     "zh": "判分用原始数字，不用显示的数字。",
+     "en": "Grade the raw number, not the displayed one.",
+     "hold": 3.5
+    }
+   ],
+   "at": 102.5
+  },
+  {
+   "id": "s13",
+   "scene": "delay_story",
+   "chapter": "04",
+   "layout": "wave",
+   "title": {
+    "zh": "不是延迟",
+    "en": "Not a delay"
+   },
+   "lines": [
+    {
+     "zh": "转换时间不是延迟：延迟问的是何时过半。",
+     "en": "Transition time is not delay: delay asks when it passes half way.",
+     "hold": 4
+    },
+    {
+     "zh": "同一根线，两个不同的问题。",
+     "en": "One wire, two different questions.",
+     "hold": 4
+    },
+    {
+     "zh": "",
+     "en": "",
+     "hold": 0.5
+    }
+   ],
+   "at": 119.27
+  },
+  {
+   "id": "s14",
+   "scene": "chip_story",
+   "chapter": "05",
+   "layout": "split",
+   "title": {
+    "zh": "在芯片上",
+    "en": "On a chip"
+   },
+   "lines": [
+    {
+     "zh": "真实芯片上，成千上万根线都要这样检查。",
+     "en": "On a real chip, many thousands of wires are checked this way.",
+     "hold": 2.5
+    },
+    {
+     "zh": "超了，就缩短、减负载，或插缓冲器。",
+     "en": "If over: shorten, lighten the load, or insert a buffer.",
+     "hold": 3.5
+    },
+    {
+     "zh": "插在哪里，是后面几课的事。",
+     "en": "Where to insert is for later lessons.",
+     "hold": 3.5
+    },
+    {
+     "zh": "这个模型很简单：单极点、集总的 RC。",
+     "en": "This model is simple: one pole, lumped RC.",
+     "hold": 3.5
+    },
+    {
+     "zh": "这一课只做一件事：估算，再和限值比较。",
+     "en": "This lesson does one thing: estimate, then compare with the limit.",
+     "hold": 4
+    },
+    {
+     "zh": "边沿够快吗？算一算就知道。",
+     "en": "Is the edge fast enough? Work it out.",
+     "hold": 4
+    }
+   ],
+   "at": 134.16
+  },
+  {
+   "id": "s15",
+   "scene": "end_story",
+   "chapter": "05",
+   "layout": "title",
+   "title": {
+    "zh": "去实验台",
+    "en": "To the lab"
+   },
+   "lines": [
+    {
+     "zh": "去实验台，拖一拖 sink 试试。",
+     "en": "Go to the lab and drag a sink yourself.",
+     "hold": 3.5
+    },
+    {
+     "zh": "音乐：We Never (Remix)（若如初见）· Hi Noise / 秋成",
+     "en": "Music: We Never (Remix) · Hi Noise / Qiucheng",
+     "hold": 4
+    }
+   ],
+   "at": 170.6
+  }
+ ]
+}
