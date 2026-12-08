@@ -1,11 +1,11 @@
 // Slew / transition budget: the one model used by the page, the lab, every film frame and every slide figure.
-// Classroom model (yongfu-li/eda-learning, learn_buffering, module01-03-slew-budget), stated explicitly:
+// Teaching model (yongfu-li/eda-learning, learn_buffering, module01-03-slew-budget), stated explicitly:
 //   L = |dx| + |dy|        R = r · L        C_wire = c · L        C_total = C_wire + C_load
 //   slew = k · R · C_total (k = 2.2 ≈ ln 9)        margin = limit − slew        pass ⇔ slew ≤ limit + TOL
-// C_load is supplied per edge (compatibility with the teacher's fixture); it is never replaced by a downstream sum.
+// C_load is supplied per edge (as in the source example's data); it is never replaced by a downstream sum.
 // Values are in declared teaching units, not calibrated picoseconds.
 
-export const TOL = 1e-9;          // the teacher source's absolute tolerance (solvers.py / buffering-core.js)
+export const TOL = 1e-9;          // the source example's absolute tolerance (solvers.py / buffering-core.js)
 export const LN9 = Math.log(9);   // 10 % → 90 % of a single-pole step response = τ · ln 9 ≈ 2.197 τ
 export const ROLES = ['driver', 'sink', 'node'];
 export const clone = v => JSON.parse(JSON.stringify(v));
@@ -50,7 +50,7 @@ export const manhattan = (a, b) => Math.abs(b.x - a.x) + Math.abs(b.y - a.y);
 export function wireRC(L, r, c) { return {R: r * L, C: c * L}; }
 export const estimateSlew = (R, Ctotal, k = 2.2) => k * R * Ctotal;
 export const slewOk = (slew, limit) => slew <= limit + TOL;
-/** Lumped Elmore delay of the same wire, a DIFFERENT quantity (teacher's neighbouring helper): R (C_wire / 2 + C_load). */
+/** Lumped Elmore delay of the same wire, a DIFFERENT quantity (a common neighbouring formula): R (C_wire / 2 + C_load). */
 export const elmore = (R, Cw, Cl) => R * (Cw / 2 + Cl);
 
 /** One edge, every intermediate value unrounded. */

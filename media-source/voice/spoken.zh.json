@@ -60,14 +60,14 @@
   "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
  },
  "concise-k04-3-zh": {
-  "text": "这是课堂上的简化模型，单位是教学单位，不是校准过的皮秒。",
-  "sha256": "3d7250f41634f28467897b70836b38343d31f8f1f11a42af7494f83c22ce4a18",
+  "text": "这是一个简化模型，单位是教学单位，不是校准过的皮秒。",
+  "sha256": "031c20ada63c99adfebed4c5fc1374bd777939c15f3067f211353a8ea703794e",
   "seed": 7,
   "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
  },
  "concise-k05-1-zh": {
-  "text": "老师的例子：D 在 (1, 4)，S0 在 (5, 4)，长度是 4。",
-  "sha256": "3f7b3e66d2746aca77b289f005145c1e6022cc8c9da157273907b2995b46902e",
+  "text": "看一个例子：D 在 (1, 4)，S0 在 (5, 4)，长度是 4。",
+  "sha256": "39bda06bff8c3da390f41ee327ba6460b61112f745b7692fd530fdba0188b4f7",
   "seed": 7,
   "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
  },
@@ -132,8 +132,8 @@
   "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
  },
  "concise-k08-3-zh": {
-  "text": "恰好相等算通过；老师的代码还允许 10 的负 9 次方的误差。",
-  "sha256": "4077f2accdf4b7ce4174c8a6ef50dd7ba02b6f0fec489406b2753ee5915f26a9",
+  "text": "恰好相等算通过；程序里还允许 10 的负 9 次方的误差。",
+  "sha256": "198e1c507a3079ea04334e1d837184efdd23352e0a58949cc0e774aff5ba8731",
   "seed": 7,
   "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
  },
@@ -156,8 +156,8 @@
   "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
  },
  "lab-w01-1-zh": {
-  "text": "这是实验台。左边是老师的小网络，右边是每条边的长度、电阻、电容、估算值和余量。",
-  "sha256": "594a70516b0b38fd7cb996680a966c5a9022407c12a7e8992849d36e5bce4cf3",
+  "text": "这是实验台。左边是一张小线网，右边是每条边的长度、电阻、电容、估算值和余量。",
+  "sha256": "bcdd7e03666673ffb715ea21fba46e8a6bca895d2f591d47f7f2670581e9e7fa",
   "seed": 7,
   "engine": "Qwen3-TTS-12Hz-1.7B-CustomVoice · speaker serena · instruct: 像一位温和、清晰的大学老师在讲课，语速适中，自然地停顿。"
  },

@@ -5,12 +5,12 @@ import {Board, Wave, geometry, boundsOf, boardGeometryOptions, escapeText as E, 
 import {analyse, clone, moveNode, setLoad, setParam, diffRows, fmt} from './domain.js';
 
 const W = 900, H = 640;
-export const LAB_NETS = ['teacher', 'unit', 'double', 'equal', 'loads', 'lenload', 'diagnose', 'repair', 'transfer'];
+export const LAB_NETS = ['tinybuf', 'unit', 'double', 'equal', 'loads', 'lenload', 'diagnose', 'repair', 'transfer'];
 
 export function createLab(root, {fixtures, text, lang, onChange = () => {}}) {
   const L = text.lab;
-  let st = {net: clone(fixtures.teacher), selected: 'e0', selectedNode: null, trace: null, tmax: null};
-  let ui = {mode: 'fixed', message: '', banner: '', snapshot: null, challenge: null, origin: 'teacher', returnTo: null, fixedScale: true};
+  let st = {net: clone(fixtures.tinybuf), selected: 'e0', selectedNode: null, trace: null, tmax: null};
+  let ui = {mode: 'fixed', message: '', banner: '', snapshot: null, challenge: null, origin: 'tinybuf', returnTo: null, fixedScale: true};
   const undo = [], redo = [];
   let challengeSpec = null;
 

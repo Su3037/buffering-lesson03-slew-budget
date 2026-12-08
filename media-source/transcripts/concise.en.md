@@ -27,17 +27,17 @@ Narration transcript (matches the voice-over). Times match site/data/films/conci
 
 - The estimate is 2.2 times R times the total capacitance.
 - 2.2 is about ln 9: an ideal single-pole circuit takes exactly ln 9 times RC from 10% to 90%.
-- This is a classroom simplification, in teaching units, not calibrated picoseconds.
+- This is a simplified model, in teaching units, not calibrated picoseconds.
 
 ## One example
 
-### Working e0 `k05` (00:01:09.850)
+### Working e0 `k05` (00:01:09.150)
 
-- The teacher's example: D at (1, 4), S0 at (5, 4); the length is 4.
+- Take an example: D at (1, 4), S0 at (5, 4); the length is 4.
 - R is 4, wire capacitance is 4, plus a load of 1, so the total is 5.
 - 2.2 times 4 times 5 is 44.
 
-### All three wires fail `k06` (00:01:29.500)
+### All three wires fail `k06` (00:01:27.000)
 
 - The limit is 8. e0 is 44, e1 is 99, e2 is 95.04.
 - The margin is the limit minus the estimate: minus 36, minus 91, minus 87.04.
@@ -45,21 +45,21 @@ Narration transcript (matches the voice-over). Times match site/data/films/conci
 
 ## The budget
 
-### Change the signal, or the requirement `k07` (00:01:51.750)
+### Change the signal, or the requirement `k07` (00:01:49.250)
 
 - To make the edge faster, shorten the wire or lighten the load: that changes the signal.
 - Raising the limit also turns the verdict into a pass, but the signal is unchanged; only the requirement moved.
 - When the length doubles, both R and C change: the estimate is not simply doubled.
 
-### Pseudocode and the boundary `k08` (00:02:11.900)
+### Pseudocode and the boundary `k08` (00:02:09.400)
 
 - For each edge: measure, compute R and C, add the load, estimate, compare, report the margin.
 - With a load of 1 and a limit of 8, a wire passes only up to a length of about 1.47.
-- Exactly equal counts as a pass; the teacher's code also allows an error of ten to the minus nine.
+- Exactly equal counts as a pass; the code also allows an error of ten to the minus nine.
 
 ## Summary
 
-### Summary `k09` (00:02:32.950)
+### Summary `k09` (00:02:30.250)
 
 - Keep three things apart: the estimate, the limit and the margin.
 - The estimate suits a single-pole, lumped wire; real circuits need finer models.

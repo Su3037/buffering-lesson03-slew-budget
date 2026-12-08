@@ -1,6 +1,6 @@
 {
  "nets": {
-  "teacher": {
+  "tinybuf": {
    "params": {
     "r": 1,
     "c": 1,
@@ -355,7 +355,7 @@
  },
  "cases": [
   {
-   "name": "manhattan · D to S1 of the teacher net",
+   "name": "manhattan · D to S1 of the example net",
    "fn": "manhattan",
    "expect": 6,
    "args": [
@@ -466,7 +466,7 @@
    ]
   },
   {
-   "name": "analyse · teacher",
+   "name": "analyse · tinybuf",
    "fn": "analyse",
    "expect": [
     {
@@ -500,7 +500,7 @@
      "pass": false
     }
    ],
-   "net": "teacher"
+   "net": "tinybuf"
   },
   {
    "name": "analyse · unit",

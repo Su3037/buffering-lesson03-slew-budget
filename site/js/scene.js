@@ -24,11 +24,11 @@ const TXT = {
     delay: {rows: (r, w) => [['10–90% 转换（slew）', `k·τ = 2.2 × ${fmt(r.tau)} = ${fmt(r.slew, 2)}`], ['单极点 50% 延迟', `ln 2 · τ ≈ ${fmt(w.t50, 2)}`], ['集总 Elmore 延迟', `R·(C_w/2 + C_l) = ${fmt(r.elmore, 2)}`]], note: '同一根线，三个数，回答三个不同的问题'},
     scaling: {head: ['', 'L = 1', 'L = 2', '比值'], rows: ['R', 'C_total', 'slew'], notes: ['只翻倍 R：2 倍；只翻倍 C：2 倍', 'L 翻倍：R、C 一起变 → k·r·(c·L² + C_l·L)', '这里是 3 倍：不是 2 倍，也不是 4 倍']},
     lnnine: ['v(t) = 1 − e^(−t/τ)，τ = R·C', 't10 = τ·ln(10/9)，t90 = τ·ln 10', 't90 − t10 = τ·ln 9 ≈ 2.197 τ'],
-    units: ['老师的数字：教学单位（44 ≠ 44 ps）', '1 kΩ × 10 fF = 10 ps → 2.2 × 10 = 22 ps', '迁移：R = 1 kΩ，C_total = 14 fF → 30.8 ps > 30 ps'],
+    units: ['例子的数字：教学单位（44 ≠ 44 ps）', '1 kΩ × 10 fF = 10 ps → 2.2 × 10 = 22 ps', '迁移：R = 1 kΩ，C_total = 14 fF → 30.8 ps > 30 ps'],
     loadconv: ['每条边一个负载：e0 用 S0 的 1.0 → 44', '下游负载之和 1.0 + 1.5 + 1.2 = 3.7 → 67.76', '那是另一个模型：本课不悄悄替换'],
     notes: {limits: ['集总、单极点；真实导线是分布 RC', '驱动器不是理想阶跃', 'L = 0、C_load = 0 或 R = 0 → 0：模型的边界', '波形是示意，不是 SPICE 仿真']},
     summary: ['估算、限值、余量：三样分开', '长度同时改变 R 和 C；等号算通过', '转换时间 ≠ 延迟；先说清单位'],
-    end: {lab: '实验台 · 挑战 · 在线 Python', site: 'su3037.github.io/buffering-lesson03-slew-budget', credit: '音乐：We Never (Remix)（若如初见）· Hi Noise / 秋成 · 不属于本课程授权'},
+    end: {lab: '实验台 · 挑战 · 在线 Python', site: 'su3037.github.io/buffering-lesson03-slew-budget', credit: '音乐：We Never (Remix)（若如初见）· Hi Noise / 秋成 · 不在本课的开放许可内'},
   },
   en: {
     brand: 'Su3037 · Buffering Lesson 03', titleWords: ['Tran', 'sition', ' time'], titleSub: 'Estimate how slow the edge at the end of a wire is, then compare it with a limit', kicker2: 'Buffer insertion · Lesson 3',
@@ -50,11 +50,11 @@ const TXT = {
     delay: {rows: (r, w) => [['10–90% transition (slew)', `k·τ = 2.2 × ${fmt(r.tau)} = ${fmt(r.slew, 2)}`], ['single-pole 50% delay', `ln 2 · τ ≈ ${fmt(w.t50, 2)}`], ['lumped Elmore delay', `R·(C_w/2 + C_l) = ${fmt(r.elmore, 2)}`]], note: 'One wire, three numbers, three different questions'},
     scaling: {head: ['', 'L = 1', 'L = 2', 'ratio'], rows: ['R', 'C_total', 'slew'], notes: ['Double R alone: ×2; double C alone: ×2', 'Double L: R and C change together → k·r·(c·L² + C_l·L)', 'Here ×3: neither ×2 nor ×4']},
     lnnine: ['v(t) = 1 − e^(−t/τ), τ = R·C', 't10 = τ·ln(10/9), t90 = τ·ln 10', 't90 − t10 = τ·ln 9 ≈ 2.197 τ'],
-    units: ["The teacher's numbers: teaching units (44 ≠ 44 ps)", '1 kΩ × 10 fF = 10 ps → 2.2 × 10 = 22 ps', 'Transfer: R = 1 kΩ, C_total = 14 fF → 30.8 ps > 30 ps'],
+    units: ["The example's numbers: teaching units (44 ≠ 44 ps)", '1 kΩ × 10 fF = 10 ps → 2.2 × 10 = 22 ps', 'Transfer: R = 1 kΩ, C_total = 14 fF → 30.8 ps > 30 ps'],
     loadconv: ["One load per edge: e0 uses S0's 1.0 → 44", 'Sum of downstream loads 1.0 + 1.5 + 1.2 = 3.7 → 67.76', 'A different model: not swapped in silently'],
     notes: {limits: ['Lumped, one pole; real wires are distributed RC', 'Drivers are not ideal steps', 'L = 0, C_load = 0 or R = 0 → 0: model limits', 'The waveform is an illustration, not SPICE']},
     summary: ['Estimate, limit, margin: keep them apart', 'Length changes both R and C; equality passes', 'Transition time ≠ delay; state the units'],
-    end: {lab: 'Lab · Challenges · Online Python', site: 'su3037.github.io/buffering-lesson03-slew-budget', credit: 'Music: We Never (Remix) · Hi Noise / Qiucheng · not covered by the course licence'},
+    end: {lab: 'Lab · Challenges · Online Python', site: 'su3037.github.io/buffering-lesson03-slew-budget', credit: 'Music: We Never (Remix) · Hi Noise / Qiucheng · not covered by this lesson\'s open licence'},
   },
 };
 
@@ -140,9 +140,9 @@ export function Scene(state, script, {lang = 'zh', captions = true, fixtures = n
   let boards = '';
   const faded = state.layout === 'title' ? ' faded' : '';
   if (state.panel.kind === 'walk') boards = walkStage(state, lang);
-  else if (state.board && state.wave) boards = `<div class="boards one split${faded}">${Board(state.board, {width: 840, height: 380, id: 'film-board', lang, compact: false})}${Wave(state.wave, {width: 840, height: 250, id: 'film-wave', lang, compact: true})}</div>`;
-  else if (state.wave) boards = `<div class="boards one${faded}">${Wave(state.wave, {width: 840, height: 640, id: 'film-wave', lang})}</div>`;
-  else if (state.board) boards = `<div class="boards one${faded}">${Board(state.board, {width: 840, height: 640, id: 'film-board', lang})}</div>`;
+  else if (state.board && state.wave) boards = `<div class="boards one split${faded}">${Board(state.board, {width: 1060, height: 440, id: 'film-board', lang, fit: true, font: 22, maxScale: 110})}${Wave(state.wave, {width: 1060, height: 256, id: 'film-wave', lang, font: 19})}</div>`;
+  else if (state.wave) boards = `<div class="boards one${faded}">${Wave(state.wave, {width: 1060, height: 706, id: 'film-wave', lang, font: 23})}</div>`;
+  else if (state.board) boards = `<div class="boards one${faded}">${Board(state.board, {width: 1060, height: 706, id: 'film-board', lang, fit: true, font: 25, maxScale: 150})}</div>`;
   const panel = PANELS[state.panel.kind](s, t);
   const cap = captions && state.caption ? `<div class="caption"><div class="shade"></div><p class="main">${E(state.caption[lang])}</p>${lang === 'zh' && state.caption.en ? `<p class="second">${E(state.caption.en)}</p>` : ''}</div>` : '';
   const pcls = state.panel.kind === 'walk' ? ' walk' : (!state.board && !state.wave) ? ' full' : '';
@@ -154,12 +154,15 @@ const CURSOR = '<path d="M0 0 L0 30 L8 23 L13.5 35 L18.5 33 L13 21.5 L23 21.5 Z"
 function walkStage(state, lang) {
   const w = state.walk;
   if (!w) return `<div class="walk-stage"><div class="walk-missing">${E(WALK[lang].missing)}</div></div>`;
-  const W = 1380, H = Math.round(W * w.viewport.h / w.viewport.w), k = W / w.viewport.w;
-  const [cx, cy] = w.cursor ?? [w.viewport.w / 2, w.viewport.h / 2];
-  const ring = w.click == null ? '' : `<circle cx="${(cx * k).toFixed(1)}" cy="${(cy * k).toFixed(1)}" r="${(10 + 34 * w.click).toFixed(1)}" fill="none" stroke="#ddbd78" stroke-width="3" opacity="${(1 - w.click).toFixed(3)}"/>`;
+  const W = 1380, H = Math.round(W * w.viewport.h / w.viewport.w);
+  const [fx, fy, fw] = w.focus ?? [0, 0, w.viewport.w, w.viewport.h];
+  const k = W / fw;
+  const [cx0, cy0] = w.cursor ?? [w.viewport.w / 2, w.viewport.h / 2];
+  const cx = (cx0 - fx) * k, cy = (cy0 - fy) * k;
+  const ring = w.click == null ? '' : `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(12 + 40 * w.click).toFixed(1)}" fill="none" stroke="#ddbd78" stroke-width="4" opacity="${(1 - w.click).toFixed(3)}"/>`;
   return `<div class="walk-stage"><div class="walk-chrome"><i></i><i></i><i></i><span>su3037.github.io/buffering-lesson03-slew-budget/${lang === 'en' ? '?lang=en' : ''}</span></div>
-    <div class="walk-shot" style="width:${W}px;height:${H}px"><img src="${E(w.img)}" width="${W}" height="${H}" alt="">
-    <svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${ring}<g transform="translate(${(cx * k).toFixed(1)} ${(cy * k).toFixed(1)})">${CURSOR}</g></svg></div></div>`;
+    <div class="walk-shot" style="width:${W}px;height:${H}px"><img src="${E(w.img)}" style="left:${(-fx * k).toFixed(1)}px;top:${(-fy * k).toFixed(1)}px;width:${(w.viewport.w * k).toFixed(1)}px;height:${(w.viewport.h * k).toFixed(1)}px" alt="">
+    <svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${ring}<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)}) scale(1.25)">${CURSOR}</g></svg></div></div>`;
 }
 
 export {TXT as SCENE_TEXT, validate};

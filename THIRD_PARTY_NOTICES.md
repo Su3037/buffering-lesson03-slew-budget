@@ -10,7 +10,7 @@
 | Music of the 科普 film: “We Never (Remix)（若如初见）”, Hi Noise / 秋成 | mixed into `site/media/story.{zh,en}.mp4` only; the recording is **not** in the repository | used by the owner, credited in the film's end card and on the page | owner's private copy; onsets for cutting in `content/music/wenever.json` (timings only, no audio) |
 | Narration: Qwen3-TTS-12Hz-1.7B-CustomVoice (zh, speaker `serena`) and VoxCPM2 (en, designed reference voice) | `media-source/voice/*.m4a`, mixed into the `concise` and `lab` films | Apache-2.0 (model weights) | Hugging Face `Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice`, `openbmb/VoxCPM2`; run offline with `qwen-tts` and `voxcpm` |
 | ASR round-trip check of the narration: openai/whisper-small via transformers | build tool only (`scripts/voice/asr_check.py`), not shipped | MIT (model), Apache-2.0 (transformers) | Hugging Face |
-| Teacher example data (tiny_buf: chip, driver, sinks, loads, r, c, limit) and the slew formula | `fixtures/buf-fixtures.json` → `teacher` | CC BY 4.0, credited, modified | yongfu-li/eda-learning @ `003bcd4`, `courses/learn_buffering` (see `docs/source-audit.md`) |
+| Example data (tiny_buf: chip, driver, sinks, loads, r, c, limit) and the slew formula | `fixtures/buf-fixtures.json` → `tinybuf` | CC BY 4.0, credited, modified | yongfu-li/eda-learning @ `003bcd4`, `courses/learn_buffering` (see `docs/source-audit.md`) |
 | pytest, hypothesis, python-pptx, pypdf, numpy (dev only) | `requirements-dev.txt` | MIT / MPL-2.0 / BSD | PyPI |
 | Render-contract idea | `scripts/render.mjs`, `site/render.html` | MIT (see `NOTICE.md`) | GateUltra/vlsi-course-director @ `dca1c25` |
 | Playwright (dev only, not shipped) | `package.json` | Apache-2.0 | npm `playwright@1.63.0` |

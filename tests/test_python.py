@@ -35,8 +35,8 @@ def test_browser_bundle_matches_sources():
 def test_hand_goldens():
     data = json.loads((PY / "fixtures/cases.json").read_text())
     by = {c["name"]: c["expect"] for c in data["cases"]}
-    assert [round(r["slew"], 9) for r in by["analyse · teacher"]] == [44, 99, 95.04]
-    assert [r["pass"] for r in by["analyse · teacher"]] == [False, False, False]
+    assert [round(r["slew"], 9) for r in by["analyse · tinybuf"]] == [44, 99, 95.04]
+    assert [r["pass"] for r in by["analyse · tinybuf"]] == [False, False, False]
     assert by["slew_ok · exactly equal passes"] is True
     assert by["slew_ok · 1e-6 over fails"] is False
     assert abs(by["analyse · transfer"][0]["slew"] - 30.8) < 1e-9
@@ -57,4 +57,4 @@ def test_reversed_comparison_fails_and_says_why(tmp_path):
 
 def test_missing_load_fails_and_says_why(tmp_path):
     r = _mutant(tmp_path, 'Ct = Cw + e["cload"]', "Ct = Cw")
-    assert r.returncode == 1 and "FAIL  analyse · teacher" in r.stdout and "C_total" in r.stdout
+    assert r.returncode == 1 and "FAIL  analyse · tinybuf" in r.stdout and "C_total" in r.stdout

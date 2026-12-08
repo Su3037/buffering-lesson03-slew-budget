@@ -2,26 +2,26 @@
  "output": "site/media/advanced.en.mp4",
  "lang": "en",
  "start": 0,
- "end": 170.344,
+ "end": 170.567,
  "fps": 30,
- "frames": 5110,
+ "frames": 5117,
  "width": 1920,
  "height": 1080,
- "crf": 20,
+ "crf": 18,
  "codec": "h264",
  "pixFmt": "yuv420p",
- "durationProbe": 170.344,
+ "durationProbe": 170.567,
  "film": "advanced",
  "clockId": "advanced.en",
  "clockKind": "reading",
- "clockDuration": 170.344,
- "clockSha256": "ce3f7ed935674f485e9747300a78092f471be73e8f5a59f162db03f41dd10448",
+ "clockDuration": 170.567,
+ "clockSha256": "54e7b8e2a712f537d52f0b91bd2b9a495a3b3f12d035a24d9a3313f24670e166",
  "audio": {
   "film": "advanced",
   "lang": "en",
-  "duration": 170.344,
+  "duration": 170.567,
   "audio": "score",
-  "wavSha256": "3003b749f0f55857d59a0785a4a7fb05b33e7bc7d8eac9ef9cb270430ca88afc"
+  "wavSha256": "731bb0d96db107e2dac1e03a9cc47f3372edde06ba623c8024aa4a9b6e50b3df"
  },
  "timeOfFrame": "start + frameIndex / fps",
  "cueFrames": [
@@ -58,30 +58,30 @@
   {
    "id": "a07",
    "firstFrame": 2829,
-   "lastFrame": 3371
+   "lastFrame": 3377
   },
   {
    "id": "a08",
-   "firstFrame": 3372,
-   "lastFrame": 3963
+   "firstFrame": 3378,
+   "lastFrame": 3970
   },
   {
    "id": "a09",
-   "firstFrame": 3964,
-   "lastFrame": 4589
+   "firstFrame": 3971,
+   "lastFrame": 4596
   },
   {
    "id": "a10",
-   "firstFrame": 4590,
-   "lastFrame": 5109
+   "firstFrame": 4597,
+   "lastFrame": 5116
   }
  ],
  "sources": {
-  "site/css/film.css": "c60d8e18eec16fa9aef248607537e89d14c315c67116883a5f5664b031c0c19c",
+  "site/css/film.css": "17b6a2f4a3b043a3fafa64703c86a3e0c3c7088ce12929f0b8e6796f5f752776",
   "site/css/fonts.css": "4f54c21456413d07b1e91ab4218985dc58c6b8c838ea3003bbbbc77c444344a3",
-  "site/data/films/advanced.clock.en.json": "ce3f7ed935674f485e9747300a78092f471be73e8f5a59f162db03f41dd10448",
-  "site/data/films/advanced.json": "d4ae9772f401dd2ea14b4493563a2f6813d57cd95e33385920b312d945e84a9d",
-  "site/data/fixtures.json": "af416f87f834a20da3d7330d8b9f2d7f3efa012e4bca7039b538fa65a685657e",
+  "site/data/films/advanced.clock.en.json": "54e7b8e2a712f537d52f0b91bd2b9a495a3b3f12d035a24d9a3313f24670e166",
+  "site/data/films/advanced.json": "2fe40fe246a90c01eb57a4aec88b41173da7f31cf5c3437bfb6e67b95f60948d",
+  "site/data/fixtures.json": "f922b644c793aff4a032538fba6692d7fb1ca072717d2eb3e2a1a124885b77f7",
   "site/fonts/JetBrainsMono-Bold.woff2": "1b98d5dcef796bfb391c78b4afe82b1780d85e0e5b3e0e91a5b5f444dec6e725",
   "site/fonts/JetBrainsMono-Regular.woff2": "c61ae78efd5344f2e7adcf686d7a7640cc595e6320e94a77d12d0f6eee649af1",
   "site/fonts/Newsreader-Italic.woff2": "67a84221c778de1498d6f3a6b0571980eb4dc29ba2d2a4d9081d407d2dc52b54",
@@ -94,10 +94,10 @@
   "site/fonts/NotoSansSC-Regular.woff2": "7ddd62eba6b967caa4b54859bd73f5ff59212abf065fd9cc581d71c41e317a6b",
   "site/fonts/NotoSerifSC-Regular.woff2": "2a34059ae7562d79d37305c873026d16bdf13c5f6fa8713d41503662cb9ae783",
   "site/fonts/NotoSerifSC-SemiBold.woff2": "2cd07fd01d069dae065badb7c7edb525258b8014624db7d14825155b8c349b82",
-  "site/js/board.js": "6057b07d867bc73d1af1cce008548871ae1ae71bd8a42885a4d148295a737891",
-  "site/js/domain.js": "05521cf9f7dca53851286374c9ffab6200f1310d422a90ac85e9193020e19408",
-  "site/js/scene.js": "57ebed5854e987e59b60e937e126516b90c398afbbdf79d54bf4ca8b6e8d0be4",
-  "site/js/timeline.js": "a65a004b898cadc088ee3580a48867ee9cb7e62b4cee9612f5fb83675ebc6155",
+  "site/js/board.js": "504011ea8b05398edd667ce3b4da84d6de13dd6da35725d1bc4ae431b0761867",
+  "site/js/domain.js": "28bb7f0d2d29498b2d17c65cdc0a9eed4bd72516200adb6520990ece9ef1830d",
+  "site/js/scene.js": "f43450a18de1426927cd0b1d278ca70ea04d8dd6d71c292cc7a7b6351af70453",
+  "site/js/timeline.js": "4c243559a50774b73b1cbbc5f76cbe2804aee8667f0bf7c65b042b310c587a8b",
   "site/render.html": "6387651f9619c27d693114e973ba4c124380fb637a3833d422ba13135e9ac3c3"
  },
  "environment": {
@@ -107,8 +107,8 @@
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "platform": "linux-x64"
  },
- "mp4Sha256": "67ffa9515d518a15fd69882d541c3aef55e12963a7ac87aee7073ffa1d0b53a2",
- "bytes": 12032975,
- "wallSeconds": 196,
+ "mp4Sha256": "acc51a85f07068b3683d4b8107660eb728f52659bb8f61369a30598d83c5c812",
+ "bytes": 13715533,
+ "wallSeconds": 200,
  "pageErrors": []
 }

@@ -55,7 +55,7 @@
    "id": "length",
    "fig": {
     "kind": "board",
-    "net": "teacher",
+    "net": "tinybuf",
     "labels": "ids",
     "selected": "e0",
     "trace": {
@@ -135,7 +135,7 @@
      "margin = limit − slew",
      "通过 ⇔ slew ≤ limit"
     ],
-    "notes": "课堂估算是 k 乘 R 乘 C_total。余量是限值减 slew，负数就是超限。"
+    "notes": "简化估算是 k 乘 R 乘 C_total。余量是限值减 slew，负数就是超限。"
    },
    "en": {
     "title": "Slew and margin",
@@ -145,14 +145,14 @@
      "margin = limit − slew",
      "pass ⇔ slew ≤ limit"
     ],
-    "notes": "The classroom estimate is k times R times C_total. The margin is the limit minus the slew; negative means over."
+    "notes": "The simplified estimate is k times R times C_total. The margin is the limit minus the slew; negative means over."
    }
   },
   {
    "id": "worked",
    "fig": {
     "kind": "board",
-    "net": "teacher",
+    "net": "tinybuf",
     "labels": "full",
     "selected": "e0",
     "trace": {
@@ -168,7 +168,7 @@
      "slew = 2.2 · 4 · 5 = 44",
      "margin = 8 − 44 = −36：超限"
     ],
-    "notes": "老师的 e0 一步一步算：slew 44，比限值 8 大五倍多。"
+    "notes": "示例线网的 e0 一步一步算：slew 44，比限值 8 大五倍多。"
    },
    "en": {
     "title": "One edge: e0",
@@ -178,18 +178,18 @@
      "slew = 2.2 · 4 · 5 = 44",
      "margin = 8 − 44 = −36: over"
     ],
-    "notes": "The teacher's e0 step by step: slew 44, more than five times the limit of 8."
+    "notes": "Edge e0 of the example net, step by step: slew 44, more than five times the limit of 8."
    }
   },
   {
-   "id": "teacher",
+   "id": "tinybuf",
    "fig": {
     "kind": "board",
-    "net": "teacher",
+    "net": "tinybuf",
     "labels": "slew"
    },
    "zh": {
-    "title": "老师的 tiny_buf",
+    "title": "示例线网 tiny_buf",
     "bullets": [
      "e0 44，e1 99，e2 95.04",
      "限值 8：三条都超限",
@@ -199,7 +199,7 @@
     "notes": "整张线网在限值 8 下全部超限，最差的是 e1。"
    },
    "en": {
-    "title": "The teacher's tiny_buf",
+    "title": "The tiny_buf example net",
     "bullets": [
      "e0 44, e1 99, e2 95.04",
      "Limit 8: all three over",

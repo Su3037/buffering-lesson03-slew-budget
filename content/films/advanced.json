@@ -182,8 +182,8 @@
    },
    "lines": [
     {
-     "zh": "老师的数字是教学单位：44 不能直接写成 44 ps。",
-     "en": "The teacher's numbers are teaching units: 44 is not 44 ps.",
+     "zh": "例子里的数字是教学单位：44 不能直接写成 44 ps。",
+     "en": "The example's numbers are teaching units: 44 is not 44 ps.",
      "hold": 4.5
     },
     {
@@ -209,8 +209,8 @@
    },
    "lines": [
     {
-     "zh": "老师的数据给每条边一个负载：e0 用 S0 的 1.0。",
-     "en": "The teacher's data gives each edge one load: e0 uses S0's 1.0.",
+     "zh": "例子的数据给每条边一个负载：e0 用 S0 的 1.0。",
+     "en": "The example data gives each edge one load: e0 uses S0's 1.0.",
      "hold": 4.5
     },
     {

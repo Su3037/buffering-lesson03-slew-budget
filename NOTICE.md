@@ -23,4 +23,4 @@ GateUltra/vlsi-course-director (commit `dca1c25`), which is distributed under th
 > IN THE SOFTWARE.
 
 The implementation here (`scripts/render.mjs`, `site/render.html`, `site/js/*`) was written for this project in
-Node/ES modules (first for the author's Congestion Lesson 04, reused here); no file from that repository is included verbatim. The take-over/return and semantic-cue ideas were also studied at commit `4e21dc5`; see `docs/peer-adoption.md`.
+Node/ES modules (first for the author's Congestion Lesson 04, reused here); no file from that repository is included verbatim. The take-over/return and semantic-cue ideas were also studied at commit `4e21dc5`; see `docs/design-credits.md`.

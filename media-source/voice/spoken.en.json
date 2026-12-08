@@ -60,14 +60,14 @@
   "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
  },
  "concise-k04-3-en": {
-  "text": "This is a classroom simplification, in teaching units, not calibrated picoseconds.",
-  "sha256": "2d77925e83d42621343fd47214487857371814fd571c8c3e391084dfa3e6ecf3",
+  "text": "This is a simplified model, in teaching units, not calibrated picoseconds.",
+  "sha256": "2a42efc021899a42380b58be515b341473ec0bbd80aa249ad73e8197aeb2b2fb",
   "seed": 7,
   "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
  },
  "concise-k05-1-en": {
-  "text": "The teacher's example: D at (1, 4), S0 at (5, 4); the length is 4.",
-  "sha256": "2d10c85572e98d75699feef7a8c5346757b680ce4c66bdb133db55323d8defde",
+  "text": "Take an example: D at (1, 4), S0 at (5, 4); the length is 4.",
+  "sha256": "239503ce580b2c99e9614d307428aa60c16509d27941675e5d4e397dcd1cde57",
   "seed": 7,
   "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
  },
@@ -132,8 +132,8 @@
   "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
  },
  "concise-k08-3-en": {
-  "text": "Exactly equal counts as a pass; the teacher's code also allows an error of ten to the minus nine.",
-  "sha256": "5e405d4ff30bf3e82ba150bc9830888fb6379a3c3f6fe39abb5d655d93717ef1",
+  "text": "Exactly equal counts as a pass; the code also allows an error of ten to the minus nine.",
+  "sha256": "eb3dfcf74d351b3c1bc1949a587c2d98657a80ad6f4e458f6d042213135c3deb",
   "seed": 7,
   "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
  },
@@ -156,8 +156,8 @@
   "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
  },
  "lab-w01-1-en": {
-  "text": "This is the lab. On the left, the teacher's small net; on the right, every edge's length, resistance, capacitance, estimate and margin.",
-  "sha256": "b1d49783ef93eb21217e609450f9bdbd327069bc0ee3956769cac1f9ee11e066",
+  "text": "This is the lab. On the left, a small net; on the right, every edge's length, resistance, capacitance, estimate and margin.",
+  "sha256": "cc362aa6bb01ae5f36751a9341e6117c2370a3749e614a3295a923e68af2cdd8",
   "seed": 7,
   "engine": "VoxCPM2 · designed voice (A warm, clear female university lecturer, calm natural pace), cloned from media-source/voice/ref-en.wav · cfg 2.0 · 10 steps"
  },

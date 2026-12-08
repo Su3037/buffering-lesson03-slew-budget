@@ -27,7 +27,7 @@ def wire_rc(L: float, r: float, c: float) -> tuple[float, float]:
 
 
 def estimate_slew(R: float, C_total: float, k: float = 2.2) -> float:
-    """The classroom estimate k * R * C_total."""
+    """The simplified estimate k * R * C_total."""
     raise NotImplementedError  # TODO
 
 

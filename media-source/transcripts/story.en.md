@@ -44,9 +44,9 @@ Caption transcript of the music-cut film (no narration). Times match site/data/f
 
 - Limit 8: 44 is far over.
 
-### The teacher's three wires `s09` (00:01:08.200)
+### Three wires `s09` (00:01:08.200)
 
-- The teacher's three wires: 44, 99, 95.04.
+- The example net's three wires: 44, 99, 95.04.
 - All over the limit.
 - By how much? Read the margin.
 

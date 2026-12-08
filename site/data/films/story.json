@@ -209,17 +209,17 @@
   },
   {
    "id": "s09",
-   "scene": "teacher_story",
+   "scene": "tinybuf_story",
    "chapter": "02",
    "layout": "split",
    "title": {
-    "zh": "老师的三段线",
-    "en": "The teacher's three wires"
+    "zh": "三段线",
+    "en": "Three wires"
    },
    "lines": [
     {
-     "zh": "老师的三段线：44、99、95.04。",
-     "en": "The teacher's three wires: 44, 99, 95.04.",
+     "zh": "示例线网的三段线：44、99、95.04。",
+     "en": "The example net's three wires: 44, 99, 95.04.",
      "hold": 2.5
     },
     {

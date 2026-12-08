@@ -45,23 +45,23 @@ Caption transcript of the silent film. Times match site/data/films/advanced.cloc
 
 ### Units `a07` (00:01:34.289)
 
-- The teacher's numbers are teaching units: 44 is not 44 ps.
+- The example's numbers are teaching units: 44 is not 44 ps.
 - A physical example: 1 kΩ × 10 fF = 10 ps, so the estimate is 22 ps.
 - Transfer: 0.2 kΩ/unit, 2 fF/unit, length 5, load 4 fF: 30.8 ps.
 
-### The load convention `a08` (00:01:52.378)
+### The load convention `a08` (00:01:52.600)
 
-- The teacher's data gives each edge one load: e0 uses S0's 1.0.
+- The example data gives each edge one load: e0 uses S0's 1.0.
 - Summing every downstream load (1.0 + 1.5 + 1.2 = 3.7) would make e0 67.76.
 - That is a different model; this lesson does not swap it in silently, only marks the difference here.
 
-### Limits of the model `a09` (00:02:12.133)
+### Limits of the model `a09` (00:02:12.356)
 
 - Lumped, single pole: real wires are distributed RC, and drivers are not ideal steps.
 - Zero length, zero load or an ideal wire (R = 0) give 0: model limits, not good circuits.
 - The waveform here is an illustration, not a SPICE simulation.
 
-### Summary `a10` (00:02:33.000)
+### Summary `a10` (00:02:33.222)
 
 - Thresholds set the factor; length changes both R and C; equality passes.
 - Transition time is not delay; state the units first.

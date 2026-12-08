@@ -125,8 +125,8 @@
      "hold": 3
     },
     {
-     "zh": "这是课堂上的简化模型，单位是教学单位，不是校准过的皮秒。",
-     "en": "This is a classroom simplification, in teaching units, not calibrated picoseconds.",
+     "zh": "这是一个简化模型，单位是教学单位，不是校准过的皮秒。",
+     "en": "This is a simplified model, in teaching units, not calibrated picoseconds.",
      "hold": 3
     }
    ]
@@ -142,8 +142,8 @@
    },
    "lines": [
     {
-     "zh": "老师的例子：D 在 (1, 4)，S0 在 (5, 4)，长度是 4。",
-     "en": "The teacher's example: D at (1, 4), S0 at (5, 4); the length is 4.",
+     "zh": "看一个例子：D 在 (1, 4)，S0 在 (5, 4)，长度是 4。",
+     "en": "Take an example: D at (1, 4), S0 at (5, 4); the length is 4.",
      "hold": 3
     },
     {
@@ -160,7 +160,7 @@
   },
   {
    "id": "k06",
-   "scene": "teacher",
+   "scene": "tinybuf",
    "chapter": "03",
    "layout": "split",
    "title": {
@@ -235,8 +235,8 @@
      "hold": 3
     },
     {
-     "zh": "恰好相等算通过；老师的代码还允许 10 的负 9 次方的误差。",
-     "en": "Exactly equal counts as a pass; the teacher's code also allows an error of ten to the minus nine.",
+     "zh": "恰好相等算通过；程序里还允许 10 的负 9 次方的误差。",
+     "en": "Exactly equal counts as a pass; the code also allows an error of ten to the minus nine.",
      "hold": 3
     }
    ]

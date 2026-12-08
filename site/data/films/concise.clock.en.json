@@ -3,7 +3,7 @@
  "film": "concise",
  "lang": "en",
  "provisional": false,
- "scriptSha256": "242e0565c7ec64b59585ca21de344ee7ff11d25c41c1bb142e04978716cee1c1",
+ "scriptSha256": "1cc2614cc84058957da99e9adefd107d12350e08bbf739b394295c6a94811f5b",
  "kind": "voice",
  "rule": {
   "pause": 0.55,
@@ -13,7 +13,7 @@
   "tail": 0.8,
   "lastTail": 2.5
  },
- "duration": 171.7,
+ "duration": 169,
  "segments": [
   {
    "id": "k01",
@@ -102,8 +102,8 @@
    "id": "k04",
    "chapter": "02",
    "start": 50.5,
-   "end": 69.05,
-   "sceneEnd": 69.85,
+   "end": 68.35,
+   "sceneEnd": 69.15,
    "lines": [
     {
      "start": 50.5,
@@ -121,39 +121,39 @@
     },
     {
      "start": 63.3,
-     "end": 69.05,
+     "end": 68.35,
      "voice": "media-source/voice/concise-k04-3-en.m4a",
      "voiceAt": 63.5,
-     "voiceDuration": 5.2
+     "voiceDuration": 4.5
     }
    ]
   },
   {
    "id": "k05",
    "chapter": "03",
-   "start": 69.85,
-   "end": 88.7,
-   "sceneEnd": 89.5,
+   "start": 69.15,
+   "end": 86.2,
+   "sceneEnd": 87,
    "lines": [
     {
-     "start": 69.85,
-     "end": 77.9,
+     "start": 69.15,
+     "end": 75.4,
      "voice": "media-source/voice/concise-k05-1-en.m4a",
-     "voiceAt": 70.05,
-     "voiceDuration": 7.5
+     "voiceAt": 69.35,
+     "voiceDuration": 5.7
     },
     {
-     "start": 77.9,
-     "end": 84.85,
+     "start": 75.4,
+     "end": 82.35,
      "voice": "media-source/voice/concise-k05-2-en.m4a",
-     "voiceAt": 78.1,
+     "voiceAt": 75.6,
      "voiceDuration": 6.4
     },
     {
-     "start": 84.85,
-     "end": 88.7,
+     "start": 82.35,
+     "end": 86.2,
      "voice": "media-source/voice/concise-k05-3-en.m4a",
-     "voiceAt": 85.05,
+     "voiceAt": 82.55,
      "voiceDuration": 3.3
     }
    ]
@@ -161,29 +161,29 @@
   {
    "id": "k06",
    "chapter": "03",
-   "start": 89.5,
-   "end": 110.95,
-   "sceneEnd": 111.75,
+   "start": 87,
+   "end": 108.45,
+   "sceneEnd": 109.25,
    "lines": [
     {
-     "start": 89.5,
-     "end": 97.95,
+     "start": 87,
+     "end": 95.45,
      "voice": "media-source/voice/concise-k06-1-en.m4a",
-     "voiceAt": 89.7,
+     "voiceAt": 87.2,
      "voiceDuration": 7.9
     },
     {
-     "start": 97.95,
-     "end": 106,
+     "start": 95.45,
+     "end": 103.5,
      "voice": "media-source/voice/concise-k06-2-en.m4a",
-     "voiceAt": 98.15,
+     "voiceAt": 95.65,
      "voiceDuration": 7.5
     },
     {
-     "start": 106,
-     "end": 110.95,
+     "start": 103.5,
+     "end": 108.45,
      "voice": "media-source/voice/concise-k06-3-en.m4a",
-     "voiceAt": 106.2,
+     "voiceAt": 103.7,
      "voiceDuration": 4.4
     }
    ]
@@ -191,29 +191,29 @@
   {
    "id": "k07",
    "chapter": "04",
-   "start": 111.75,
-   "end": 131.1,
-   "sceneEnd": 131.9,
+   "start": 109.25,
+   "end": 128.6,
+   "sceneEnd": 129.4,
    "lines": [
     {
-     "start": 111.75,
-     "end": 117.1,
+     "start": 109.25,
+     "end": 114.6,
      "voice": "media-source/voice/concise-k07-1-en.m4a",
-     "voiceAt": 111.95,
+     "voiceAt": 109.45,
      "voiceDuration": 4.8
     },
     {
-     "start": 117.1,
-     "end": 125.25,
+     "start": 114.6,
+     "end": 122.75,
      "voice": "media-source/voice/concise-k07-2-en.m4a",
-     "voiceAt": 117.3,
+     "voiceAt": 114.8,
      "voiceDuration": 7.6
     },
     {
-     "start": 125.25,
-     "end": 131.1,
+     "start": 122.75,
+     "end": 128.6,
      "voice": "media-source/voice/concise-k07-3-en.m4a",
-     "voiceAt": 125.45,
+     "voiceAt": 122.95,
      "voiceDuration": 5.3
     }
    ]
@@ -221,59 +221,59 @@
   {
    "id": "k08",
    "chapter": "04",
-   "start": 131.9,
-   "end": 152.15,
-   "sceneEnd": 152.95,
+   "start": 129.4,
+   "end": 149.45,
+   "sceneEnd": 150.25,
    "lines": [
     {
-     "start": 131.9,
-     "end": 138.25,
+     "start": 129.4,
+     "end": 135.75,
      "voice": "media-source/voice/concise-k08-1-en.m4a",
-     "voiceAt": 132.1,
+     "voiceAt": 129.6,
      "voiceDuration": 5.8
     },
     {
-     "start": 138.25,
-     "end": 144.8,
+     "start": 135.75,
+     "end": 142.3,
      "voice": "media-source/voice/concise-k08-2-en.m4a",
-     "voiceAt": 138.45,
+     "voiceAt": 135.95,
      "voiceDuration": 6
     },
     {
-     "start": 144.8,
-     "end": 152.15,
+     "start": 142.3,
+     "end": 149.45,
      "voice": "media-source/voice/concise-k08-3-en.m4a",
-     "voiceAt": 145,
-     "voiceDuration": 6.8
+     "voiceAt": 142.5,
+     "voiceDuration": 6.6
     }
    ]
   },
   {
    "id": "k09",
    "chapter": "05",
-   "start": 152.95,
-   "end": 169.2,
-   "sceneEnd": 171.7,
+   "start": 150.25,
+   "end": 166.5,
+   "sceneEnd": 169,
    "lines": [
     {
-     "start": 152.95,
-     "end": 157.2,
+     "start": 150.25,
+     "end": 154.5,
      "voice": "media-source/voice/concise-k09-1-en.m4a",
-     "voiceAt": 153.15,
+     "voiceAt": 150.45,
      "voiceDuration": 3.7
     },
     {
-     "start": 157.2,
-     "end": 163.15,
+     "start": 154.5,
+     "end": 160.45,
      "voice": "media-source/voice/concise-k09-2-en.m4a",
-     "voiceAt": 157.4,
+     "voiceAt": 154.7,
      "voiceDuration": 5.4
     },
     {
-     "start": 163.15,
-     "end": 169.2,
+     "start": 160.45,
+     "end": 166.5,
      "voice": "media-source/voice/concise-k09-3-en.m4a",
-     "voiceAt": 163.35,
+     "voiceAt": 160.65,
      "voiceDuration": 5.5
     }
    ]

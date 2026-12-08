@@ -41,7 +41,7 @@ export function grade(id, {state = null, answers = {}, fixtures}) {
     add('passA', A.passA === (r.ea.pass ? 'pass' : 'fail'));
     add('passB', A.passB === (r.eb.pass ? 'pass' : 'fail'));
   } else if (id === 'c2') {
-    const r = analyse(fixtures.teacher).byId;
+    const r = analyse(fixtures.tinybuf).byId;
     add('L0', close(num('L0'), r.e0.L), num('L0'));
     add('Ct0', close(num('Ct0'), r.e0.Ct), num('Ct0'));
     add('s0', close(num('s0'), r.e0.slew), num('s0'));

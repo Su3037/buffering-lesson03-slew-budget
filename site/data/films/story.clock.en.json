@@ -3,7 +3,7 @@
  "film": "story",
  "lang": "en",
  "provisional": false,
- "scriptSha256": "6b60f4ee43fa6f99bf98d2c6e451f46f19857fb455d2be28ab0dee742aa5f055",
+ "scriptSha256": "a628c86da3c5f3694d1f2a265282d262f75ae9e2c9b8b5dff87938766fb055c1",
  "kind": "music",
  "music": "wenever",
  "rule": {
@@ -150,20 +150,20 @@
    "id": "s09",
    "chapter": "02",
    "start": 68.2,
-   "end": 78.522,
+   "end": 78.967,
    "sceneEnd": 80.16,
    "lines": [
     {
      "start": 68.5,
-     "end": 72.522
+     "end": 72.967
     },
     {
-     "start": 72.522,
-     "end": 75.522
+     "start": 72.967,
+     "end": 75.967
     },
     {
-     "start": 75.522,
-     "end": 78.522
+     "start": 75.967,
+     "end": 78.967
     }
    ]
   },

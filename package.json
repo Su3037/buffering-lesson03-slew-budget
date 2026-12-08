@@ -19,7 +19,8 @@
     "serve": "node scripts/serve.mjs 8800 /buffering-lesson03-slew-budget/",
     "voice": "python3 scripts/voice/render-voice.py --lang zh && python3 scripts/voice/render-voice.py --lang en && python3 scripts/voice/asr_check.py",
     "test:browser-python": "node tests/browser-python.mjs",
-    "pycases": "node tools/py_cases.mjs && python3 scripts/build-python-lab.py && python3 scripts/build-python-zip.py"
+    "pycases": "node tools/py_cases.mjs && python3 scripts/build-python-lab.py && python3 scripts/build-python-zip.py",
+    "check:frames": "node scripts/check-frames.mjs"
   },
   "devDependencies": {
     "fast-check": "3.23.2",

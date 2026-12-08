@@ -13,7 +13,13 @@
      1022,
      244
     ],
-    "click": false
+    "click": false,
+    "focus": [
+     103,
+     127,
+     1214,
+     683
+    ]
    }
   ],
   "w02": [
@@ -24,16 +30,28 @@
      790,
      399
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     103,
+     127,
+     1214,
+     683
+    ]
    },
    {
     "img": "data/walk/en-w02-1.jpg",
     "at": 0.55,
     "cursor": [
      433,
-     524
+     525
     ],
-    "click": false
+    "click": false,
+    "focus": [
+     53,
+     311,
+     760,
+     428
+    ]
    }
   ],
   "w03": [
@@ -44,7 +62,13 @@
      959,
      511
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     642,
+     381,
+     760,
+     428
+    ]
    },
    {
     "img": "data/walk/en-w03-1.jpg",
@@ -53,7 +77,13 @@
      786,
      511
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     637,
+     383,
+     760,
+     428
+    ]
    },
    {
     "img": "data/walk/en-w03-2.jpg",
@@ -62,7 +92,13 @@
      786,
      511
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     637,
+     383,
+     760,
+     428
+    ]
    },
    {
     "img": "data/walk/en-w03-3.jpg",
@@ -71,7 +107,13 @@
      786,
      511
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     637,
+     383,
+     760,
+     428
+    ]
    },
    {
     "img": "data/walk/en-w03-4.jpg",
@@ -80,7 +122,13 @@
      868,
      511
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     642,
+     383,
+     760,
+     428
+    ]
    }
   ],
   "w04": [
@@ -91,7 +139,13 @@
      553,
      490
     ],
-    "click": false
+    "click": false,
+    "focus": [
+     0,
+     155,
+     1164,
+     655
+    ]
    },
    {
     "img": "data/walk/en-w04-1.jpg",
@@ -100,7 +154,13 @@
      513,
      470
     ],
-    "click": false
+    "click": false,
+    "focus": [
+     0,
+     155,
+     1164,
+     655
+    ]
    },
    {
     "img": "data/walk/en-w04-2.jpg",
@@ -109,7 +169,13 @@
      473,
      450
     ],
-    "click": false
+    "click": false,
+    "focus": [
+     103,
+     127,
+     1214,
+     683
+    ]
    }
   ],
   "w05": [
@@ -120,7 +186,13 @@
      993,
      438
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     578,
+     224,
+     760,
+     428
+    ]
    },
    {
     "img": "data/walk/en-w05-1.jpg",
@@ -129,7 +201,13 @@
      1082,
      438
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     642,
+     263,
+     760,
+     428
+    ]
    },
    {
     "img": "data/walk/en-w05-2.jpg",
@@ -138,7 +216,13 @@
      1022,
      535
     ],
-    "click": false
+    "click": false,
+    "focus": [
+     642,
+     321,
+     760,
+     428
+    ]
    }
   ],
   "w06": [
@@ -149,7 +233,13 @@
      524,
      151
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     102,
+     0,
+     1236,
+     695
+    ]
    },
    {
     "img": "data/walk/en-w06-1.jpg",
@@ -158,7 +248,13 @@
      1157,
      147
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     102,
+     0,
+     1236,
+     695
+    ]
    },
    {
     "img": "data/walk/en-w06-2.jpg",
@@ -167,7 +263,13 @@
      1022,
      244
     ],
-    "click": false
+    "click": false,
+    "focus": [
+     642,
+     128,
+     760,
+     428
+    ]
    }
   ],
   "w07": [
@@ -178,7 +280,13 @@
      1048,
      439
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     555,
+     225,
+     760,
+     428
+    ]
    },
    {
     "img": "data/walk/en-w07-1.jpg",
@@ -187,7 +295,13 @@
      1022,
      618
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     642,
+     383,
+     760,
+     428
+    ]
    },
    {
     "img": "data/walk/en-w07-2.jpg",
@@ -196,7 +310,13 @@
      789,
      439
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     639,
+     339,
+     760,
+     428
+    ]
    }
   ],
   "w08": [
@@ -207,7 +327,13 @@
      223,
      331
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     0,
+     206,
+     1073,
+     604
+    ]
    },
    {
     "img": "data/walk/en-w08-1.jpg",
@@ -216,7 +342,13 @@
      997,
      697
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     616,
+     383,
+     760,
+     428
+    ]
    },
    {
     "img": "data/walk/en-w08-2.jpg",
@@ -225,7 +357,13 @@
      1086,
      697
     ],
-    "click": true
+    "click": true,
+    "focus": [
+     103,
+     127,
+     1214,
+     683
+    ]
    }
   ],
   "w09": [
@@ -234,18 +372,45 @@
     "at": 0.05,
     "cursor": [
      343,
-     540
+     352
     ],
-    "click": false
+    "click": false,
+    "focus": [
+     131,
+     147,
+     1178,
+     663
+    ]
    },
    {
     "img": "data/walk/en-w09-1.jpg",
-    "at": 0.5,
+    "at": 0.25,
     "cursor": [
-     720,
-     328
+     343,
+     352
     ],
-    "click": false
+    "click": true,
+    "focus": [
+     250,
+     214,
+     1059,
+     596
+    ]
+   },
+   {
+    "img": "data/walk/en-w09-2.jpg",
+    "at": 0.55,
+    "cursor": [
+     321,
+     399
+    ],
+    "click": false,
+    "focus": [
+     102,
+     115,
+     1236,
+     695
+    ]
    }
   ]
  }

@@ -3,7 +3,7 @@
  "film": "advanced",
  "lang": "zh",
  "provisional": false,
- "scriptSha256": "717a2d2e30d266857509b95cf9f024737a2903c73ccbced82b46472b9ef9249a",
+ "scriptSha256": "283799e1b49211c165c830c6990a29c3c9133af78b6bdf297c54c45ce0490d94",
  "kind": "reading",
  "rule": {
   "zhBase": 0.8,
@@ -15,7 +15,7 @@
   "lastTail": 2.5,
   "lead": 0.6
  },
- "duration": 170.344,
+ "duration": 170.567,
  "segments": [
   {
    "id": "a01",
@@ -135,83 +135,83 @@
    "id": "a07",
    "chapter": "04",
    "start": 94.289,
-   "end": 111.578,
-   "sceneEnd": 112.378,
+   "end": 111.8,
+   "sceneEnd": 112.6,
    "lines": [
     {
      "start": 94.289,
-     "end": 99.756
+     "end": 99.978
     },
     {
-     "start": 99.756,
-     "end": 105
+     "start": 99.978,
+     "end": 105.222
     },
     {
-     "start": 105,
-     "end": 111.578
+     "start": 105.222,
+     "end": 111.8
     }
    ]
   },
   {
    "id": "a08",
    "chapter": "04",
-   "start": 112.378,
-   "end": 131.333,
-   "sceneEnd": 132.133,
+   "start": 112.6,
+   "end": 131.556,
+   "sceneEnd": 132.356,
    "lines": [
     {
-     "start": 112.378,
-     "end": 117.733
+     "start": 112.6,
+     "end": 117.956
     },
     {
-     "start": 117.733,
-     "end": 124.978
+     "start": 117.956,
+     "end": 125.2
     },
     {
-     "start": 124.978,
-     "end": 131.333
+     "start": 125.2,
+     "end": 131.556
     }
    ]
   },
   {
    "id": "a09",
    "chapter": "04",
-   "start": 132.133,
-   "end": 152.2,
-   "sceneEnd": 153,
+   "start": 132.356,
+   "end": 152.422,
+   "sceneEnd": 153.222,
    "lines": [
     {
-     "start": 132.133,
-     "end": 139.156
+     "start": 132.356,
+     "end": 139.378
     },
     {
-     "start": 139.156,
-     "end": 147.511
+     "start": 139.378,
+     "end": 147.733
     },
     {
-     "start": 147.511,
-     "end": 152.2
+     "start": 147.733,
+     "end": 152.422
     }
    ]
   },
   {
    "id": "a10",
    "chapter": "04",
-   "start": 153,
-   "end": 167.844,
-   "sceneEnd": 170.344,
+   "start": 153.222,
+   "end": 168.067,
+   "sceneEnd": 170.567,
    "lines": [
     {
-     "start": 153,
-     "end": 158.689
+     "start": 153.222,
+     "end": 158.911
     },
     {
-     "start": 158.689,
-     "end": 163.044
+     "start": 158.911,
+     "end": 163.267
     },
     {
-     "start": 163.044,
-     "end": 167.844
+     "start": 163.267,
+     "end": 168.067
     }
    ]
   }

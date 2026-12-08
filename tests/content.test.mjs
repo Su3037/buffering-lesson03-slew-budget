@@ -25,7 +25,7 @@ import {prepareFixtures, analyse, lengthBoundary, waveform, loadBoundary} from '
 const F = prepareFixtures(JSON.parse(readFileSync(new URL('../fixtures/buf-fixtures.json', import.meta.url))));
 const r3 = v => Math.round(v * 1000) / 1000;
 test('numbers in the prose agree with domain.js', () => {
-  const t = analyse(F.teacher).byId;
+  const t = analyse(F.tinybuf).byId;
   assert.deepEqual([r3(t.e0.slew), r3(t.e1.slew), r3(t.e2.slew), r3(t.e0.margin), t.e0.L, t.e0.Ct], [44, 99, 95.04, -36, 4, 5]);
   assert.equal(r3(lengthBoundary(F.unit.params, 1)), 1.471);
   const u = analyse(F.unit).rows[0];

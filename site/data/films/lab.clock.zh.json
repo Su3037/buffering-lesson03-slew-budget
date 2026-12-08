@@ -3,7 +3,7 @@
  "film": "lab",
  "lang": "zh",
  "provisional": false,
- "scriptSha256": "1f80af922ec050d16aecd38ae180849dd3c12e1f76730fa09f4ca780e9a1aea5",
+ "scriptSha256": "90f289ce459476d789bccf87e7bba037088b7acde1942de9d27b917971ee306a",
  "kind": "voice",
  "rule": {
   "pause": 0.55,
@@ -13,36 +13,36 @@
   "tail": 0.8,
   "lastTail": 2.5
  },
- "duration": 97.05,
+ "duration": 94.95,
  "segments": [
   {
    "id": "w01",
    "chapter": "01",
    "start": 0,
-   "end": 10.35,
-   "sceneEnd": 11.15,
+   "end": 8.25,
+   "sceneEnd": 9.05,
    "lines": [
     {
      "start": 0.6,
-     "end": 10.35,
+     "end": 8.25,
      "voice": "media-source/voice/lab-w01-1-zh.m4a",
      "voiceAt": 0.8,
-     "voiceDuration": 9.2
+     "voiceDuration": 7.1
     }
    ]
   },
   {
    "id": "w02",
    "chapter": "01",
-   "start": 11.15,
-   "end": 21.1,
-   "sceneEnd": 21.9,
+   "start": 9.05,
+   "end": 19,
+   "sceneEnd": 19.8,
    "lines": [
     {
-     "start": 11.15,
-     "end": 21.1,
+     "start": 9.05,
+     "end": 19,
      "voice": "media-source/voice/lab-w02-1-zh.m4a",
-     "voiceAt": 11.35,
+     "voiceAt": 9.25,
      "voiceDuration": 9.4
     }
    ]
@@ -50,15 +50,15 @@
   {
    "id": "w03",
    "chapter": "01",
-   "start": 21.9,
-   "end": 38.75,
-   "sceneEnd": 39.55,
+   "start": 19.8,
+   "end": 36.65,
+   "sceneEnd": 37.45,
    "lines": [
     {
-     "start": 21.9,
-     "end": 38.75,
+     "start": 19.8,
+     "end": 36.65,
      "voice": "media-source/voice/lab-w03-1-zh.m4a",
-     "voiceAt": 22.1,
+     "voiceAt": 20,
      "voiceDuration": 16.3
     }
    ]
@@ -66,15 +66,15 @@
   {
    "id": "w04",
    "chapter": "02",
-   "start": 39.55,
-   "end": 47.9,
-   "sceneEnd": 48.7,
+   "start": 37.45,
+   "end": 45.8,
+   "sceneEnd": 46.6,
    "lines": [
     {
-     "start": 39.55,
-     "end": 47.9,
+     "start": 37.45,
+     "end": 45.8,
      "voice": "media-source/voice/lab-w04-1-zh.m4a",
-     "voiceAt": 39.75,
+     "voiceAt": 37.65,
      "voiceDuration": 7.8
     }
    ]
@@ -82,15 +82,15 @@
   {
    "id": "w05",
    "chapter": "02",
-   "start": 48.7,
-   "end": 57.05,
-   "sceneEnd": 57.85,
+   "start": 46.6,
+   "end": 54.95,
+   "sceneEnd": 55.75,
    "lines": [
     {
-     "start": 48.7,
-     "end": 57.05,
+     "start": 46.6,
+     "end": 54.95,
      "voice": "media-source/voice/lab-w05-1-zh.m4a",
-     "voiceAt": 48.9,
+     "voiceAt": 46.8,
      "voiceDuration": 7.8
     }
    ]
@@ -98,15 +98,15 @@
   {
    "id": "w06",
    "chapter": "03",
-   "start": 57.85,
-   "end": 64.6,
-   "sceneEnd": 65.4,
+   "start": 55.75,
+   "end": 62.5,
+   "sceneEnd": 63.3,
    "lines": [
     {
-     "start": 57.85,
-     "end": 64.6,
+     "start": 55.75,
+     "end": 62.5,
      "voice": "media-source/voice/lab-w06-1-zh.m4a",
-     "voiceAt": 58.05,
+     "voiceAt": 55.95,
      "voiceDuration": 6.2
     }
    ]
@@ -114,15 +114,15 @@
   {
    "id": "w07",
    "chapter": "03",
-   "start": 65.4,
-   "end": 73.35,
-   "sceneEnd": 74.15,
+   "start": 63.3,
+   "end": 71.25,
+   "sceneEnd": 72.05,
    "lines": [
     {
-     "start": 65.4,
-     "end": 73.35,
+     "start": 63.3,
+     "end": 71.25,
      "voice": "media-source/voice/lab-w07-1-zh.m4a",
-     "voiceAt": 65.6,
+     "voiceAt": 63.5,
      "voiceDuration": 7.4
     }
    ]
@@ -130,15 +130,15 @@
   {
    "id": "w08",
    "chapter": "04",
-   "start": 74.15,
-   "end": 82.4,
-   "sceneEnd": 83.2,
+   "start": 72.05,
+   "end": 80.3,
+   "sceneEnd": 81.1,
    "lines": [
     {
-     "start": 74.15,
-     "end": 82.4,
+     "start": 72.05,
+     "end": 80.3,
      "voice": "media-source/voice/lab-w08-1-zh.m4a",
-     "voiceAt": 74.35,
+     "voiceAt": 72.25,
      "voiceDuration": 7.7
     }
    ]
@@ -146,15 +146,15 @@
   {
    "id": "w09",
    "chapter": "04",
-   "start": 83.2,
-   "end": 94.55,
-   "sceneEnd": 97.05,
+   "start": 81.1,
+   "end": 92.45,
+   "sceneEnd": 94.95,
    "lines": [
     {
-     "start": 83.2,
-     "end": 94.55,
+     "start": 81.1,
+     "end": 92.45,
      "voice": "media-source/voice/lab-w09-1-zh.m4a",
-     "voiceAt": 83.4,
+     "voiceAt": 81.3,
      "voiceDuration": 10.8
     }
    ]

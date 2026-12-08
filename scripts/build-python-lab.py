@@ -10,7 +10,7 @@ import grader
 
 def _viz(mod, data):
     out = {}
-    for nid in ('teacher', 'unit'):
+    for nid in ('tinybuf', 'unit'):
         try:
             rows = mod.analyse(data['nets'][nid])
             out[nid] = [{'id': str(r['id']), 'slew': float(r['slew']), 'pass': bool(r['pass'])} for r in rows]
@@ -38,7 +38,7 @@ def execute(source, mode):
         rows.append({'name': case['name'], 'status': status, 'detail': info})
     return json.dumps({'kind': 'tests', 'rows': rows, 'viz': _viz(mod, data)})
 '''
-SAMPLE = '''# The teacher's edge e0 by hand: D(1, 4) -> S0(5, 4), C_load 1, r = c = 1, k = 2.2, limit 8.
+SAMPLE = '''# Edge e0 of the example net, by hand: D(1, 4) -> S0(5, 4), C_load 1, r = c = 1, k = 2.2, limit 8.
 L = abs(5 - 1) + abs(4 - 4)
 R, C_wire = 1 * L, 1 * L
 C_total = C_wire + 1.0

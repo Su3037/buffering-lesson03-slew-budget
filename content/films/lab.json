@@ -33,8 +33,8 @@
    },
    "lines": [
     {
-     "zh": "这是实验台。左边是老师的小网络，右边是每条边的长度、电阻、电容、估算值和余量。",
-     "en": "This is the lab. On the left, the teacher's small net; on the right, every edge's length, resistance, capacitance, estimate and margin.",
+     "zh": "这是实验台。左边是一张小线网，右边是每条边的长度、电阻、电容、估算值和余量。",
+     "en": "This is the lab. On the left, a small net; on the right, every edge's length, resistance, capacitance, estimate and margin.",
      "hold": 3
     }
    ],

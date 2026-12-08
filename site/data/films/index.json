@@ -41,7 +41,7 @@
     "poster": "media/concise.zh.jpg",
     "vtt": "media/concise.zh.vtt",
     "chapters": "media/concise.chapters.zh.vtt",
-    "duration": 194.555,
+    "duration": 189.255,
     "provisional": false
    },
    "en": {
@@ -50,7 +50,7 @@
     "poster": "media/concise.en.jpg",
     "vtt": "media/concise.en.vtt",
     "chapters": "media/concise.chapters.en.vtt",
-    "duration": 171.7,
+    "duration": 169,
     "provisional": false
    }
   }
@@ -69,7 +69,7 @@
     "poster": "media/advanced.zh.jpg",
     "vtt": "media/advanced.zh.vtt",
     "chapters": "media/advanced.chapters.zh.vtt",
-    "duration": 170.344,
+    "duration": 170.567,
     "provisional": false
    },
    "en": {
@@ -78,7 +78,7 @@
     "poster": "media/advanced.en.jpg",
     "vtt": "media/advanced.en.vtt",
     "chapters": "media/advanced.chapters.en.vtt",
-    "duration": 170.344,
+    "duration": 170.567,
     "provisional": false
    }
   }
@@ -97,7 +97,7 @@
     "poster": "media/lab.zh.jpg",
     "vtt": "media/lab.zh.vtt",
     "chapters": "media/lab.chapters.zh.vtt",
-    "duration": 97.05,
+    "duration": 94.95,
     "provisional": false
    },
    "en": {
@@ -106,7 +106,7 @@
     "poster": "media/lab.en.jpg",
     "vtt": "media/lab.en.vtt",
     "chapters": "media/lab.chapters.en.vtt",
-    "duration": 84.75,
+    "duration": 84.85,
     "provisional": false
    }
   }

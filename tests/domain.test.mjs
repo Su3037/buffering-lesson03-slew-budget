@@ -1,4 +1,4 @@
-// Hand-golden tests for the slew model (values from the teacher fixture and hand arithmetic, k = 2.2).
+// Hand-golden tests for the slew model (values from the tinybuf fixture and hand arithmetic, k = 2.2).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -7,8 +7,8 @@ import {prepareFixtures, analyse, validate, lengthBoundary, loadBoundary, wavefo
 const F = prepareFixtures(JSON.parse(readFileSync(new URL('../fixtures/buf-fixtures.json', import.meta.url))));
 const near = (a, b, eps = 1e-9) => assert.ok(Math.abs(a - b) <= eps, `${a} vs ${b}`);
 
-test('teacher fixture: 44, 99, 95.04, all fail at limit 8', () => {
-  const r = analyse(F.teacher);
+test('tinybuf fixture: 44, 99, 95.04, all fail at limit 8', () => {
+  const r = analyse(F.tinybuf);
   const [e0, e1, e2] = r.rows;
   assert.deepEqual([e0.L, e1.L, e2.L], [4, 6, 6]);
   assert.deepEqual([e0.R, e0.Cw, e0.Cl, e0.Ct], [4, 4, 1, 5]);
@@ -59,7 +59,7 @@ test('length is not everything: the longer wire with no load is faster than the 
 });
 
 test('slew is not delay: Elmore and 50 % delay differ from the 10–90 % transition', () => {
-  const e0 = analyse(F.teacher).rows[0];
+  const e0 = analyse(F.tinybuf).rows[0];
   near(e0.tau, 20); near(e0.elmore, 12);
   const w = waveform(e0.tau);
   near(w.transition, 20 * LN9); near(w.t50, 20 * Math.log(2));
@@ -78,8 +78,8 @@ test('validation rejects malformed data; nothing malformed passes', () => {
     n => { n.edges[0].cload = -0.5; }, n => { n.edges[0].b = 'ZZ'; }, n => { n.nodes[1].x = Infinity; },
     n => { n.nodes.push({...n.nodes[0]}); }, n => { n.edges.push({...n.edges[0]}); },
   ];
-  for (const f of bad) { const n = clone(F.teacher); f(n); const r = analyse(n); assert.equal(r.valid, false); assert.equal(r.allPass, false); }
-  assert.ok(validate(F.teacher).ok);
+  for (const f of bad) { const n = clone(F.tinybuf); f(n); const r = analyse(n); assert.equal(r.valid, false); assert.equal(r.allPass, false); }
+  assert.ok(validate(F.tinybuf).ok);
 });
 
 test('model limits: zero length, zero load, ideal wire are explicit', () => {

@@ -3,7 +3,7 @@
  "film": "lab",
  "lang": "en",
  "provisional": false,
- "scriptSha256": "1f80af922ec050d16aecd38ae180849dd3c12e1f76730fa09f4ca780e9a1aea5",
+ "scriptSha256": "90f289ce459476d789bccf87e7bba037088b7acde1942de9d27b917971ee306a",
  "kind": "voice",
  "rule": {
   "pause": 0.55,
@@ -13,36 +13,36 @@
   "tail": 0.8,
   "lastTail": 2.5
  },
- "duration": 84.75,
+ "duration": 84.85,
  "segments": [
   {
    "id": "w01",
    "chapter": "01",
    "start": 0,
-   "end": 10.35,
-   "sceneEnd": 11.15,
+   "end": 10.45,
+   "sceneEnd": 11.25,
    "lines": [
     {
      "start": 0.6,
-     "end": 10.35,
+     "end": 10.45,
      "voice": "media-source/voice/lab-w01-1-en.m4a",
      "voiceAt": 0.8,
-     "voiceDuration": 9.2
+     "voiceDuration": 9.3
     }
    ]
   },
   {
    "id": "w02",
    "chapter": "01",
-   "start": 11.15,
-   "end": 19.1,
-   "sceneEnd": 19.9,
+   "start": 11.25,
+   "end": 19.2,
+   "sceneEnd": 20,
    "lines": [
     {
-     "start": 11.15,
-     "end": 19.1,
+     "start": 11.25,
+     "end": 19.2,
      "voice": "media-source/voice/lab-w02-1-en.m4a",
-     "voiceAt": 11.35,
+     "voiceAt": 11.45,
      "voiceDuration": 7.4
     }
    ]
@@ -50,15 +50,15 @@
   {
    "id": "w03",
    "chapter": "01",
-   "start": 19.9,
-   "end": 27.95,
-   "sceneEnd": 28.75,
+   "start": 20,
+   "end": 28.05,
+   "sceneEnd": 28.85,
    "lines": [
     {
-     "start": 19.9,
-     "end": 27.95,
+     "start": 20,
+     "end": 28.05,
      "voice": "media-source/voice/lab-w03-1-en.m4a",
-     "voiceAt": 20.1,
+     "voiceAt": 20.2,
      "voiceDuration": 7.5
     }
    ]
@@ -66,15 +66,15 @@
   {
    "id": "w04",
    "chapter": "02",
-   "start": 28.75,
-   "end": 36.8,
-   "sceneEnd": 37.6,
+   "start": 28.85,
+   "end": 36.9,
+   "sceneEnd": 37.7,
    "lines": [
     {
-     "start": 28.75,
-     "end": 36.8,
+     "start": 28.85,
+     "end": 36.9,
      "voice": "media-source/voice/lab-w04-1-en.m4a",
-     "voiceAt": 28.95,
+     "voiceAt": 29.05,
      "voiceDuration": 7.5
     }
    ]
@@ -82,15 +82,15 @@
   {
    "id": "w05",
    "chapter": "02",
-   "start": 37.6,
-   "end": 47.55,
-   "sceneEnd": 48.35,
+   "start": 37.7,
+   "end": 47.65,
+   "sceneEnd": 48.45,
    "lines": [
     {
-     "start": 37.6,
-     "end": 47.55,
+     "start": 37.7,
+     "end": 47.65,
      "voice": "media-source/voice/lab-w05-1-en.m4a",
-     "voiceAt": 37.8,
+     "voiceAt": 37.9,
      "voiceDuration": 9.4
     }
    ]
@@ -98,15 +98,15 @@
   {
    "id": "w06",
    "chapter": "03",
-   "start": 48.35,
-   "end": 56,
-   "sceneEnd": 56.8,
+   "start": 48.45,
+   "end": 56.1,
+   "sceneEnd": 56.9,
    "lines": [
     {
-     "start": 48.35,
-     "end": 56,
+     "start": 48.45,
+     "end": 56.1,
      "voice": "media-source/voice/lab-w06-1-en.m4a",
-     "voiceAt": 48.55,
+     "voiceAt": 48.65,
      "voiceDuration": 7.1
     }
    ]
@@ -114,15 +114,15 @@
   {
    "id": "w07",
    "chapter": "03",
-   "start": 56.8,
-   "end": 63.85,
-   "sceneEnd": 64.65,
+   "start": 56.9,
+   "end": 63.95,
+   "sceneEnd": 64.75,
    "lines": [
     {
-     "start": 56.8,
-     "end": 63.85,
+     "start": 56.9,
+     "end": 63.95,
      "voice": "media-source/voice/lab-w07-1-en.m4a",
-     "voiceAt": 57,
+     "voiceAt": 57.1,
      "voiceDuration": 6.5
     }
    ]
@@ -130,15 +130,15 @@
   {
    "id": "w08",
    "chapter": "04",
-   "start": 64.65,
-   "end": 73.3,
-   "sceneEnd": 74.1,
+   "start": 64.75,
+   "end": 73.4,
+   "sceneEnd": 74.2,
    "lines": [
     {
-     "start": 64.65,
-     "end": 73.3,
+     "start": 64.75,
+     "end": 73.4,
      "voice": "media-source/voice/lab-w08-1-en.m4a",
-     "voiceAt": 64.85,
+     "voiceAt": 64.95,
      "voiceDuration": 8.1
     }
    ]
@@ -146,15 +146,15 @@
   {
    "id": "w09",
    "chapter": "04",
-   "start": 74.1,
-   "end": 82.25,
-   "sceneEnd": 84.75,
+   "start": 74.2,
+   "end": 82.35,
+   "sceneEnd": 84.85,
    "lines": [
     {
-     "start": 74.1,
-     "end": 82.25,
+     "start": 74.2,
+     "end": 82.35,
      "voice": "media-source/voice/lab-w09-1-en.m4a",
-     "voiceAt": 74.3,
+     "voiceAt": 74.4,
      "voiceDuration": 7.6
     }
    ]

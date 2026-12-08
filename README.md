@@ -3,7 +3,7 @@
 **Live site:** <https://su3037.github.io/buffering-lesson03-slew-budget/> · English: <https://su3037.github.io/buffering-lesson03-slew-budget/?lang=en> · Python: <https://su3037.github.io/buffering-lesson03-slew-budget/#python>
 
 A self-contained teaching module for the **slew (transition-time) budget**: module `module01-03-slew-budget` of
-[yongfu-li/eda-learning](https://github.com/yongfu-li/eda-learning) (issue #55), in the author's course house style.
+the open course [yongfu-li/eda-learning](https://github.com/yongfu-li/eda-learning), rebuilt as a standalone lesson in the author's house style.
 Two wires may deliver the same logical value; does the receiving input see a fast enough edge? The lesson teaches
 how to estimate that edge from the wire and its load, compare it with a limit, and explain the margin.
 
@@ -21,8 +21,8 @@ how to estimate that edge from the wire and its load, compare it with a limit, a
 | Online Python (self-hosted Pyodide): `wire_rc`, `estimate_slew`, `slew_ok`, `analyse`; 21 cases; the slews your code returns are drawn as waveforms and compared with the reference | `exercises/python/`, `site/python-lab/` |
 
 The model taught: L = |dx| + |dy|, R = r·L, C_wire = c·L, C_total = C_wire + C_load, **slew = k·R·C_total**
-(k = 2.2 ≈ ln 9), margin = limit − slew, **pass ⇔ slew ≤ limit + 1e-9**. C_load is given per edge. The teacher's
-tiny_buf at limit 8: e0 44, e1 99, e2 95.04, all over. Elmore delay R·(C_wire/2 + C_load) is shown as a different
+(k = 2.2 ≈ ln 9), margin = limit − slew, **pass ⇔ slew ≤ limit + 1e-9**. C_load is given per edge. The tiny_buf
+example net at limit 8: e0 44, e1 99, e2 95.04, all over. Elmore delay R·(C_wire/2 + C_load) is shown as a different
 quantity. Units are teaching units except in one explicit physical example (kΩ · fF = ps).
 
 ## Quick start
@@ -46,8 +46,8 @@ the same `Board()` / `Wave()`; the films hand the exact frame state to the lab t
 
 ## Documentation
 
-`docs/source-audit.md` · `docs/model-spec.md` · `docs/style-lock.md` · `docs/peer-adoption.md` · `docs/outline.md` ·
-`docs/REPRODUCIBILITY.md` · `docs/verification.md` · `docs/handoff-state.md` · `docs/submission-draft.md` ·
+`docs/source-audit.md` · `docs/model-spec.md` · `docs/style-lock.md` · `docs/design-credits.md` · `docs/outline.md` ·
+`docs/REPRODUCIBILITY.md` · `docs/verification.md` ·
 `docs/voice-casting.md`
 
 ## Licence and credits

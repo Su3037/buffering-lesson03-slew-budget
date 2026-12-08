@@ -23,16 +23,16 @@
   {
    "img": "slides/zh/slide-05.jpg",
    "title": "slew 与余量",
-   "notes": "课堂估算是 k 乘 R 乘 C_total。余量是限值减 slew，负数就是超限。"
+   "notes": "简化估算是 k 乘 R 乘 C_total。余量是限值减 slew，负数就是超限。"
   },
   {
    "img": "slides/zh/slide-06.jpg",
    "title": "算一条边：e0",
-   "notes": "老师的 e0 一步一步算：slew 44，比限值 8 大五倍多。"
+   "notes": "示例线网的 e0 一步一步算：slew 44，比限值 8 大五倍多。"
   },
   {
    "img": "slides/zh/slide-07.jpg",
-   "title": "老师的 tiny_buf",
+   "title": "示例线网 tiny_buf",
    "notes": "整张线网在限值 8 下全部超限，最差的是 e1。"
   },
   {
@@ -90,16 +90,16 @@
   {
    "img": "slides/en/slide-05.jpg",
    "title": "Slew and margin",
-   "notes": "The classroom estimate is k times R times C_total. The margin is the limit minus the slew; negative means over."
+   "notes": "The simplified estimate is k times R times C_total. The margin is the limit minus the slew; negative means over."
   },
   {
    "img": "slides/en/slide-06.jpg",
    "title": "One edge: e0",
-   "notes": "The teacher's e0 step by step: slew 44, more than five times the limit of 8."
+   "notes": "Edge e0 of the example net, step by step: slew 44, more than five times the limit of 8."
   },
   {
    "img": "slides/en/slide-07.jpg",
-   "title": "The teacher's tiny_buf",
+   "title": "The tiny_buf example net",
    "notes": "At limit 8 the whole net is over; the worst edge is e1."
   },
   {

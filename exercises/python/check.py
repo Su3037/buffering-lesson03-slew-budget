@@ -4,7 +4,7 @@
   python3 check.py --module reference/slew_reference.py   # checks the reference
 
 Exit code 0 only when every case passes. Expected values in fixtures/cases.json were computed by the
-lesson's independent JavaScript model (site/js/domain.js) and checked by hand for the teacher's net.
+lesson's independent JavaScript model (site/js/domain.js) and checked by hand for the example net.
 Floating-point values are compared with a relative and absolute tolerance of 1e-9; verdicts exactly.
 """
 from __future__ import annotations

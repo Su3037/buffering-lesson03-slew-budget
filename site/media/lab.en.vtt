@@ -1,38 +1,38 @@
 WEBVTT
 
 w01-1
-00:00:00.600 --> 00:00:10.350
-This is the lab. On the left, the teacher's small net; on the right, every edge's length, resistance, capacitance, estimate and margin.
+00:00:00.600 --> 00:00:10.450
+This is the lab. On the left, a small net; on the right, every edge's length, resistance, capacitance, estimate and margin.
 
 w02-1
-00:00:11.150 --> 00:00:19.100
+00:00:11.250 --> 00:00:19.200
 Click an edge: it lights up, and below it the waveform, the 10% and 90% thresholds and the limit are drawn.
 
 w03-1
-00:00:19.900 --> 00:00:27.950
+00:00:20.000 --> 00:00:28.050
 Press Step and the pseudocode advances: measure, compute R and C, add the load, estimate, compare.
 
 w04-1
-00:00:28.750 --> 00:00:36.800
+00:00:28.850 --> 00:00:36.900
 Drag S1 towards S0: e1 gets shorter, R and C both drop, and its estimate falls at once.
 
 w05-1
-00:00:37.600 --> 00:00:47.550
+00:00:37.700 --> 00:00:47.650
 Change e1's load: the wire is the same, the load is larger, so the total capacitance and the transition time grow, and the note says so.
 
 w06-1
-00:00:48.350 --> 00:00:56.000
+00:00:48.450 --> 00:00:56.100
 Switch to Change-the-requirement mode and raise the limit: the verdict may turn to pass, but the estimate does not move.
 
 w07-1
-00:00:56.800 --> 00:01:03.850
+00:00:56.900 --> 00:01:03.950
 Remember the current state, change something, and the table shows before and after side by side; you can also undo.
 
 w08-1
-00:01:04.650 --> 00:01:13.300
+00:01:04.750 --> 00:01:13.400
 The repair challenge locks the load and the limit and lets you move S only inside an allowed region; every position that meets the limit counts.
 
 w09-1
-00:01:14.100 --> 00:01:22.250
+00:01:14.200 --> 00:01:22.350
 Finally, online Python: the estimates your functions return are drawn as a small waveform and compared with the reference.
 

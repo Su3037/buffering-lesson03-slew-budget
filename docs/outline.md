@@ -11,7 +11,7 @@ Audience: a learner with no circuit background. Every term is introduced before 
    2. The quantities: edge and Manhattan length; R and C_wire; C_load and C_total; slew and the limit
    3. One edge step by step: e0 from coordinates to verdict (44, margin −36)
    4. Algorithm and pseudocode; O(E); no rounding before the verdict; per-edge C_load; validation
-   5. The teacher's net: e0 44, e1 99, e2 95.04, all over at limit 8
+   5. The example net: e0 44, e1 99, e2 95.04, all over at limit 8
    6. Three levers: shorter wire, smaller load (signal) vs looser limit (requirement); live table
    7. Does equal count? Closed-form length boundary L* ≈ 1.471; 13.200000000000001 and the 1e-9 tolerance
    8. Slew is not delay: τ ln 9 vs τ ln 2 vs Elmore
@@ -19,7 +19,7 @@ Audience: a learner with no circuit background. Every term is introduced before 
 4. **Slides** – 13 pages, notes, PDF + PPTX.
 5. **Lab** – drag / keys / numbers; per-edge load; r, c, k; fixed-limit vs change-the-requirement; step-through with
    arithmetic; waveform with thresholds and budget window; fixed time axis; snapshot before/after; undo/redo; export.
-6. **Challenges** – c1 predict (loads), c2 compute (teacher net), c3 diagnose (sign error; repair vs relax),
+6. **Challenges** – c1 predict (loads), c2 compute (example net), c3 diagnose (sign error; repair vs relax),
    c4 repair (lab, locked load and limit, region, several answers), c5 length vs load, c6 equality and tolerance,
    c7 slew vs delay, c8 transfer with physical units and the approximation.
 7. **Quiz** – 7 items, each with its reason.

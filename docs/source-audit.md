@@ -1,7 +1,7 @@
 # Source audit · Buffer Insertion Lesson 03 (slew / transition-time budget)
 
-Teacher repository: [yongfu-li/eda-learning](https://github.com/yongfu-li/eda-learning) at pinned commit
-`003bcd49e3794e6cfd2680181cdbd347d673ad07` (CC BY 4.0, `courses/learn_buffering/LICENSE`). Assignment: issue #55,
+Source course: [yongfu-li/eda-learning](https://github.com/yongfu-li/eda-learning) at pinned commit
+`003bcd49e3794e6cfd2680181cdbd347d673ad07` (CC BY 4.0, `courses/learn_buffering/LICENSE`),
 module `module01-03-slew-budget`.
 
 Files read (as untrusted reference material; nothing from them was executed in this project, and no code was copied):
@@ -26,7 +26,7 @@ Files read (as untrusted reference material; nothing from them was executed in t
 | Delay | `elmore_delay` is a neighbouring, **different** quantity | Shown only as "Elmore delay", never as slew (lesson 03.8, challenge c7, advanced film) |
 | Golden values | Only "slew_limit=8"; no per-edge numbers | Hand-computed per edge (below) and asserted in `tests/domain.test.mjs` |
 
-Probe of the teacher's numerical functions (from the research pack, `teacher-model-checks.json`, 2026-12-07),
+Probe of the source module's numerical functions (from the research pack, `source-model-checks.json`, 2026-12-07),
 reproduced by this project's independent `site/js/domain.js` and `exercises/python/reference/slew_reference.py`:
 
 | Edge | L | R | C_wire | C_load | slew | margin @ 8 | verdict |

@@ -14,7 +14,7 @@ Exceptions:
   not covered by CC BY 4.0, and the recording is not in this repository.
 - The narration in `media-source/voice/` and in the narrated films is synthesised with Qwen3-TTS (zh) and VoxCPM2
   (en), both Apache-2.0; the narration text is this project's CC BY 4.0 content.
-- The teacher example in `fixtures/buf-fixtures.json` (`teacher`: chip, driver, sinks, loads, r, c, limit) and the
-  slew formula are adapted from the course `yongfu-li/eda-learning` (CC BY 4.0, `courses/learn_buffering` @ 003bcd4;
+- The tiny_buf example in `fixtures/buf-fixtures.json` (`tinybuf`: chip, driver, sinks, loads, r, c, limit) and the
+  slew formula are adapted from the open course `yongfu-li/eda-learning` (CC BY 4.0, `courses/learn_buffering` @ 003bcd4;
   see `docs/source-audit.md`). Changes: explicit per-edge loads and units, validation, the tolerance explained,
   closed-form boundaries, new fixtures.

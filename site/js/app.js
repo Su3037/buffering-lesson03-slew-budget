@@ -3,7 +3,7 @@ import {createPythonLab} from '../python-lab/python-lab.js';
 // Python practice with a waveform picture. Every number on the page is computed by domain.js at load time.
 import {prepareFixtures, analyse, setLoad, setParam, lengthBoundary, waveform, fmt, LN9} from './domain.js';
 import {Board, Wave, escapeText as E, VERDICT_COLOR, THEME} from './board.js';
-import {TEXT, REPO, TEACHER} from './content.js';
+import {TEXT, REPO, SOURCE_URL} from './content.js';
 import {createLab} from './lab.js';
 import {createPlayer} from './player.js';
 import {CHALLENGES, grade} from './grade.js';
@@ -20,7 +20,7 @@ const store = {
   get(k, d = {}) { try { return JSON.parse(localStorage.getItem(`${KEY}-${k}`) || 'null') ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(`${KEY}-${k}`, JSON.stringify(v)); } catch { /* storage unavailable: state is per page view */ } },
 };
-const links = html => html.replace('href="REPO"', `href="${REPO}"`).replace('href="TEACHER"', `href="${TEACHER}"`);
+const links = html => html.replace('href="REPO"', `href="${REPO}"`).replace('href="SOURCE_URL"', `href="${SOURCE_URL}"`);
 const zh = lang === 'zh';
 const verdictTag = x => `<span class="clstag" style="--c:${x.tolOnly ? VERDICT_COLOR.tol : x.pass ? VERDICT_COLOR.pass : VERDICT_COLOR.fail}">${E(x.tolOnly ? T.lab.tol : x.pass ? T.lab.pass : T.lab.fail)}</span>`;
 
@@ -29,7 +29,7 @@ let figN = 0;
 const row0 = net => analyse(net).rows[0];
 function fig(F, kind) {
   const o = {width: 560, height: 400, lang, compact: true, id: `fig-${kind}-${++figN}`};
-  if (kind === 'edge') return Board({net: F.teacher, labels: 'ids', selected: 'e0', trace: {edge: 'e0', step: 1}, verdicts: false, showLoads: false}, o);
+  if (kind === 'edge') return Board({net: F.tinybuf, labels: 'ids', selected: 'e0', trace: {edge: 'e0', step: 1}, verdicts: false, showLoads: false}, o);
   if (kind === 'rc') return Board({net: F.double, labels: 'full', selected: 'w', trace: {edge: 'w', step: 2}}, o);
   if (kind === 'load') return Board({net: F.loads, labels: 'slew'}, o);
   if (kind === 'wave') return Wave({row: row0(F.unit), tmax: 14, reveal: 3}, {...o, height: 360});
@@ -77,7 +77,7 @@ function boundaryChart(F) {
 
 function delayTable(F) {
   const x = row0(F.unit), w = waveform(x.tau);
-  const rows = [[zh ? 'τ = R · C_total' : 'τ = R · C_total', x.tau], [zh ? '10%→90%：τ · ln 9' : '10%→90%: τ · ln 9', w.transition], [zh ? '课堂估算 slew：2.2 · τ' : 'classroom slew: 2.2 · τ', x.slew], [zh ? '50% 延迟：τ · ln 2' : '50% delay: τ · ln 2', w.t50], ['Elmore：R · (C_wire / 2 + C_load)', x.elmore]];
+  const rows = [[zh ? 'τ = R · C_total' : 'τ = R · C_total', x.tau], [zh ? '10%→90%：τ · ln 9' : '10%→90%: τ · ln 9', w.transition], [zh ? '估算 slew：2.2 · τ' : 'estimated slew: 2.2 · τ', x.slew], [zh ? '50% 延迟：τ · ln 2' : '50% delay: τ · ln 2', w.t50], ['Elmore：R · (C_wire / 2 + C_load)', x.elmore]];
   return `<div class="table-wrap"><table class="contrib"><thead><tr><th>${T.th.step}</th><th>${T.th.value}</th></tr></thead><tbody>${rows.map(([a, v]) => `<tr><td>${E(a)}</td><td><b>${fmt(v, 3)}</b></td></tr>`).join('')}</tbody></table></div>`;
 }
 
@@ -85,11 +85,11 @@ function partBody(id, F) {
   const P = arr => arr.map(p => `<p>${p}</p>`).join('');
   if (id === 'why') return P(T.why);
   if (id === 'defs') return `<div class="defs">${T.defs.map(d => `<article class="def"><div class="fig">${fig(F, d.fig)}</div><h4>${d.term}</h4><p>${d.text}</p></article>`).join('')}</div>`;
-  if (id === 'worked') return `<p>${T.workedIntro}</p><div class="fig-row"><div class="fig">${Board({net: F.teacher, labels: 'full', selected: 'e0', trace: {edge: 'e0', step: 5}}, {width: 560, height: 400, lang, compact: true, id: 'fig-worked'})}</div>
+  if (id === 'worked') return `<p>${T.workedIntro}</p><div class="fig-row"><div class="fig">${Board({net: F.tinybuf, labels: 'full', selected: 'e0', trace: {edge: 'e0', step: 5}}, {width: 560, height: 400, lang, compact: true, id: 'fig-worked'})}</div>
     <ol class="steps">${T.workedSteps.map(s => `<li><code>${E(s)}</code></li>`).join('')}</ol></div><p class="callout">${T.workedNote}</p>`;
   if (id === 'algo') return `<p>${T.algoIntro}</p><pre class="code">${E(T.pseudo)}</pre><ul>${T.pseudoNotes.map(n => `<li>${n}</li>`).join('')}</ul>`;
-  if (id === 'teacher') return `<p>${T.teacherIntro}</p><div class="fig wide-fig">${Board({net: F.teacher, labels: 'slew'}, {width: 900, height: 600, lang, compact: true, id: 'fig-teacher'})}</div>
-    ${slewTable(F.teacher)}<p>${T.teacherNote}</p><p class="callout">${T.teacherNote2}</p>`;
+  if (id === 'example') return `<p>${T.exampleIntro}</p><div class="fig wide-fig">${Board({net: F.tinybuf, labels: 'slew'}, {width: 900, height: 600, lang, compact: true, id: 'fig-example'})}</div>
+    ${slewTable(F.tinybuf)}<p>${T.exampleNote}</p><p class="callout">${T.exampleNote2}</p>`;
   if (id === 'levers') return `<p>${T.leversIntro}</p><div class="defs three">${T.levers.map(([h, t]) => `<article class="def"><h4>${h}</h4><p>${t}</p></article>`).join('')}</div>${leversTable(F)}`;
   if (id === 'boundary') return `<p>${T.boundaryIntro}</p><div class="fig-row"><div class="fig">${boundaryChart(F)}</div><div class="fig">${Wave({row: row0(F.equal), tmax: 24, reveal: 3}, {width: 560, height: 380, lang, compact: true, id: 'fig-equal'})}</div></div>${P(T.boundaryText)}`;
   if (id === 'delay') return `${P(T.delayText)}<div class="fig-row"><div class="fig">${Wave({row: row0(F.unit), tmax: 8, reveal: 1, delay: true}, {width: 560, height: 380, lang, compact: true, id: 'fig-delay'})}</div>${delayTable(F)}</div><p class="small muted">ln 9 = ${fmt(LN9, 4)}</p>`;

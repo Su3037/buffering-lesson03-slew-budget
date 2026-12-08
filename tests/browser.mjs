@@ -28,7 +28,7 @@ try {
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
     });
     if (width !== 1440) { await page.close(); continue; }
-    await check('lab: teacher net slews 44 / 99 / 95.04, all over', async () => {
+    await check('lab: tinybuf net slews 44 / 99 / 95.04, all over', async () => {
       const r = await page.evaluate(() => window.bufLab.report());
       assert.deepEqual(r.rows.map(x => Math.round(x.slew * 1000) / 1000), [44, 99, 95.04]); assert.equal(r.allPass, false); assert.equal(r.worst.id, 'e1');
     });
