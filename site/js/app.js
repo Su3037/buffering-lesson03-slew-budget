@@ -6,6 +6,7 @@ import {Board, Wave, escapeText as E, VERDICT_COLOR, THEME} from './board.js';
 import {TEXT, REPO, SOURCE_URL} from './content.js';
 import {createLab} from './lab.js';
 import {createPlayer} from './player.js';
+import {CHECKPOINTS, createTryMount} from './tryit.js';
 import {CHALLENGES, grade} from './grade.js';
 
 const params = new URLSearchParams(location.search);
@@ -293,7 +294,7 @@ async function main() {
   const lab = createLab(app.querySelector('[data-k="lab"]'), {fixtures, text: T, lang, onChange: l => store.set('lab', l.save?.() ?? null)});
   if (savedLab) lab.restore(savedLab);
   window.bufLab = lab; // exposed for the browser tests
-  window.bufPlayer = createPlayer(app.querySelector('[data-k="player"]'), {fixtures, films, text: T, lang, lab});
+  window.bufPlayer = createPlayer(app.querySelector('[data-k="player"]'), {fixtures, films, text: T, lang, lab, checkpoints: {defs: CHECKPOINTS, mountTry: createTryMount(fixtures), storeKey: KEY}});
   wireChallenges(app.querySelector('#challenges'), fixtures, lab);
   wireQuiz(app.querySelector('#quiz'));
   wireSlides(app.querySelector('#slides'), slidesManifest);

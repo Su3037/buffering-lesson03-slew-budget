@@ -47,3 +47,9 @@ against the deployment after every push.
 - Lab walkthrough: recorded at 2× pixel density and zoomed per step to the part of the page being used; the Python step now runs the reference solution so the result cards are visible.
 - Encoding: libx264 CRF 18.
 - Checks: `npm run check:frames` reports 86 frames with 0 issues (text overlap, text below 16.5 px, text outside the board, panel overflow); `scripts/check-media.mjs` 151/151; browser and Pyodide tests pass; node unit tests and pytest pass.
+
+## Revision 2026-12-08 (later): in-film checkpoints and Try it panel
+
+- Each film stops at 2–3 key moments (11 per lesson) with a multiple-choice question placed at the end of the cue just before the film gives the answer. The film continues only after a correct answer; a wrong choice shows a hint. Seeking past an unanswered checkpoint returns to it. A "Pause for questions" switch turns this off.
+- Beside the video, a "Try it" panel holds a small interactive model for the current question; all its numbers come from `site/js/domain.js`, the same code as the lab.
+- `tests/checkpoints.test.mjs` checks every checkpoint's cue, answer index and zh/en text, and recomputes each stated answer with the domain code. `tests/browser.mjs` checks stop → wrong → right → continue, and the return to an unanswered checkpoint.

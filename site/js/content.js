@@ -19,7 +19,7 @@ const zh = {
   ],
   problemTitle: '问题',
   problem: [['输入', '一张线网：驱动 D、sink、每条边的两个端点和 C_load；单位长度电阻 r、电容 c，系数 k，限值 limit。'], ['输出', '每条边的 L、R、C_wire、C_total、slew、余量和结论，以及最差的边。'], ['不做什么', '不放缓冲器、不选位置、不做时序收敛：这只是缓冲器插入之前的“体检”。']],
-  filmsTitle: '四部影片', filmsIntro: '同一套模型和绘图代码画出每一帧。暂停任意一帧，可以把它的线网、选中的边和计算进度原样送进实验台，再一键回到影片。',
+  filmsTitle: '四部影片', filmsIntro: '同一套模型和绘图代码画出每一帧。暂停任意一帧，可以把它的线网、选中的边和计算进度原样送进实验台，再一键回到影片。影片在关键处会停下来提一个问题，答对才继续；右边的小实验可以先动手验证。',
   films: {
     story: {label: '科普', why: '跟着音乐看一遍：为什么长线和重负载会让边沿变钝？'},
     concise: {label: '精讲', why: '有旁白的核心讲解：定义、一个完整的例子、三种改法和伪代码。'},
@@ -199,7 +199,7 @@ const en = {
   ],
   problemTitle: 'The problem',
   problem: [['Input', 'A net: a driver D, sinks, each edge with its two endpoints and its C_load; resistance r and capacitance c per unit length, a factor k, and a limit.'], ['Output', 'For every edge: L, R, C_wire, C_total, slew, margin and verdict, plus the worst edge.'], ['Out of scope', 'No buffers, no placement, no timing closure: this is the check-up that comes before buffer insertion.']],
-  filmsTitle: 'Four films', filmsIntro: 'Every frame is drawn by the same model and drawing code. Pause on any frame and send its net, selected edge and calculation step into the lab exactly as shown, then return to the film in one click.',
+  filmsTitle: 'Four films', filmsIntro: 'Every frame is drawn by the same model and drawing code. Pause on any frame and send its net, selected edge and calculation step into the lab exactly as shown, then return to the film in one click. At key moments the film stops with a question and continues once you answer it correctly; the panel beside it lets you try the idea first.',
   films: {
     story: {label: 'Story', why: 'Watch it once to music: why do long wires and heavy loads soften an edge?'},
     concise: {label: 'Concise', why: "The narrated core: definitions, a complete example, three ways to change the result, and the pseudocode."},

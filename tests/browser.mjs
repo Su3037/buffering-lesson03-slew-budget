@@ -71,6 +71,38 @@ try {
       await page.click('#c3 button[type="submit"]');
       assert.match(await page.textContent('#c3 [data-k="result"]'), /✗/);
     });
+    await check('film checkpoint: stops at the question, resumes only after a correct answer', async () => {
+      const st = await page.evaluate(async () => {
+        localStorage.removeItem('buf03-ckpt');
+        const P = window.bufPlayer; P.checkpoints.reset(); P.checkpoints.setEnabled(true); await P.load('concise', 'zh');
+        const clock = await fetch('data/films/concise.clock.zh.json').then(r => r.json());
+        const seg = clock.segments.find(s => s.id === 'k06');
+        await new Promise(r => { P.video.addEventListener('seeked', r, {once: true}); P.video.currentTime = seg.start + 1; setTimeout(r, 3000); });
+        await new Promise(r => setTimeout(r, 400));
+        return {active: P.checkpoints.active?.id, paused: P.video.paused};
+      });
+      assert.deepEqual(st, {active: 'worked', paused: true});
+      assert.ok(await page.isVisible('.ckpt-card'));
+      assert.ok(await page.isVisible('.try-panel .try-svg'));
+      const ans = await page.evaluate(() => window.bufPlayer.checkpoints.points().find(p => p.id === 'worked').answer);
+      await page.click(`.ckpt [data-opt="${ans === 0 ? 1 : 0}"]`);
+      assert.ok(!(await page.isVisible('.ckpt [data-ck-a="go"]')), 'no continue after a wrong answer');
+      assert.match(await page.textContent('.ckpt-fb'), /还不对/);
+      await page.click(`.ckpt [data-opt="${ans}"]`);
+      assert.ok(await page.isVisible('.ckpt [data-ck-a="go"]'));
+      await page.click('.ckpt [data-ck-a="go"]');
+      await page.waitForTimeout(300);
+      assert.equal(await page.evaluate(() => window.bufPlayer.checkpoints.active), null);
+      // jumping past the next unanswered question returns to it
+      const next = await page.evaluate(async () => {
+        const P = window.bufPlayer; P.video.pause();
+        await new Promise(r => { P.video.addEventListener('seeked', r, {once: true}); P.video.currentTime = P.video.duration - 2; setTimeout(r, 3000); });
+        await new Promise(r => setTimeout(r, 400));
+        return P.checkpoints.active?.id;
+      });
+      assert.equal(next, 'levers');
+      await page.evaluate(() => window.bufPlayer.checkpoints.setEnabled(false));
+    });
     await check('film: try this frame hands the exact frame to the lab, and back returns', async () => {
       const ok = await page.evaluate(async () => {
         const P = window.bufPlayer; await P.load('concise', 'zh');

@@ -5,18 +5,20 @@
 import {stateAt, labHandoff, frameAt, frameTime, validateClock} from './timeline.js';
 import {Scene} from './scene.js';
 import {escapeText as E} from './board.js';
+import {createCheckpoints} from './checkpoints.js';
 
 const FPS = 30;
 const ts = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 async function data(path) { const r = await fetch(path); if (!r.ok) throw new Error(`${path} (HTTP ${r.status})`); return r.json(); }
 
-export function createPlayer(root, {fixtures, films, text, lang, lab}) {
+export function createPlayer(root, {fixtures, films, text, lang, lab, checkpoints}) {
   root.innerHTML = `
   <div class="film-cards" role="tablist">${films.map((f, i) => `<button type="button" role="tab" class="film-card" data-film="${f.id}" aria-selected="${i === 0}">
       <span class="num">${String(i + 1).padStart(2, '0')} · ${E(text.films[f.id].label)}</span><span class="t">${E(f.title[lang].split(' · ').slice(1).join(' · ') || f.title[lang])}</span>
       <span class="dur">${ts(f.langs[lang].duration)}</span></button>`).join('')}</div>
   <p class="film-why" data-k="why"></p>
   <div class="player">
+    <div class="player-stage" data-k="stage"><div class="player-main">
     <div class="video-wrap"><video data-k="video" controls preload="metadata" playsinline></video></div>
     <p class="video-error" data-k="err" hidden>${text.filmMissingOne}</p>
     <div class="caption-bar" data-k="cap" aria-live="off"></div>
@@ -27,6 +29,7 @@ export function createPlayer(root, {fixtures, films, text, lang, lab}) {
       <label><input type="checkbox" data-k="live"> ${text.livePreview}</label>
       <span class="frame-info" data-k="info"></span>
     </div>
+    </div></div>
     <div class="live-preview" data-k="preview" hidden><div class="scaler" data-k="scaler"></div></div>
     <div class="film-nav"><nav class="chapters" data-k="chapters" aria-label="${E(text.chapters)}"></nav><details class="transcript" data-k="transcript"><summary>${text.transcript}</summary><div></div></details></div>
   </div>`;
@@ -36,6 +39,7 @@ export function createPlayer(root, {fixtures, films, text, lang, lab}) {
   let cur = null; // {film, vlang, script, clock}
   let raf = 0;
   $('vlang').value = lang;
+  const ck = checkpoints ? createCheckpoints({stage: $('stage'), toggleHost: root.querySelector('.player-tools'), video, lang, ...checkpoints}) : null;
 
   let loadToken = 0;
   async function load(filmId, vlang) {
@@ -48,6 +52,7 @@ export function createPlayer(root, {fixtures, films, text, lang, lab}) {
     if (token !== loadToken) return; // a newer request won: never let an older async response replace it
     cur = {film: entry, vlang, script, clock, walk};
     $('vlang').value = vlang;
+    ck?.setFilm(filmId, clock);
     root.querySelectorAll('.film-card').forEach(b => b.setAttribute('aria-selected', String(b.dataset.film === filmId)));
     $('why').textContent = text.films[filmId].why;
     $('err').hidden = true;
@@ -75,6 +80,7 @@ export function createPlayer(root, {fixtures, films, text, lang, lab}) {
   function update() {
     const c = current();
     if (!c) return;
+    ck?.tick(video.currentTime || 0);
     const sel = $('capsel').value;
     $('cap').textContent = sel !== 'off' && c.state.caption ? c.state.caption[sel] : '';
     $('cap').hidden = sel === 'off';
@@ -124,5 +130,5 @@ export function createPlayer(root, {fixtures, films, text, lang, lab}) {
     }
   });
   const ready = load(films[0].id, lang);
-  return {video, current, load, ready};
+  return {video, current, load, ready, checkpoints: ck};
 }
